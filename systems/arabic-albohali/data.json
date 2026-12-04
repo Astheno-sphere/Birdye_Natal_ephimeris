@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "system_slug": "arabic-albohali",
+  "title": "Arabic (Abu Ali al-Khayyat / Albohali, Judgments of Nativities) — computable procedure v0.1",
+  "source_file": "inbox/arabic--albohali-judgments-of-nativities.md (FULL TEXT pushed)",
+  "source_sha256": "b20dc8f142b1029e0498076466693d11eaf9a7b2f5af15c5774efa4f045ec5f9",
+  "provenance_chain": "Abu Ali al-Khayyat (9th c. Arabic) -> Joachim Heller Latin (1546) -> James Holden English -> Project Markdown (27-10-2026). As recorded in MD §1.1; checksum discrepancy flagged in source itself (recorded f778d64c vs export 7a7e53a4) — PARTIAL, not reconciled.",
+  "conflicts": [
+   "AA-C1 Source checksum discrepancy recorded in MD §1.1 (f778d64c vs 7a7e53a4) — kept as recorded.",
+   "AA-C2 Albohali gives years tiers (greater/medium/lesser) without numbers; values supplied from Zoller/Valens tables in engine — labelled borrowing, not Albohali text."
+  ],
+  "census": {
+   "chapters": 50,
+   "appendix": "Masha'allah Book of Nativities (§4, separately attributed)",
+   "lines": 2826
+  }
+ },
+ "chapters": [
+  "Chapter 1 – Rearing of Children",
+  "Chapter 2 – The Hyleg and the Knowledge of the Length of life",
+  "Chapter 3 – The Alcochoden and What it Signifies About life",
+  "Chapter 4 – Years",
+  "Chapter 5 – The Native's Quality of Mind",
+  "Chapter 6 – Nativities of Kings",
+  "Chapter 7 – The Native's Prosperity and adversity",
+  "Chapter 8 – The Time of the Native's good Fortune",
+  "Chapter 9 – The Sources of the Native's Prosperity",
+  "Chapter 10 – The Native's Circumstances, and the Things Signified of the First House",
+  "Chapter 11 – The Native's Wealth and its Sources, and the Things Signified by the Second House",
+  "Chapter 12 – The Fortune of the Brothers",
+  "Chapter 13 – The Number of Brothers",
+  "Chapter 14 – The Reputation and Mobility of the Brothers",
+  "Chapter 15 – The Mutual Friendship or Hatred of the Brothers",
+  "Chapter 16 – The Fortune of the Parents, and the Things Signified by the Fourth House",
+  "Chapter 17 – The Length of Life of the father",
+  "Chapter 18 – The Length of Lift of the Mother",
+  "Chapter 19 – Finding the Hyleg for the Life of the Parents",
+  "Chapter 20 – The Status of the Children, and the Things Signified by the Fifth House",
+  "Chapter 21 – The Time of the Children",
+  "Chapter 22 – The Native's Slaves and Subordinates, and the Significations of the Sixth House",
+  "Chapter 23 – The Native's Luck with Animals and Cattle",
+  "Chapter 24 – The Native's Infirmity and Its Causes",
+  "Chapter 25 – Matrimonial Matters and their Causes, and the Things Signified by the Seventh House",
+  "Chapter 26 – The Things Signified by the Part of Marriage",
+  "Chapter 27 – The Native's Travel and Trips, and the Things Signified by the Ninth House",
+  "Chapter 28 – Utility or Loss on a Trip",
+  "Chapter 29 – The Native's Law and Religion, and his Dreams",
+  "Chapter 30 – The Native's Dignity and Work, and the Things Signified by the Tenth house",
+  "Chapter 31 – The Native's Place in the Kingdom",
+  "Chapter 32 – The native's Prosperity and Power",
+  "Chapter 33 – The Native’s Profession",
+  "Chapter 34 – The Native's Audacity and Courage",
+  "Chapter 35 – Friends",
+  "Chapter 36 – Enemies, and the Things Signified by the Twelfth House",
+  "Chapter 37 – The Quality of Death and its Occasions",
+  "Chapter 38 – The General Way or Method of Judgment of the Twelve Houses of Heaven",
+  "Chapter 39 – Saturn in Its On Domicile and In Those of the Other Planets in Diurnal and Nocturnal Nativities",
+  "Chapter 40 – Jupiter in Its Own Domicile and in Those of the Other Planets",
+  "Chapter 41 – Mars in Its Own Domicile and in Those of the Other Planets",
+  "Chapter 42 – The Sun in its Own Domicile aid in the Domiciles of the Other Planets",
+  "Chapter 43 – Venus in Its own Douche and in Those of the Other Planets",
+  "Chapter 44 – Mercury is Its Own Domicile and In Those of the Other Planets",
+  "Chapter 45 – The Moon in Its Own Domicile and in Those of the Other Planets",
+  "Chapter 46 – The Lord of the Hour",
+  "Chapter 47 – The Significations of the Planets in the Individual Houses of the Natal Chart",
+  "Chapter 48 – The Head and Tail of the Dragon of the Moon in the Twelve Houses of Heaven",
+  "Chapter 49 – The Effects and Indications of the Part of Fortune in the Twelve Houses of the Natal Horoscope",
+  "Chapter 50 – The Rest of the Accidental Dignities or Debilities of the Part of fortune"
+ ],
+ "hyleg_procedure": {
+  "source": "ch.2 ALBOHALI_JN_C02",
+  "diurnal_order": [
+   "sun",
+   "moon",
+   "ascendant (new-moon nativities)",
+   "part of fortune",
+   "prenatal syzygy degree"
+  ],
+  "nocturnal_order": [
+   "moon",
+   "sun",
+   "part of fortune (full-moon nativities)",
+   "prenatal syzygy degree"
+  ],
+  "eligibility": "angle or succedent; luminaries also masculine/feminine sign or quarter; must be aspected by a lord of the five dignities (domicile/term/exaltation/triplicity/face); points (ASC/PoF/syzygy) exempt from gender rule",
+  "no_hyleg": "native frail, short-lived"
+ },
+ "alcochoden_procedure": {
+  "source": "ch.3 ALBOHALI_JN_C03",
+  "rule": "aspecting dignity lord of hyleg; if several, most dignities + closest in degrees",
+  "self_exceptions": [
+   "Sun in Aries/Leo with no lord aspecting",
+   "Moon in Cancer/Taurus with no lord aspecting"
+  ],
+  "years_tiers": {
+   "angle": "greater (major)",
+   "succedent": "medium (media)",
+   "cadent": "lesser (minor)"
+  },
+  "conversions": "not oriental: greater->medium; occidental+peregrine: medium->minor; +retrograde+combust: years/months -> months/days; North Node +1/4, South Node -1/4"
+ },
+ "years_adjustment": {
+  "source": "ch.4 ALBOHALI_JN_C04",
+  "rule": "benefic conj/trine/sextile adds its lesser years (strength-scaled years/months/days); malefic conj/square/opposition subtracts; benefic square/opp and malefic trine/sextile neutral; Mercury follows company; Mars impedes most; then direct hyleg by ascensions to malefic bodies/rays = destruction point"
+ }
+}

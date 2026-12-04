@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 3: western-renaissance-cardan)",
-  "version": "0.4.0"
+  "updated": "2026-12-04 (round 4: arabic-albohali)",
+  "version": "0.5.0"
  },
  "systems": [
   {
@@ -71,6 +71,16 @@
    "data": "systems/western-renaissance-cardan/data.json",
    "conflicts_open": 2,
    "note": "Round 3 2026-12-04: full text in inbox/; 243 aphorisms indexed, numbering contiguous; no numeric tables (presupposes Zoller/Valens definitions); provenance chain PARTIAL."
+  },
+  {
+   "slug": "arabic-albohali",
+   "name": "Arabic (Abu Ali al-Khayyat / Albohali, Judgments of Nativities)",
+   "divisions": 50,
+   "frame": "tropical; natal judgments",
+   "status": "MIGRATED",
+   "data": "systems/arabic-albohali/data.json",
+   "conflicts_open": 2,
+   "note": "Round 4 2026-12-04: full text in inbox/; hyleg/alcochoden/years procedure implemented (primary source behind Zoller S10); years values borrowed from Zoller/Valens tables (AA-C2)."
   },
   {
    "conflicts_open": 0,
