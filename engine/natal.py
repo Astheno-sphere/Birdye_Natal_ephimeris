@@ -18,7 +18,8 @@ from .timekeeping import time_record
 SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
          "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
 
-HOUSE_SYSTEMS = {"placidus": b"P", "whole_sign": b"W", "equal": b"E", "koch": b"K"}
+HOUSE_SYSTEMS = {"placidus": b"P", "whole_sign": b"W", "equal": b"E", "koch": b"K",
+                 "alcabitius": b"B", "regiomontanus": b"R", "campanus": b"C"}
 
 
 def sign_of(longitude_deg: float) -> dict:

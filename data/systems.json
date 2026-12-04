@@ -1,1 +1,146 @@
-{"cross_system_hypotheses":[{"claim":"28-fold lunar divisions (manazil/nakshatra-28/xiu) share origin or borrowing","id":"X1","needs":"dated transmission evidence per hop","tier":"UNVERIFIED"},{"claim":"Sindhind -> Baghdad -> Cordoba -> Latin Picatrix chain","id":"X2","needs":"primary locus per hop (in islamic-manazil notes)","tier":"PARTIAL"},{"claim":"Tropical vs sidereal same-name divergence ~24 deg today","id":"X3","needs":"computed; every edge must state frame+epoch","tier":"VERIFIED"},{"claim":"Planetary hours (Chaldean order) shared across Islamic/Hebrew/Latin","id":"X4","needs":"RULE consistency check per system MD","tier":"UNVERIFIED"}],"meta":{"rule":"Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.","title":"Birdye systems registry — machine-readable (viz source of truth)","updated":"2026-12-04","version":"0.1.0"},"systems":[{"conflicts_open":30,"data":"systems/islamic-manazil/mansions.json","divisions":28,"frame":"tropical (medieval convention); sidereal toggle","name":"Islamic lunar mansions (manazil al-qamar)","note":"Migrated from ~/workspace/moon-mansions (verified 2026-10-31..2026-11-11). Shams ch.2, Usul Ilm al-Huruf, al-Jawahir al-Lamma'a absorbed. Angels/incenses partial; see systems/islamic-manazil/README.md","slug":"islamic-manazil","status":"MIGRATED"},{"conflicts_open":0,"data":null,"divisions":27,"frame":"sidereal (ayanamsa TBD by MD)","name":"Vedic / Jyotisha","note":"Awaiting Arshad MD","slug":"vedic-jyotisha","status":"REGISTERED"},{"conflicts_open":0,"data":null,"divisions":12,"frame":"tropical","name":"Western / Hellenistic","note":"Awaiting Arshad MD","slug":"western-hellenistic","status":"REGISTERED"},{"conflicts_open":0,"data":null,"divisions":28,"frame":"TBD by MD","name":"Chinese (xiu / BaZi / Zi Wei)","note":"Awaiting Arshad MD","slug":"chinese-xiu-bazi","status":"REGISTERED"},{"conflicts_open":0,"data":null,"divisions":36,"frame":"sidereal star-based (epoch-critical)","name":"Egyptian decans","note":"Awaiting Arshad MD","slug":"egyptian-decans","status":"REGISTERED"},{"conflicts_open":0,"data":null,"divisions":12,"frame":"historical","name":"Babylonian (historical layer)","note":"Awaiting Arshad MD; HIST claims feed timeline","slug":"babylonian","status":"REGISTERED"},{"conflicts_open":0,"data":null,"divisions":null,"frame":"tropical","name":"Persian / Pahlavi electional chain","note":"Partially in islamic-manazil transmission notes; needs own MD","slug":"persian-pahlavi","status":"REGISTERED"},{"conflicts_open":0,"data":null,"divisions":28,"frame":"TBD by MD","name":"Hebrew / Sepher ha-Levanah (Liber Lunae)","note":"Highest-value angel source per islamic-manazil SOURCES (Sloane MS 3826)","slug":"hebrew-levanah","status":"REGISTERED"},{"conflicts_open":0,"data":null,"divisions":null,"frame":"calendrical (non-positional)","name":"Mayan calendrical","note":"Must not be forced onto degree wheel","slug":"mayan-calendar","status":"REGISTERED"},{"conflicts_open":0,"data":null,"divisions":null,"frame":"tropical","name":"Modern / Uranian","note":"Hypotheticals are RULE claims","slug":"modern-uranian","status":"REGISTERED"}]}
+{
+ "cross_system_hypotheses": [
+  {
+   "claim": "28-fold lunar divisions (manazil/nakshatra-28/xiu) share origin or borrowing",
+   "id": "X1",
+   "needs": "dated transmission evidence per hop",
+   "tier": "UNVERIFIED"
+  },
+  {
+   "claim": "Sindhind -> Baghdad -> Cordoba -> Latin Picatrix chain",
+   "id": "X2",
+   "needs": "primary locus per hop (in islamic-manazil notes)",
+   "tier": "PARTIAL"
+  },
+  {
+   "claim": "Tropical vs sidereal same-name divergence ~24 deg today",
+   "id": "X3",
+   "needs": "computed; every edge must state frame+epoch",
+   "tier": "VERIFIED"
+  },
+  {
+   "claim": "Planetary hours (Chaldean order) shared across Islamic/Hebrew/Latin",
+   "id": "X4",
+   "needs": "RULE consistency check per system MD",
+   "tier": "UNVERIFIED"
+  }
+ ],
+ "meta": {
+  "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
+  "title": "Birdye systems registry — machine-readable (viz source of truth)",
+  "updated": "2026-12-04 (round 1: western-medieval-zoller)",
+  "version": "0.2.0"
+ },
+ "systems": [
+  {
+   "conflicts_open": 30,
+   "data": "systems/islamic-manazil/mansions.json",
+   "divisions": 28,
+   "frame": "tropical (medieval convention); sidereal toggle",
+   "name": "Islamic lunar mansions (manazil al-qamar)",
+   "note": "Migrated from ~/workspace/moon-mansions (verified 2026-10-31..2026-11-11). Shams ch.2, Usul Ilm al-Huruf, al-Jawahir al-Lamma'a absorbed. Angels/incenses partial; see systems/islamic-manazil/README.md",
+   "slug": "islamic-manazil",
+   "status": "MIGRATED"
+  },
+  {
+   "slug": "western-medieval-zoller",
+   "name": "Western medieval natal (Zoller course corpus)",
+   "divisions": 12,
+   "frame": "tropical geocentric; Alcabitius + Whole Sign",
+   "status": "MIGRATED",
+   "data": "systems/western-medieval-zoller/data.json",
+   "conflicts_open": 5,
+   "note": "Round 1 2026-12-04: 3512 rules indexed; computable definitions extracted (dignities/terms/firdaria/lots); faces PARTIAL (Figure 5D missing); full MD preserved locally in inbox/, not pushed."
+  },
+  {
+   "conflicts_open": 0,
+   "data": null,
+   "divisions": 27,
+   "frame": "sidereal (ayanamsa TBD by MD)",
+   "name": "Vedic / Jyotisha",
+   "note": "Awaiting Arshad MD",
+   "slug": "vedic-jyotisha",
+   "status": "REGISTERED"
+  },
+  {
+   "conflicts_open": 0,
+   "data": null,
+   "divisions": 12,
+   "frame": "tropical",
+   "name": "Western / Hellenistic",
+   "note": "Awaiting Arshad MD",
+   "slug": "western-hellenistic",
+   "status": "REGISTERED"
+  },
+  {
+   "conflicts_open": 0,
+   "data": null,
+   "divisions": 28,
+   "frame": "TBD by MD",
+   "name": "Chinese (xiu / BaZi / Zi Wei)",
+   "note": "Awaiting Arshad MD",
+   "slug": "chinese-xiu-bazi",
+   "status": "REGISTERED"
+  },
+  {
+   "conflicts_open": 0,
+   "data": null,
+   "divisions": 36,
+   "frame": "sidereal star-based (epoch-critical)",
+   "name": "Egyptian decans",
+   "note": "Awaiting Arshad MD",
+   "slug": "egyptian-decans",
+   "status": "REGISTERED"
+  },
+  {
+   "conflicts_open": 0,
+   "data": null,
+   "divisions": 12,
+   "frame": "historical",
+   "name": "Babylonian (historical layer)",
+   "note": "Awaiting Arshad MD; HIST claims feed timeline",
+   "slug": "babylonian",
+   "status": "REGISTERED"
+  },
+  {
+   "conflicts_open": 0,
+   "data": null,
+   "divisions": null,
+   "frame": "tropical",
+   "name": "Persian / Pahlavi electional chain",
+   "note": "Partially in islamic-manazil transmission notes; needs own MD",
+   "slug": "persian-pahlavi",
+   "status": "REGISTERED"
+  },
+  {
+   "conflicts_open": 0,
+   "data": null,
+   "divisions": 28,
+   "frame": "TBD by MD",
+   "name": "Hebrew / Sepher ha-Levanah (Liber Lunae)",
+   "note": "Highest-value angel source per islamic-manazil SOURCES (Sloane MS 3826)",
+   "slug": "hebrew-levanah",
+   "status": "REGISTERED"
+  },
+  {
+   "conflicts_open": 0,
+   "data": null,
+   "divisions": null,
+   "frame": "calendrical (non-positional)",
+   "name": "Mayan calendrical",
+   "note": "Must not be forced onto degree wheel",
+   "slug": "mayan-calendar",
+   "status": "REGISTERED"
+  },
+  {
+   "conflicts_open": 0,
+   "data": null,
+   "divisions": null,
+   "frame": "tropical",
+   "name": "Modern / Uranian",
+   "note": "Hypotheticals are RULE claims",
+   "slug": "modern-uranian",
+   "status": "REGISTERED"
+  }
+ ]
+}

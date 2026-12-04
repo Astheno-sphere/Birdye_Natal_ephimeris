@@ -5,3 +5,6 @@ __pycache__/
 .pytest_cache/
 *.muse-github-snapshot-sync.json
 *.muse-github-snapshot-sync.json.tmp-*
+# Teaching originals preserved locally; git carries derived definitions only
+inbox/*.md
+!inbox/README.md
