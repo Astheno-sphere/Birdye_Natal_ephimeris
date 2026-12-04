@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 12: modern-george)",
-  "version": "0.13.0"
+  "updated": "2026-12-04 (round 13: modern-obert)",
+  "version": "0.14.0"
  },
  "systems": [
   {
@@ -251,6 +251,16 @@
    "data": "systems/modern-george/data.json",
    "conflicts_open": 1,
    "note": "Round 12 weave 2026-12-04: full text uploaded by Arshad; secondary synthesis — releasing cross-check gated vs Valens engine."
+  },
+  {
+   "slug": "modern-obert",
+   "name": "Modern synthesis (Obert, Working Guide of Traditional Natal Astrology)",
+   "divisions": 27,
+   "frame": "tropical; traditional natal",
+   "status": "MIGRATED",
+   "data": "systems/modern-obert/data.json",
+   "conflicts_open": 1,
+   "note": "Round 13 weave 2026-12-04: full text uploaded by Arshad; secondary synthesis, triplicity/almuten cross-checks gated."
   }
  ]
 }

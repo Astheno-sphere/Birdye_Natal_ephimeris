@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "system_slug": "modern-obert",
+  "title": "Modern synthesis (Charles Obert, Complete Working Guide of Traditional Natal Astrology) — cross-check layer v0.1",
+  "source_file": "inbox/A_Complete_Working_Guide_of_Traditional_Natal_Astrology_by_Charles.md (FULL TEXT on git, uploaded by Arshad)",
+  "source_sha256": "11a88c7d8b00d273852afb46599a5ee9efe2554590b32e770f79cdacf99f8433",
+  "provenance": "Charles Obert (modern traditional-astrology synthesis) -> Project Markdown. SECONDARY source (DG-C1 discipline applies).",
+  "census": {
+   "chapters": 27,
+   "lines": 2747
+  },
+  "conflicts": [
+   "CO-C1 Secondary synthesis: verify against primaries before promotion."
+  ]
+ },
+ "chapters": [
+  "Chapter 1: General Introduction",
+  "Chapter 2: How traditional Western astrology is different from modern",
+  "Chapter 3: History and Philosophy",
+  "Chapter 4: The Worldview of Traditional Astrology",
+  "Chapter 5: The Language of Traditional Astrology",
+  "Chapter 6: The Building Blocks - Introduction",
+  "Chapter 7: Astrology and Sacred Geometry",
+  "Chapter 8: The Thema Mundi",
+  "Chapter 9: Organizing Concepts",
+  "Chapter 10: Number Symbolism",
+  "Chapter 11: The Four elements",
+  "Chapter 12: Benefic and Malefic",
+  "Chapter 13: Sect",
+  "Chapter 14: Essential Dignities",
+  "Chapter 15: Modes and Angularity",
+  "Chapter 16: Planets",
+  "Chapter 17: The Signs",
+  "Chapter 18: The Houses",
+  "Chapter 19: Aspects",
+  "Chapter 20: Reception",
+  "Chapter 21: The Lots or Arabic Parts",
+  "Chapter 22: Evaluation Rules",
+  "Chapter 23: Interpretation Principles from Morin",
+  "Chapter 24: Aphorisms",
+  "Chapter 25: Introduction to Interpretation Outline",
+  "Chapter 26: Chart Interpretation Outline",
+  "Chapter 27: Examples of Interpretation"
+ ],
+ "cross_checks": {
+  "triplicities": "Dorothean day/night/participating table (Ch.14) = Zoller ZOD-0098 (gated)",
+  "almuten_scoring": "5/4/3/2/1 (Ch.14) — 5th attestation",
+  "faces": "Chaldean sequence described Mars-first-Aries to Mars-last-Pisces (Ch.14)",
+  "term_totals": "Obert states term totals = planetary periods (Ch.14) — round-5 arithmetic"
+ }
+}
