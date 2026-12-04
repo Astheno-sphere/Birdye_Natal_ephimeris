@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Birdye — Bird-Eye Wheels v0.1</title>
+<style>
+ body{background:#0b0b0f;color:#e8e4d8;font-family:ui-monospace,Menlo,monospace;margin:24px}
+ h1{font-size:15px;letter-spacing:.12em;text-transform:uppercase}
+ .meta{font-size:12px;color:#9a958a;max-width:760px;line-height:1.6}
+ svg{display:block;margin:16px auto}
+ text{fill:#cfc9ba;font-size:8.5px}
+ .ring-label{fill:#8f8a7d;font-size:9px;letter-spacing:.2em}
+</style></head><body>
+<h1>Birdye · Bird-Eye Wheels v0.1</h1>
+<div class="meta" id="meta"></div>
+<svg id="wheel" width="760" height="760" viewBox="0 0 760 760"></svg>
+<div class="meta">Rings (outside→in): zodiac 12 · Islamic manazil 28 (tropical equal division) ·
+Chaldean decans 36 · Egyptian terms 60. Pointers: Moon (long hand), Sun (short hand).
+Every sector boundary computed from gated data.json files; snapshot time labelled above.
+Conflicts between systems are recorded in the repo, not smoothed here.</div>
+<script>
+const P = {"generated_utc": "2026-12-04T11:36:00+00:00", "frame": "geocentric tropical apparent ecliptic-of-date (Swiss Ephemeris)", "moon_lon": 201.11092857662572, "sun_lon": 252.32367984668767, "moon_mansion": 16, "countdowns_h": {"next_manzil": 8.37, "next_sign": 16.16, "next_decan": 16.16}, "rings": {"zodiac": [{"name": "Aries", "start": 0.0, "end": 30.0}, {"name": "Taurus", "start": 30.0, "end": 60.0}, {"name": "Gemini", "start": 60.0, "end": 90.0}, {"name": "Cancer", "start": 90.0, "end": 120.0}, {"name": "Leo", "start": 120.0, "end": 150.0}, {"name": "Virgo", "start": 150.0, "end": 180.0}, {"name": "Libra", "start": 180.0, "end": 210.0}, {"name": "Scorpio", "start": 210.0, "end": 240.0}, {"name": "Sagittarius", "start": 240.0, "end": 270.0}, {"name": "Capricorn", "start": 270.0, "end": 300.0}, {"name": "Aquarius", "start": 300.0, "end": 330.0}, {"name": "Pisces", "start": 330.0, "end": 360.0}], "manazil": [{"name": "1. al-Shara\u1e6dayn", "start": 0.0, "end": 12.857143}, {"name": "2. al-Bu\u1e6dayn", "start": 12.857143, "end": 25.714286}, {"name": "3. al-Thurayy\u0101", "start": 25.714286, "end": 38.571429}, {"name": "4. al-Dabar\u0101n", "start": 38.571429, "end": 51.428571}, {"name": "5. al-Haq\u02bfa", "start": 51.428571, "end": 64.285714}, {"name": "6. al-Han\u02bfa", "start": 64.285714, "end": 77.142857}, {"name": "7. al-Dhir\u0101\u02bf", "start": 77.142857, "end": 90.0}, {"name": "8. al-Nathra", "start": 90.0, "end": 102.857143}, {"name": "9. al-\u1e6carf", "start": 102.857143, "end": 115.714286}, {"name": "10. al-Jabha", "start": 115.714286, "end": 128.571429}, {"name": "11. al-Zubra", "start": 128.571429, "end": 141.428571}, {"name": "12. al-\u1e62arfa", "start": 141.428571, "end": 154.285714}, {"name": "13. al-\u02bfAww\u0101'", "start": 154.285714, "end": 167.142857}, {"name": "14. al-Sim\u0101k al-A\u02bfzal", "start": 167.142857, "end": 180.0}, {"name": "15. al-Ghafr", "start": 180.0, "end": 192.857143}, {"name": "16. al-Zub\u0101n\u0101", "start": 192.857143, "end": 205.714286}, {"name": "17. al-Ikl\u012bl", "start": 205.714286, "end": 218.571429}, {"name": "18. al-Qalb", "start": 218.571429, "end": 231.428571}, {"name": "19. al-Shawla", "start": 231.428571, "end": 244.285714}, {"name": "20. al-Na\u02bf\u0101'im", "start": 244.285714, "end": 257.142857}, {"name": "21. al-Balda", "start": 257.142857, "end": 270.0}, {"name": "22. Sa\u02bfd al-Dh\u0101bi\u1e25", "start": 270.0, "end": 282.857143}, {"name": "23. Sa\u02bfd Bula\u02bf", "start": 282.857143, "end": 295.714286}, {"name": "24. Sa\u02bfd al-Su\u02bf\u016bd", "start": 295.714286, "end": 308.571429}, {"name": "25. Sa\u02bfd al-Akhbiya", "start": 308.571429, "end": 321.428571}, {"name": "26. al-Fargh al-Muqaddam", "start": 321.428571, "end": 334.285714}, {"name": "27. al-Fargh al-Mu'akhkhar", "start": 334.285714, "end": 347.142857}, {"name": "28. al-Rish\u0101\u02be", "start": 347.142857, "end": 360.0}], "decans": [{"name": "mars", "start": 0.0, "end": 10.0}, {"name": "sun", "start": 10.0, "end": 20.0}, {"name": "venus", "start": 20.0, "end": 30.0}, {"name": "mercury", "start": 30.0, "end": 40.0}, {"name": "moon", "start": 40.0, "end": 50.0}, {"name": "saturn", "start": 50.0, "end": 60.0}, {"name": "jupiter", "start": 60.0, "end": 70.0}, {"name": "mars", "start": 70.0, "end": 80.0}, {"name": "sun", "start": 80.0, "end": 90.0}, {"name": "venus", "start": 90.0, "end": 100.0}, {"name": "mercury", "start": 100.0, "end": 110.0}, {"name": "moon", "start": 110.0, "end": 120.0}, {"name": "saturn", "start": 120.0, "end": 130.0}, {"name": "jupiter", "start": 130.0, "end": 140.0}, {"name": "mars", "start": 140.0, "end": 150.0}, {"name": "sun", "start": 150.0, "end": 160.0}, {"name": "venus", "start": 160.0, "end": 170.0}, {"name": "mercury", "start": 170.0, "end": 180.0}, {"name": "moon", "start": 180.0, "end": 190.0}, {"name": "saturn", "start": 190.0, "end": 200.0}, {"name": "jupiter", "start": 200.0, "end": 210.0}, {"name": "mars", "start": 210.0, "end": 220.0}, {"name": "sun", "start": 220.0, "end": 230.0}, {"name": "venus", "start": 230.0, "end": 240.0}, {"name": "mercury", "start": 240.0, "end": 250.0}, {"name": "moon", "start": 250.0, "end": 260.0}, {"name": "saturn", "start": 260.0, "end": 270.0}, {"name": "jupiter", "start": 270.0, "end": 280.0}, {"name": "mars", "start": 280.0, "end": 290.0}, {"name": "sun", "start": 290.0, "end": 300.0}, {"name": "venus", "start": 300.0, "end": 310.0}, {"name": "mercury", "start": 310.0, "end": 320.0}, {"name": "moon", "start": 320.0, "end": 330.0}, {"name": "saturn", "start": 330.0, "end": 340.0}, {"name": "jupiter", "start": 340.0, "end": 350.0}, {"name": "mars", "start": 350.0, "end": 360.0}], "terms": [{"name": "jupiter", "start": 0.0, "end": 6.0}, {"name": "venus", "start": 6.0, "end": 12.0}, {"name": "mercury", "start": 12.0, "end": 20.0}, {"name": "mars", "start": 20.0, "end": 25.0}, {"name": "saturn", "start": 25.0, "end": 30.0}, {"name": "venus", "start": 30.0, "end": 38.0}, {"name": "mercury", "start": 38.0, "end": 44.0}, {"name": "jupiter", "start": 44.0, "end": 52.0}, {"name": "saturn", "start": 52.0, "end": 57.0}, {"name": "mars", "start": 57.0, "end": 60.0}, {"name": "mercury", "start": 60.0, "end": 66.0}, {"name": "jupiter", "start": 66.0, "end": 72.0}, {"name": "venus", "start": 72.0, "end": 77.0}, {"name": "mars", "start": 77.0, "end": 84.0}, {"name": "saturn", "start": 84.0, "end": 90.0}, {"name": "mars", "start": 90.0, "end": 97.0}, {"name": "venus", "start": 97.0, "end": 103.0}, {"name": "mercury", "start": 103.0, "end": 109.0}, {"name": "jupiter", "start": 109.0, "end": 116.0}, {"name": "saturn", "start": 116.0, "end": 120.0}, {"name": "jupiter", "start": 120.0, "end": 126.0}, {"name": "venus", "start": 126.0, "end": 131.0}, {"name": "saturn", "start": 131.0, "end": 138.0}, {"name": "mercury", "start": 138.0, "end": 144.0}, {"name": "mars", "start": 144.0, "end": 150.0}, {"name": "mercury", "start": 150.0, "end": 157.0}, {"name": "venus", "start": 157.0, "end": 167.0}, {"name": "jupiter", "start": 167.0, "end": 171.0}, {"name": "mars", "start": 171.0, "end": 178.0}, {"name": "saturn", "start": 178.0, "end": 180.0}, {"name": "saturn", "start": 180.0, "end": 186.0}, {"name": "mercury", "start": 186.0, "end": 194.0}, {"name": "jupiter", "start": 194.0, "end": 201.0}, {"name": "venus", "start": 201.0, "end": 208.0}, {"name": "mars", "start": 208.0, "end": 210.0}, {"name": "mars", "start": 210.0, "end": 217.0}, {"name": "venus", "start": 217.0, "end": 221.0}, {"name": "mercury", "start": 221.0, "end": 229.0}, {"name": "jupiter", "start": 229.0, "end": 234.0}, {"name": "saturn", "start": 234.0, "end": 240.0}, {"name": "jupiter", "start": 240.0, "end": 252.0}, {"name": "venus", "start": 252.0, "end": 257.0}, {"name": "mercury", "start": 257.0, "end": 261.0}, {"name": "saturn", "start": 261.0, "end": 266.0}, {"name": "mars", "start": 266.0, "end": 270.0}, {"name": "mercury", "start": 270.0, "end": 277.0}, {"name": "jupiter", "start": 277.0, "end": 284.0}, {"name": "venus", "start": 284.0, "end": 292.0}, {"name": "saturn", "start": 292.0, "end": 296.0}, {"name": "mars", "start": 296.0, "end": 300.0}, {"name": "mercury", "start": 300.0, "end": 307.0}, {"name": "venus", "start": 307.0, "end": 313.0}, {"name": "jupiter", "start": 313.0, "end": 320.0}, {"name": "mars", "start": 320.0, "end": 325.0}, {"name": "saturn", "start": 325.0, "end": 330.0}, {"name": "venus", "start": 330.0, "end": 342.0}, {"name": "jupiter", "start": 342.0, "end": 346.0}, {"name": "mercury", "start": 346.0, "end": 349.0}, {"name": "mars", "start": 349.0, "end": 358.0}, {"name": "saturn", "start": 358.0, "end": 360.0}]}};
+const svg = document.getElementById('wheel');
+const NS = 'http://www.w3.org/2000/svg';
+const cx = 380, cy = 380;
+function el(tag, attrs){ const e=document.createElementNS(NS,tag);
+  for(const k in attrs) e.setAttribute(k, attrs[k]); return e; }
+function pt(r, deg){ const a=(deg-90)*Math.PI/180; return [cx+r*Math.cos(a), cy+r*Math.sin(a)]; }
+function arc(r0, r1, a0, a1, fill, stroke){
+  const [x0,y0]=pt(r1,a0), [x1,y1]=pt(r1,a1), [x2,y2]=pt(r0,a1), [x3,y3]=pt(r0,a0);
+  const large = (a1-a0)>180?1:0;
+  return el('path',{d:`M${x0},${y0} A${r1},${r1} 0 ${large} 1 ${x1},${y1} L${x2},${y2} A${r0},${r0} 0 ${large} 0 ${x3},${y3} Z`,
+    fill:fill, stroke:stroke||'#2a2a33','stroke-width':0.6}); }
+function label(r, deg, txt, anchor){
+  const [x,y]=pt(r,deg); const t=el('text',{x:x,y:y,'text-anchor':anchor||'middle',
+    transform:`rotate(${deg} ${x} ${y})`}); t.textContent=txt; return t; }
+const RINGS = [
+  {key:'zodiac',  r0:322, r1:368, names:true,  hue:38},
+  {key:'manazil', r0:262, r1:320, names:true,  hue:150},
+  {key:'decans',  r0:222, r1:260, names:false, hue:210},
+  {key:'terms',   r0:182, r1:220, names:false, hue:275},
+];
+for(const ring of RINGS){
+  const segs = P.rings[ring.key];
+  segs.forEach((s,i)=>{
+    const active = P.moon_lon>=s.start && P.moon_lon<s.end;
+    const fill = active ? `hsl(${ring.hue} 55% 38%)` : `hsl(${ring.hue} 22% ${i%2?16:12}%)`;
+    svg.appendChild(arc(ring.r0, ring.r1, s.start, s.end, fill));
+    if(ring.names && (s.end-s.start)>=12) svg.appendChild(label((ring.r0+ring.r1)/2, (s.start+s.end)/2, s.name));
+  });
+  const t=el('text',{x:cx,y:cy-ring.r1-4,'text-anchor':'middle',class:'ring-label'});
+  t.textContent=ring.key.toUpperCase(); svg.appendChild(t);
+}
+// degree ticks
+for(let d=0; d<360; d+=10){ const [x0,y0]=pt(368,d), [x1,y1]=pt(d%30?374:380,d);
+  svg.appendChild(el('line',{x1:x0,y1:y0,x2:x1,y2:y1,stroke:'#55534a','stroke-width':0.7})); }
+// pointers
+function pointer(lon, r, color, w){ const [x,y]=pt(r,lon);
+  svg.appendChild(el('line',{x1:cx,y1:cy,x2:x,y2:y,stroke:color,'stroke-width':w}));
+  svg.appendChild(el('circle',{cx:x,cy:y,r:4,fill:color})); }
+pointer(P.sun_lon, 200, '#e8b93e', 2.5);
+pointer(P.moon_lon, 368, '#e8e4d8', 2.5);
+svg.appendChild(el('circle',{cx:cx,cy:cy,r:5,fill:'#e8e4d8'}));
+document.getElementById('meta').textContent =
+ `Snapshot ${P.generated_utc} · ${P.frame} · Moon ${P.moon_lon.toFixed(2)}° (manzil ${P.moon_mansion}) · Sun ${P.sun_lon.toFixed(2)}° · ` +
+ `next manzil in ${P.countdowns_h.next_manzil}h · next sign in ${P.countdowns_h.next_sign}h · next decan in ${P.countdowns_h.next_decan}h`;
+</script></body></html>
