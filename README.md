@@ -7,12 +7,13 @@ Birdye does the opposite: one ephemeris, many systems, every claim
 source-checked, every disagreement kept visible.
 
 **Status (2026-12-04):** architecture scaffold + working ephemeris core.
-Five systems migrated: Islamic lunar mansions (28 manazil), Western
+Six systems migrated: Islamic lunar mansions (28 manazil), Western
 medieval natal (Zoller corpus, round 1 — dignities, terms, lots,
 firdaria computable; 3,512 rules indexed), Western Hellenistic
 (Valens Anthologies, round 2 — distributions + zodiacal releasing),
-Western Renaissance (Cardan aphorisms, round 3 — 243 indexed), and
-Arabic Albohali (round 4 — hyleg/alcochoden longevity engine).
+Western Renaissance (Cardan aphorisms, round 3 — 243 indexed),
+Arabic Albohali (round 4 — hyleg/alcochoden longevity engine), and
+Greek Ptolemy (round 5 — three term tables recomputed).
 Full teaching texts live in `inbox/` on git. Remaining systems are
 registered empty slots awaiting Arshad's teaching MDs.
 

@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 4: arabic-albohali)",
-  "version": "0.5.0"
+  "updated": "2026-12-04 (round 5: greek-ptolemy)",
+  "version": "0.6.0"
  },
  "systems": [
   {
@@ -81,6 +81,16 @@
    "data": "systems/arabic-albohali/data.json",
    "conflicts_open": 2,
    "note": "Round 4 2026-12-04: full text in inbox/; hyleg/alcochoden/years procedure implemented (primary source behind Zoller S10); years values borrowed from Zoller/Valens tables (AA-C2)."
+  },
+  {
+   "slug": "greek-ptolemy",
+   "name": "Greek (Ptolemy, Tetrabiblos, Robbins)",
+   "divisions": 61,
+   "frame": "tropical; 4 books",
+   "status": "MIGRATED",
+   "data": "systems/greek-ptolemy/data.json",
+   "conflicts_open": 5,
+   "note": "Round 5 2026-12-04: full text in inbox/; 3 term tables recomputed (Egyptian=Zoller 12/12, totals=major years); X6 narrowed, X8 Fortune + X9 prorogator conflicts vs later systems."
   },
   {
    "conflicts_open": 0,
