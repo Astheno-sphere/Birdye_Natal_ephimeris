@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 2: western-hellenistic-valens; full texts pushed)",
-  "version": "0.3.0"
+  "updated": "2026-12-04 (round 3: western-renaissance-cardan)",
+  "version": "0.4.0"
  },
  "systems": [
   {
@@ -61,6 +61,16 @@
    "data": "systems/western-hellenistic-valens/data.json",
    "conflicts_open": 3,
    "note": "Round 2 2026-12-04: full text in inbox/; terms/minor periods/zodiacal releasing computable; X6 Libra terms + X7 Venus years conflicts vs Zoller."
+  },
+  {
+   "slug": "western-renaissance-cardan",
+   "name": "Western Renaissance (Cardano, Seven Segments, Coley)",
+   "divisions": 243,
+   "frame": "tropical; aphorism corpus",
+   "status": "MIGRATED",
+   "data": "systems/western-renaissance-cardan/data.json",
+   "conflicts_open": 2,
+   "note": "Round 3 2026-12-04: full text in inbox/; 243 aphorisms indexed, numbering contiguous; no numeric tables (presupposes Zoller/Valens definitions); provenance chain PARTIAL."
   },
   {
    "conflicts_open": 0,

@@ -1,0 +1,1491 @@
+{
+ "meta": {
+  "system_slug": "western-renaissance-cardan",
+  "title": "Western Renaissance (Cardano, Seven Segments, Coley translation) — aphorism index v0.1",
+  "source_file": "inbox/western--cardan-seven-segments.md (FULL TEXT pushed)",
+  "source_sha256": "e8c6c53239b1195d310fd68c0d951903cf004494462ab08704297c782fd3e848",
+  "provenance_chain": "Girolamo Cardano (1501-1576, Latin) -> Henry Coley translation (1675) -> Valerie N. Livina edition (2006) -> DOCX -> Project Markdown (27-10-2026). Chain as recorded in MD §1.1; NOT verified against originals (tier PARTIAL).",
+  "source_recorded_sha256_docx": "1e80061a624001014ef3c1aa901546d9962eabe65d3d68002dfa1e7b6be9adda (as recorded in MD; MD itself states neither hash is a verified checksum of the original DOCX)",
+  "conflicts": [
+   "WC-C1 Title 'Seven Segments' vs nine titled chapters in source — retained unreconciled per MD §1.1 itself.",
+   "WC-C2 Editorial commentary (Livina) is appended inside aphorism bodies without typographic separation in places — aphorism text vs commentary boundary is PARTIAL; index gists come from headings only."
+  ],
+  "census": {
+   "aphorisms": 243,
+   "chapters": 9,
+   "lines": 1725
+  }
+ },
+ "chapters": {
+  "1": "General aphorisms",
+  "2": "Nativities",
+  "3": "Revolutions",
+  "4": "Decumbitures, diseases, physic",
+  "5": "Elections",
+  "6": "Eclipses and comets",
+  "7": "Weather, meteors",
+  "8": "Husbandry",
+  "9": "General accidents"
+ },
+ "aphorism_index": [
+  {
+   "chapter": 1,
+   "n": 1,
+   "gist": "Life is short, Art long, Experience not easily obtained, Judgement difficult, and therefore it is...",
+   "line": 377
+  },
+  {
+   "chapter": 1,
+   "n": 2,
+   "gist": "The Principles of Art are three",
+   "line": 383
+  },
+  {
+   "chapter": 1,
+   "n": 3,
+   "gist": "There are some things perfectly known, as the Circle of Ascension, some in a competent measure, as...",
+   "line": 388
+  },
+  {
+   "chapter": 1,
+   "n": 4,
+   "gist": "It is much worse for an Artist to conceive he knows those things which he is ignorant of",
+   "line": 393
+  },
+  {
+   "chapter": 1,
+   "n": 5,
+   "gist": "Mean learning with an excellent judgement, avails more than a mean judgement with the greatest...",
+   "line": 398
+  },
+  {
+   "chapter": 1,
+   "n": 6,
+   "gist": "He that has too great a conceit of himself will be apt to fall into many errors in his judgement",
+   "line": 403
+  },
+  {
+   "chapter": 1,
+   "n": 7,
+   "gist": "He that would truly promote Art must insist as much on the confutation of false opinions delivered by...",
+   "line": 408
+  },
+  {
+   "chapter": 1,
+   "n": 8,
+   "gist": "An Astrologer is so far only true and honest, as he depends in his conjectures on principles of...",
+   "line": 413
+  },
+  {
+   "chapter": 1,
+   "n": 9,
+   "gist": "Truths of themselves are to be desired, for Science itself is a certain good, now the expectation of...",
+   "line": 419
+  },
+  {
+   "chapter": 1,
+   "n": 10,
+   "gist": "Heaven is the instrument of the most High God, whereby he acts upon, and governs inferior things",
+   "line": 424
+  },
+  {
+   "chapter": 1,
+   "n": 11,
+   "gist": "He that asserts things that can never be proved by experience is deceived and ambitious, but thus it...",
+   "line": 429
+  },
+  {
+   "chapter": 1,
+   "n": 12,
+   "gist": "It is all one as to promoting of Art, etc., and the knowledge thereof, either from Nativities known,...",
+   "line": 434
+  },
+  {
+   "chapter": 1,
+   "n": 13,
+   "gist": "He that goes about to destroy Art, is far worse than he that is unskilled in it, for his mind is full...",
+   "line": 440
+  },
+  {
+   "chapter": 1,
+   "n": 14,
+   "gist": "Men may be said almost to be compelled by the stars, even in voluntary actions, by means of their...",
+   "line": 445
+  },
+  {
+   "chapter": 1,
+   "n": 15,
+   "gist": "Always deliver judgements from the Stars in general terms, or if thou dost otherwise let it be when...",
+   "line": 450
+  },
+  {
+   "chapter": 1,
+   "n": 16,
+   "gist": "We ought not to use arguments or tedious discourses in giving judgement, much less flatteries, but...",
+   "line": 455
+  },
+  {
+   "chapter": 1,
+   "n": 17,
+   "gist": "A main reason why events are so rarely foretold by Astrologers, is because the Art is yet but...",
+   "line": 460
+  },
+  {
+   "chapter": 1,
+   "n": 18,
+   "gist": "When true genitures exactly taken in accidents prove false or absurd, and not agreeable to the things...",
+   "line": 465
+  },
+  {
+   "chapter": 1,
+   "n": 19,
+   "gist": "Generals are to be gathered from Singulars, and Singulars from Generals, and an Artist ought always...",
+   "line": 470
+  },
+  {
+   "chapter": 1,
+   "n": 20,
+   "gist": "The strength and efficacy of Fixed Stars is to be considered from their magnitude, their splendours,...",
+   "line": 475
+  },
+  {
+   "chapter": 1,
+   "n": 21,
+   "gist": "The Light of the time is the Sun in the day, and morning twilight",
+   "line": 480
+  },
+  {
+   "chapter": 1,
+   "n": 22,
+   "gist": "When a Planet is within five degrees of the cusp of any house, it shall be accounted to have virtue...",
+   "line": 485
+  },
+  {
+   "chapter": 1,
+   "n": 23,
+   "gist": "Not only Trines and Sextiles may be counted friendly aspects, but even Squares and Oppositions too,...",
+   "line": 490
+  },
+  {
+   "chapter": 2,
+   "n": 1,
+   "gist": "A Child is then said to be born when first it breathes in air at its month, when outside its mother's...",
+   "line": 504
+  },
+  {
+   "chapter": 2,
+   "n": 2,
+   "gist": "Those that have the Luminaries unfortunate in Angles will be apt to commit suicide",
+   "line": 509
+  },
+  {
+   "chapter": 2,
+   "n": 3,
+   "gist": "Those that have Saturn in Opposition to Jupiter, will never enjoy peace, and those that have the...",
+   "line": 514
+  },
+  {
+   "chapter": 2,
+   "n": 4,
+   "gist": "Those that have Saturn and Mars in the same part of the Zodiac will be liable, in the course of their...",
+   "line": 520
+  },
+  {
+   "chapter": 2,
+   "n": 5,
+   "gist": "Fixed Signs give learning; with the exception of Scorpio; Common Signs, manners and conversation,...",
+   "line": 526
+  },
+  {
+   "chapter": 2,
+   "n": 6,
+   "gist": "If the Ascendant be one of those Signs called \"Mute\", and Mercury in one that is not humane, with any...",
+   "line": 531
+  },
+  {
+   "chapter": 2,
+   "n": 7,
+   "gist": "He that hath the Moon in Taurus in the second separating from the Square or Opposition of Jupiter,...",
+   "line": 536
+  },
+  {
+   "chapter": 2,
+   "n": 8,
+   "gist": "When the Abscissor, cutter off of life, or killing Planet, is on the Ecliptic, and an Infortune in an...",
+   "line": 541
+  },
+  {
+   "chapter": 2,
+   "n": 9,
+   "gist": "When an Infortune is posited on the cusp of the seventh house, the Native will be liable to great...",
+   "line": 546
+  },
+  {
+   "chapter": 2,
+   "n": 10,
+   "gist": "Aries ascending, signifies the Natives to be handsome, and of a grave composed temper, but Scorpio on...",
+   "line": 551
+  },
+  {
+   "chapter": 2,
+   "n": 11,
+   "gist": "When the Moon is in Scorpio in Square of Saturn in Leo, or in Opposition to him when he is partially...",
+   "line": 556
+  },
+  {
+   "chapter": 2,
+   "n": 12,
+   "gist": "If the Dragon's Tail be with Saturn in Square of the Moon, and she is Cadent, the Native will be...",
+   "line": 561
+  },
+  {
+   "chapter": 2,
+   "n": 13,
+   "gist": "When Jupiter is in the Sixth house, Retrograde, and the Lord of the Second Peregrine, and no...",
+   "line": 566
+  },
+  {
+   "chapter": 2,
+   "n": 14,
+   "gist": "He that has Mars in his Ascendant shall be exposed to many dangers, and commonly receives, at some...",
+   "line": 571
+  },
+  {
+   "chapter": 2,
+   "n": 15,
+   "gist": "Mercury mixing his beams with Mars, is a great argument of a violent death",
+   "line": 576
+  },
+  {
+   "chapter": 2,
+   "n": 16,
+   "gist": "If Jupiter and the Moon in any nativity shall be very weak and afflicted though other positions seem...",
+   "line": 581
+  },
+  {
+   "chapter": 2,
+   "n": 17,
+   "gist": "When Venus is with Saturn and beholds the Lord of the Ascendant, the Native is inclined to Sodomy, or...",
+   "line": 586
+  },
+  {
+   "chapter": 2,
+   "n": 18,
+   "gist": "When Venus and Jupiter shall be in the Seventh, the Moon beholding them in her own dignities, and the...",
+   "line": 591
+  },
+  {
+   "chapter": 2,
+   "n": 19,
+   "gist": "The Moon full of light in Conjunction with Mars, makes the Native to be counted a fool",
+   "line": 596
+  },
+  {
+   "chapter": 2,
+   "n": 20,
+   "gist": "Venus in the heart of the Sun gives vast honours and dignities, the same may be hoped for, if a...",
+   "line": 601
+  },
+  {
+   "chapter": 2,
+   "n": 21,
+   "gist": "The Moon in the Seventh house renders Natives subject to the Falling-sickness, and sometimes when she...",
+   "line": 606
+  },
+  {
+   "chapter": 2,
+   "n": 22,
+   "gist": "Bastards and supposititious children have frequently the Ascendant in aspect with the Moon, and not...",
+   "line": 611
+  },
+  {
+   "chapter": 2,
+   "n": 23,
+   "gist": "When Jupiter shall be in the tenth in Trine of Mars, and strong",
+   "line": 618
+  },
+  {
+   "chapter": 2,
+   "n": 24,
+   "gist": "When any Planet shall be partly on the cusp of the Seventh in his own house, the Native's death will...",
+   "line": 623
+  },
+  {
+   "chapter": 2,
+   "n": 25,
+   "gist": "The Infortunes in Angles denote a public death, or a sudden one",
+   "line": 628
+  },
+  {
+   "chapter": 2,
+   "n": 26,
+   "gist": "The Sun and Mars peregrine or the Dragon's Tail in the Second, signifies that the Native shall...",
+   "line": 633
+  },
+  {
+   "chapter": 2,
+   "n": 27,
+   "gist": "When the Moon in Opposition to the Sun is joined with nebulous stars, the Native will have some...",
+   "line": 639
+  },
+  {
+   "chapter": 2,
+   "n": 28,
+   "gist": "The compound rays of Jupiter, Venus, Mercury, and the Moon, give the greatest grace and sweetness of...",
+   "line": 644
+  },
+  {
+   "chapter": 2,
+   "n": 29,
+   "gist": "That person will scarce make a prosperous end, or persevere long in any eminent degree, who has not...",
+   "line": 650
+  },
+  {
+   "chapter": 2,
+   "n": 30,
+   "gist": "The fifth sign from the Ascendant signifies the Native's children, because it is of the same nature...",
+   "line": 655
+  },
+  {
+   "chapter": 2,
+   "n": 31,
+   "gist": "The Moon with the Dragon's Tail in a Nativity gives suspicion of the mother's honesty, and hints that...",
+   "line": 660
+  },
+  {
+   "chapter": 2,
+   "n": 32,
+   "gist": "Whoever has Jupiter in aspect with the Sun, will be proud and haughty, and yet shall have little...",
+   "line": 665
+  },
+  {
+   "chapter": 2,
+   "n": 33,
+   "gist": "The Nativities of women in matters appertaining to life, are like those of men, but as to fortune,...",
+   "line": 670
+  },
+  {
+   "chapter": 2,
+   "n": 34,
+   "gist": "A woman who has Mars with Moon cannot be chaste and pure",
+   "line": 675
+  },
+  {
+   "chapter": 2,
+   "n": 35,
+   "gist": "In complete Nativities the Moon returns to the sign ascending at conception, or its opposite, or to...",
+   "line": 680
+  },
+  {
+   "chapter": 2,
+   "n": 36,
+   "gist": "When Mars or the Moon shall be with the Dragon's Head or Tail in the twelfth, and The Sun and Jupiter...",
+   "line": 685
+  },
+  {
+   "chapter": 2,
+   "n": 37,
+   "gist": "When Mars is Lord of a Woman's Ascendant, and Venus posited in it, or Venus is Lady of it, and Mars...",
+   "line": 690
+  },
+  {
+   "chapter": 2,
+   "n": 38,
+   "gist": "The Lord of the Ascendant in the combust way (Via Combusta), shows that the Native will be much...",
+   "line": 696
+  },
+  {
+   "chapter": 2,
+   "n": 39,
+   "gist": "If Infortunes be in the tenth house, peregrine, and not friendly to the Ascendant, the Native will be...",
+   "line": 701
+  },
+  {
+   "chapter": 2,
+   "n": 40,
+   "gist": "All Planets above the Earth, make a man illustrious and generally known far and near, and being all...",
+   "line": 706
+  },
+  {
+   "chapter": 2,
+   "n": 41,
+   "gist": "Those that have the Moon, Lady of the Ascendant under the Earth, with the \"Tail of the Lion\" and the...",
+   "line": 711
+  },
+  {
+   "chapter": 2,
+   "n": 42,
+   "gist": "Mercury in Pisces lays an impediment on the tongue, making a man absurd in his speech and uttering...",
+   "line": 717
+  },
+  {
+   "chapter": 2,
+   "n": 43,
+   "gist": "Whoever is born on the day of the Vernal Equinox at noon, shall by that testimony alone, become great...",
+   "line": 722
+  },
+  {
+   "chapter": 2,
+   "n": 44,
+   "gist": "Women that have their Ascendant, Moon, Mars, Venus, and Mercury in double-bodied signs, have...",
+   "line": 727
+  },
+  {
+   "chapter": 2,
+   "n": 45,
+   "gist": "Jupiter very potent in a geniture always promises some extraordinary happiness, and if he be in the...",
+   "line": 732
+  },
+  {
+   "chapter": 2,
+   "n": 46,
+   "gist": "Famous are those persons in whose Nativities the Moon receives the light of many Planets, or is...",
+   "line": 738
+  },
+  {
+   "chapter": 2,
+   "n": 47,
+   "gist": "When The Sun and Jupiter rule in the ninth, and over the places of Mercury, the Moon, and Ascendant,...",
+   "line": 743
+  },
+  {
+   "chapter": 2,
+   "n": 48,
+   "gist": "Jupiter and the Sun in the second house, give a gallant, noble, free spirit",
+   "line": 748
+  },
+  {
+   "chapter": 2,
+   "n": 49,
+   "gist": "When the Lord of the figure of a Nativity shall be Retrograde, and both ways Cadent",
+   "line": 753
+  },
+  {
+   "chapter": 2,
+   "n": 50,
+   "gist": "An Artist may more easily and certainly judge of a man's Nativity, than of the weather, because he...",
+   "line": 758
+  },
+  {
+   "chapter": 2,
+   "n": 51,
+   "gist": "The Sun in Leo alone raises a man, at least scarce ever suffers him to want or beg, and if the same...",
+   "line": 763
+  },
+  {
+   "chapter": 2,
+   "n": 52,
+   "gist": "If Cancer ascend, and the Moon be in Moveable or Common signs, especially remote from an Angle, the...",
+   "line": 768
+  },
+  {
+   "chapter": 2,
+   "n": 53,
+   "gist": "Venus in the house or exaltation of Mars is always a sign of filthy Lust",
+   "line": 773
+  },
+  {
+   "chapter": 2,
+   "n": 54,
+   "gist": "The Moon in Aquarius or Pisces makes the Native to be disliked by Princes, Grandees and the upper ten",
+   "line": 779
+  },
+  {
+   "chapter": 2,
+   "n": 55,
+   "gist": "When the Lord of the Midheaven separates by Retrogradation from the Lord of the Ascendant, the...",
+   "line": 784
+  },
+  {
+   "chapter": 2,
+   "n": 56,
+   "gist": "A Native of a City having the same sign and degree ascending with that City, shall in that place, by...",
+   "line": 789
+  },
+  {
+   "chapter": 2,
+   "n": 57,
+   "gist": "When the Lord of the second applies to the Lord of the Ascendant",
+   "line": 794
+  },
+  {
+   "chapter": 2,
+   "n": 58,
+   "gist": "When the Lord of the Ascendant beholds the Sun with a friendly aspect or is Oriental next to the Sun,...",
+   "line": 799
+  },
+  {
+   "chapter": 2,
+   "n": 59,
+   "gist": "When several children have the same accidents and fortune, if it be in their childhood, it may be...",
+   "line": 805
+  },
+  {
+   "chapter": 2,
+   "n": 60,
+   "gist": "Mars in moveable Signs makes people hasty and choleric, but nowhere more than in Cancer, nor less...",
+   "line": 811
+  },
+  {
+   "chapter": 2,
+   "n": 61,
+   "gist": "Saturn in the Twelfth threatens the gout",
+   "line": 817
+  },
+  {
+   "chapter": 2,
+   "n": 62,
+   "gist": "If the Moon be between Mars and The Sun or with them, the Native will almost exchange his cradle for...",
+   "line": 822
+  },
+  {
+   "chapter": 2,
+   "n": 63,
+   "gist": "If the Moon separates from an Infortune, the Native will suffer many diseases in nursing, and...",
+   "line": 827
+  },
+  {
+   "chapter": 2,
+   "n": 64,
+   "gist": "Whoever has Venus not well posited",
+   "line": 832
+  },
+  {
+   "chapter": 2,
+   "n": 65,
+   "gist": "Watery Signs; but especially, and above all others, Scorpio, make traitors ; and therefore if the...",
+   "line": 837
+  },
+  {
+   "chapter": 2,
+   "n": 66,
+   "gist": "Mars is seldom joined with Mercury for good, for he makes people naughty and impudent, yet...",
+   "line": 842
+  },
+  {
+   "chapter": 2,
+   "n": 67,
+   "gist": "Mars unfortunate in the Ninth, signifies liars and atheists",
+   "line": 847
+  },
+  {
+   "chapter": 2,
+   "n": 68,
+   "gist": "He that has Mercury well posited but the Moon afflicted shall understand well, but deliberate ill,...",
+   "line": 852
+  },
+  {
+   "chapter": 2,
+   "n": 69,
+   "gist": "When Venus shall be too powerful in a geniture, and in places of the Infortunes, inconveniences are...",
+   "line": 857
+  },
+  {
+   "chapter": 2,
+   "n": 70,
+   "gist": "When the Moon and Mercury, and Lord of the Ascendant shall be all in double-bodied Signs, the Native...",
+   "line": 863
+  },
+  {
+   "chapter": 2,
+   "n": 71,
+   "gist": "When Saturn and Mars behold each other, and the Luminaries be posited in the sixth, eighth, or...",
+   "line": 868
+  },
+  {
+   "chapter": 2,
+   "n": 72,
+   "gist": "When the Moon is in the Mid-heaven in Capricorn, and Saturn or Mars in the fourth, the Native will be...",
+   "line": 873
+  },
+  {
+   "chapter": 2,
+   "n": 73,
+   "gist": "When Venus is with Saturn and Mars, and in opposition to the place of the Moon, the Native shall be...",
+   "line": 878
+  },
+  {
+   "chapter": 2,
+   "n": 74,
+   "gist": "For the profession or Art of the Native we must consider the Planet which being Oriental first makes...",
+   "line": 883
+  },
+  {
+   "chapter": 2,
+   "n": 75,
+   "gist": "A prime cause of men leading single live is the combustion of the Moon in their Nativities with...",
+   "line": 889
+  },
+  {
+   "chapter": 2,
+   "n": 76,
+   "gist": "Mars and Mercury evilly disposed, and in conjunction with the Moon, signifies Thieves and Robbers,...",
+   "line": 894
+  },
+  {
+   "chapter": 2,
+   "n": 77,
+   "gist": "When the Moon is joined to Saturn in an Angle, the Native though a grandee will be reduced to poverty",
+   "line": 900
+  },
+  {
+   "chapter": 2,
+   "n": 78,
+   "gist": "Let him that has Mars in the second house beware of concerning himself in merchandise",
+   "line": 905
+  },
+  {
+   "chapter": 2,
+   "n": 79,
+   "gist": "He that hath a Nativity unfortunate for riches and honour, and yet the Moon in conjunction with an...",
+   "line": 910
+  },
+  {
+   "chapter": 2,
+   "n": 80,
+   "gist": "When Venus is in the eleventh, Mercury in the twelfth, the Sun in the horoscope, Jupiter in the...",
+   "line": 915
+  },
+  {
+   "chapter": 2,
+   "n": 81,
+   "gist": "Saturn, Mars, and the Dragon's Head in the fourth, betoken sudden Death",
+   "line": 920
+  },
+  {
+   "chapter": 2,
+   "n": 82,
+   "gist": "When the Moon in a nocturnal Geniture passes by her beams from Mars to Saturn, many inconveniences...",
+   "line": 925
+  },
+  {
+   "chapter": 2,
+   "n": 83,
+   "gist": "Those persons are like to prove learned in whose nativities Saturn, Venus, Jupiter, and the Moon, do...",
+   "line": 930
+  },
+  {
+   "chapter": 2,
+   "n": 84,
+   "gist": "When the Sun peregrine in \"Corde Coeli\" shall be in square of the Moon in the Seventh, the Native...",
+   "line": 936
+  },
+  {
+   "chapter": 2,
+   "n": 85,
+   "gist": "In all Nativities examine exactly all the Moon's condition in relation to the three ways whereby she...",
+   "line": 942
+  },
+  {
+   "chapter": 2,
+   "n": 86,
+   "gist": "When Infortunes are in Angles, and Fortunes in Succeedent houses, or the Moon combust, and the Lord...",
+   "line": 947
+  },
+  {
+   "chapter": 2,
+   "n": 87,
+   "gist": "When the Moon, Venus and Mars are altogether in conjunction, it is a fit time to bring Neros and such...",
+   "line": 952
+  },
+  {
+   "chapter": 2,
+   "n": 88,
+   "gist": "Jupiter elevated and a little infortunated, destroys the Native's children, but preserves his estate",
+   "line": 957
+  },
+  {
+   "chapter": 2,
+   "n": 89,
+   "gist": "When Saturn does not threaten a violent death, yet if he be in, or lord of the seventh or eighth...",
+   "line": 962
+  },
+  {
+   "chapter": 2,
+   "n": 90,
+   "gist": "Infortunes peregrine in the Seventh house, having dominions in the Ascendant, denote the deaths of...",
+   "line": 967
+  },
+  {
+   "chapter": 2,
+   "n": 91,
+   "gist": "The number of a Native's wives (where only one at once is lawful) is to be found out not only from...",
+   "line": 973
+  },
+  {
+   "chapter": 2,
+   "n": 92,
+   "gist": "When Mars and Mercury afflict the Lord of the Seventh, being elevated above him, the Native will kill...",
+   "line": 978
+  },
+  {
+   "chapter": 2,
+   "n": 93,
+   "gist": "If in a woman's nativity Mars shall be under the Sunbeams, she will be apt to play the Harlot with...",
+   "line": 984
+  },
+  {
+   "chapter": 2,
+   "n": 94,
+   "gist": "Infortunes afflicting the place of children, if they be but a little weak, the Native may have children",
+   "line": 990
+  },
+  {
+   "chapter": 2,
+   "n": 95,
+   "gist": "When the Lord of the Geniture is an Infortune and does not behold the place of children, or being a...",
+   "line": 995
+  },
+  {
+   "chapter": 2,
+   "n": 96,
+   "gist": "When Mercury is under the earth he has greater efficacy in relation to giving Arts and Sciences, but...",
+   "line": 1000
+  },
+  {
+   "chapter": 2,
+   "n": 97,
+   "gist": "When Mars is exactly on the cusp of the Mid-heaven, and has no dominion in the Ascendant, if the...",
+   "line": 1005
+  },
+  {
+   "chapter": 2,
+   "n": 98,
+   "gist": "When it happens that the Significators of persons of quality well posited in their own genitures, are...",
+   "line": 1010
+  },
+  {
+   "chapter": 2,
+   "n": 99,
+   "gist": "Nativities which can never be good, are such as have both the Infortunes in the same place joined to...",
+   "line": 1016
+  },
+  {
+   "chapter": 3,
+   "n": 1,
+   "gist": "Revolutions may be said to be accomplished five ways, first, by the return of the Sun to the same...",
+   "line": 1035
+  },
+  {
+   "chapter": 3,
+   "n": 2,
+   "gist": "When the Dragon's Tail in a Nativity unfortunately beholds the Lord of the Ascendant and in a...",
+   "line": 1046
+  },
+  {
+   "chapter": 3,
+   "n": 3,
+   "gist": "When the Infortunes are strong in the Chart, and the Moon applies to a powerful fixed Star of the...",
+   "line": 1052
+  },
+  {
+   "chapter": 3,
+   "n": 4,
+   "gist": "Revolutions may produce effects happening in the years following, either because one year is...",
+   "line": 1057
+  },
+  {
+   "chapter": 3,
+   "n": 5,
+   "gist": "When the Ascendant of a Revolution is the same with that of the Person's Nativity, something promised...",
+   "line": 1062
+  },
+  {
+   "chapter": 3,
+   "n": 6,
+   "gist": "If in a Revolution the Lord of the Geniture Retrograde (if he be one of the Inferiors), begins to be...",
+   "line": 1068
+  },
+  {
+   "chapter": 3,
+   "n": 7,
+   "gist": "When Jupiter in a Revolution beholds the Moon or Venus, or be in an Angle in either of their places...",
+   "line": 1073
+  },
+  {
+   "chapter": 3,
+   "n": 8,
+   "gist": "When in a Person's Revolution whose only significator of life was debilitated in the Chart, the...",
+   "line": 1078
+  },
+  {
+   "chapter": 3,
+   "n": 9,
+   "gist": "If a Geniture be weak as to life, and three Planets be joined in a Revolution, there is imminent...",
+   "line": 1084
+  },
+  {
+   "chapter": 3,
+   "n": 10,
+   "gist": "When at ripe Age a Revolution shall have Venus in Sextile of Mercury, who was joined to her in the...",
+   "line": 1089
+  },
+  {
+   "chapter": 3,
+   "n": 11,
+   "gist": "When in the hour of a Revolution the Superior Planets or others shall be joined in the place of a...",
+   "line": 1094
+  },
+  {
+   "chapter": 3,
+   "n": 12,
+   "gist": "When the Moon is joined with Saturn in a Revolution, and he casts a square to the Ascendant, such...",
+   "line": 1099
+  },
+  {
+   "chapter": 3,
+   "n": 13,
+   "gist": "The additions that are made by the procession of the sun in an annual Revolution, transfer the...",
+   "line": 1104
+  },
+  {
+   "chapter": 3,
+   "n": 14,
+   "gist": "When the Moon agreeing with Saturn in the Chart, or being with any other Planet in his dignities, if...",
+   "line": 1109
+  },
+  {
+   "chapter": 3,
+   "n": 15,
+   "gist": "When the houses of the Ascendant or Moon in the Chart shall be in square or opposition to the...",
+   "line": 1115
+  },
+  {
+   "chapter": 3,
+   "n": 16,
+   "gist": "The particular times of accidents happening are to be found out from annual and monthly revolutions...",
+   "line": 1120
+  },
+  {
+   "chapter": 3,
+   "n": 17,
+   "gist": "Fatal will that year he to the Native's health, when in the Revolution many of the Hylegicals come to...",
+   "line": 1125
+  },
+  {
+   "chapter": 3,
+   "n": 18,
+   "gist": "If any Planet be afflicted in an annual revolution, the effects will appear when he shall apply by...",
+   "line": 1130
+  },
+  {
+   "chapter": 3,
+   "n": 19,
+   "gist": "The Revolution of a year is one thing in time, which is the return of the Sun to the same point from...",
+   "line": 1136
+  },
+  {
+   "chapter": 4,
+   "n": 1,
+   "gist": "In sickness, the Ascendant shall signify the Patient, the seventh house the disease, the Luminaries...",
+   "line": 1152
+  },
+  {
+   "chapter": 4,
+   "n": 2,
+   "gist": "When the Moon applies to Planets of a nature contrary to that of the distemper, especially if they be...",
+   "line": 1157
+  },
+  {
+   "chapter": 4,
+   "n": 3,
+   "gist": "When the Moon in the beginning of a sickness (which is called the Decumbiture of the Patient) shall...",
+   "line": 1162
+  },
+  {
+   "chapter": 4,
+   "n": 4,
+   "gist": "Mars, Jupiter, and Venus rule the blood",
+   "line": 1168
+  },
+  {
+   "chapter": 4,
+   "n": 5,
+   "gist": "Saturn causes long diseases; Venus indifferent, Mercury various ones; the Moon such as return after a...",
+   "line": 1174
+  },
+  {
+   "chapter": 4,
+   "n": 6,
+   "gist": "When you find the Figure at the beginning of a grievous distemper to appear much more mild and...",
+   "line": 1179
+  },
+  {
+   "chapter": 4,
+   "n": 7,
+   "gist": "It is necessary to consider the Lunations preceding the disease and thence likewise to take...",
+   "line": 1184
+  },
+  {
+   "chapter": 4,
+   "n": 8,
+   "gist": "If you find a Person after the age of 50 years labor under strong and frequent diseases, you may...",
+   "line": 1189
+  },
+  {
+   "chapter": 4,
+   "n": 9,
+   "gist": "When the Moon is in a fixed sign physic works the less, and if in Aries, Taurus, or Capricorn it will...",
+   "line": 1194
+  },
+  {
+   "chapter": 4,
+   "n": 10,
+   "gist": "In Purging, it is best that both the Moon and Lord of the Ascendant descend and be under the Earth",
+   "line": 1202
+  },
+  {
+   "chapter": 4,
+   "n": 11,
+   "gist": "Purging, Vomiting, Bleeding, Making use of issues, etc., ought to be done while the Moon is in moist...",
+   "line": 1207
+  },
+  {
+   "chapter": 4,
+   "n": 12,
+   "gist": "The significator of life in the Chart being strong in natural diseases helps very much, but in...",
+   "line": 1212
+  },
+  {
+   "chapter": 4,
+   "n": 13,
+   "gist": "When the Moon is with Venus, Choler is better and more safely expelled",
+   "line": 1217
+  },
+  {
+   "chapter": 4,
+   "n": 14,
+   "gist": "Every immoderate Position of the Heavens to Persons weak and aged, brings death",
+   "line": 1222
+  },
+  {
+   "chapter": 4,
+   "n": 15,
+   "gist": "If a disease begin when the Moon is in opposition to the Sun, it is by reason of superfluity of humors",
+   "line": 1227
+  },
+  {
+   "chapter": 4,
+   "n": 16,
+   "gist": "The Infortunes being Oriental, cause Diseases",
+   "line": 1232
+  },
+  {
+   "chapter": 4,
+   "n": 17,
+   "gist": "Venus with Saturn in the seventh and Mars elevated above them both, causes barrenness in men, and...",
+   "line": 1237
+  },
+  {
+   "chapter": 4,
+   "n": 18,
+   "gist": "Sagittarius and Gemini signify Diseases that come with falling, as Swooning, Falling-sickness,...",
+   "line": 1242
+  },
+  {
+   "chapter": 4,
+   "n": 19,
+   "gist": "When at the beginning of a disease the Luminaries are both with the Infortunes, or in opposition to...",
+   "line": 1247
+  },
+  {
+   "chapter": 4,
+   "n": 20,
+   "gist": "From the Moon's applications to the Fortunes or good aspect of the Sun, the same being neither...",
+   "line": 1252
+  },
+  {
+   "chapter": 4,
+   "n": 21,
+   "gist": "Cold and dry diseases, such as are naturally long, are increased by Saturn",
+   "line": 1257
+  },
+  {
+   "chapter": 4,
+   "n": 22,
+   "gist": "A conjunction of the Luminaries in Aries, causes alteration and death, if Venus and Mercury be there...",
+   "line": 1262
+  },
+  {
+   "chapter": 4,
+   "n": 23,
+   "gist": "Mars in the Ascendant at the Decumbiture, makes the disease, swift, violent, afflicting the upper...",
+   "line": 1267
+  },
+  {
+   "chapter": 4,
+   "n": 24,
+   "gist": "From the first hour of the day (or one in the morning inclusive) till six, blood predominates, whence...",
+   "line": 1273
+  },
+  {
+   "chapter": 4,
+   "n": 25,
+   "gist": "Saturn in Fiery Signs when the Sun is weak causes hectic fevers",
+   "line": 1278
+  },
+  {
+   "chapter": 4,
+   "n": 26,
+   "gist": "Mischievous fevers are caused when the Sun is Afflicted in Leo, but if otherwise he be fortified they...",
+   "line": 1284
+  },
+  {
+   "chapter": 4,
+   "n": 27,
+   "gist": "Watery signs threaten Putrid fevers of very bad continuance if Mars (especially combust) have any...",
+   "line": 1289
+  },
+  {
+   "chapter": 4,
+   "n": 28,
+   "gist": "It will be a fatal time to suffer amputation or lose any member when the moon is in an oblique sign...",
+   "line": 1294
+  },
+  {
+   "chapter": 4,
+   "n": 29,
+   "gist": "A tedious travail and delivery in child-birth is to be expected, when the Moon is aspected by the...",
+   "line": 1299
+  },
+  {
+   "chapter": 4,
+   "n": 30,
+   "gist": "Venus is cold in the second degree, and moist in the third",
+   "line": 1304
+  },
+  {
+   "chapter": 4,
+   "n": 31,
+   "gist": "The special Significator of a disease it that unfortunate Planet from whom the Significator separates...",
+   "line": 1310
+  },
+  {
+   "chapter": 4,
+   "n": 32,
+   "gist": "If the Lord of the Ascendant be an Infortune the sick will he unruly, but if he be a Fortune he will...",
+   "line": 1315
+  },
+  {
+   "chapter": 4,
+   "n": 33,
+   "gist": "The fifth house and its Lord, show the medicines, and their nature whether good or evil, proper or...",
+   "line": 1320
+  },
+  {
+   "chapter": 4,
+   "n": 34,
+   "gist": "As the Revolution of a year as to its ill significations, happens according to the directions from...",
+   "line": 1325
+  },
+  {
+   "chapter": 4,
+   "n": 35,
+   "gist": "Several Planets being Signiticators show that the distemper is complicated of several diseases",
+   "line": 1330
+  },
+  {
+   "chapter": 4,
+   "n": 36,
+   "gist": "The Significator of the disease in double-bodied signs signifies a relapse, or that it will change...",
+   "line": 1335
+  },
+  {
+   "chapter": 4,
+   "n": 37,
+   "gist": "The disease is desperate, when the Significator of the sick either in his Nativity or the...",
+   "line": 1340
+  },
+  {
+   "chapter": 4,
+   "n": 38,
+   "gist": "That sign in which the Significator of the disease is posited, and that to which he casts any aspect,...",
+   "line": 1345
+  },
+  {
+   "chapter": 4,
+   "n": 39,
+   "gist": "When Mercury is unfortunate he prejudice the phantasy and inward faculties, and thence threatens...",
+   "line": 1350
+  },
+  {
+   "chapter": 4,
+   "n": 40,
+   "gist": "It is a very bad sign when the Significator of the sickness is in the sixth, or the Lord of the sixth...",
+   "line": 1355
+  },
+  {
+   "chapter": 4,
+   "n": 41,
+   "gist": "Mercury significator of a disease in aspect with Saturn, or Saturn significator in aspect of Mercury,...",
+   "line": 1360
+  },
+  {
+   "chapter": 4,
+   "n": 42,
+   "gist": "A chronical disease (that is a disease which usually continues above a mouth) is ruled by the motion...",
+   "line": 1365
+  },
+  {
+   "chapter": 4,
+   "n": 43,
+   "gist": "For curing a member, the Moon and Lord of the Ascendant should be free from impediment, the sign that...",
+   "line": 1370
+  },
+  {
+   "chapter": 4,
+   "n": 44,
+   "gist": "Even the Fortunes in diseases may become Infortunes, viz., when the disease itself is of their...",
+   "line": 1375
+  },
+  {
+   "chapter": 5,
+   "n": 1,
+   "gist": "An Election signifies nothing or very little unless it correspond with the Nativity, and time wherein...",
+   "line": 1389
+  },
+  {
+   "chapter": 5,
+   "n": 2,
+   "gist": "If you would have anything kept secret let the Moon be under the Sun beams when you do it",
+   "line": 1394
+  },
+  {
+   "chapter": 5,
+   "n": 3,
+   "gist": "Make no new clothes, nor first put them on when the Moon is in Scorpio, especially if she be full of...",
+   "line": 1399
+  },
+  {
+   "chapter": 5,
+   "n": 4,
+   "gist": "When in an Election you cannot fit the Moon to two Planets that you have occasion for, at once, join...",
+   "line": 1404
+  },
+  {
+   "chapter": 5,
+   "n": 5,
+   "gist": "When you would suddenly finish a thing, place the Moon and significator in Moveable Signs, but if you...",
+   "line": 1409
+  },
+  {
+   "chapter": 5,
+   "n": 6,
+   "gist": "The best election a man can make is the place of his habitation",
+   "line": 1414
+  },
+  {
+   "chapter": 5,
+   "n": 7,
+   "gist": "Every man's geniture in some things agrees with, and in some differs from another's, we should...",
+   "line": 1420
+  },
+  {
+   "chapter": 5,
+   "n": 8,
+   "gist": "When the significators of journeys are in watery sign and the Infortunes (or the Fortunes themselves...",
+   "line": 1426
+  },
+  {
+   "chapter": 5,
+   "n": 9,
+   "gist": "You may sometimes use the Infortunes as Physicians do poisons, for they produce strong effects",
+   "line": 1431
+  },
+  {
+   "chapter": 5,
+   "n": 10,
+   "gist": "News or reports raised and spread abroad whilst the Moon is in the beginning of Scorpio or Capricorn...",
+   "line": 1436
+  },
+  {
+   "chapter": 5,
+   "n": 11,
+   "gist": "Do not begin to build whilst the Moon is in Scorpio or Pisces or when a southern sign ascends, nor...",
+   "line": 1441
+  },
+  {
+   "chapter": 5,
+   "n": 12,
+   "gist": "At Play and in War it is said that it is considerable for a man to have his face look towards a...",
+   "line": 1446
+  },
+  {
+   "chapter": 5,
+   "n": 13,
+   "gist": "In every Election let the Moon and Lord of the Ascendant be free from impediment or affliction",
+   "line": 1451
+  },
+  {
+   "chapter": 5,
+   "n": 14,
+   "gist": "But if when the Moon suffers some impediment from another Planet, thou art forced on that day to make...",
+   "line": 1456
+  },
+  {
+   "chapter": 5,
+   "n": 15,
+   "gist": "It is best to undertake journeys when the significators are in moveable signs, for they signify...",
+   "line": 1461
+  },
+  {
+   "chapter": 5,
+   "n": 16,
+   "gist": "It is an undeniable thing (in general) to deliver a petition or request to a great person when the...",
+   "line": 1466
+  },
+  {
+   "chapter": 6,
+   "n": 1,
+   "gist": "In an Eclipse, it is necessary to consider the strength of the Planet ruling it, for his...",
+   "line": 1485
+  },
+  {
+   "chapter": 6,
+   "n": 2,
+   "gist": "Eclipses of the sun have powerful effects, and therefore if they fall upon a very flourishing and...",
+   "line": 1490
+  },
+  {
+   "chapter": 6,
+   "n": 3,
+   "gist": "When at the time of an eclipse the significator of life in any person's Chart shall be within the...",
+   "line": 1495
+  },
+  {
+   "chapter": 6,
+   "n": 4,
+   "gist": "In general some Eclipses of the luminaries at the time or even before they happen raise showers and...",
+   "line": 1500
+  },
+  {
+   "chapter": 6,
+   "n": 5,
+   "gist": "A Comet usually foreshows the birth of famous persons in some time after to happen, for he is not...",
+   "line": 1505
+  },
+  {
+   "chapter": 6,
+   "n": 6,
+   "gist": "A Comet in the East, signifies the rise of some eminent lawgiver, in the Mid-heaven, of some very...",
+   "line": 1511
+  },
+  {
+   "chapter": 6,
+   "n": 7,
+   "gist": "Comets when they are immoveable, signify seditions, but when moveable they denote Foreign Wars, and...",
+   "line": 1516
+  },
+  {
+   "chapter": 6,
+   "n": 8,
+   "gist": "If a Comet appear whilst a woman pregnant, if it be either in the fourth, sixth, or eighth month,...",
+   "line": 1521
+  },
+  {
+   "chapter": 6,
+   "n": 9,
+   "gist": "No Eclipse whatsoever can threaten a scarcity or plague to the whole Earth, nor can the pestilence...",
+   "line": 1527
+  },
+  {
+   "chapter": 6,
+   "n": 10,
+   "gist": "Eclipses in the fourth house are more strong and efficacious than in the eighth or twelfth houses,...",
+   "line": 1532
+  },
+  {
+   "chapter": 6,
+   "n": 11,
+   "gist": "An Eclipse of the Moon extends its effects as many months, and of the Sun so many years, as it...",
+   "line": 1537
+  },
+  {
+   "chapter": 6,
+   "n": 12,
+   "gist": "An Eclipse has a threefold effect, first powerful by reason of the conjunction or opposition on which...",
+   "line": 1542
+  },
+  {
+   "chapter": 6,
+   "n": 13,
+   "gist": "Eclipses operate more forcibly on Cities, Provinces, and Kingdoms than on Particular persons of...",
+   "line": 1547
+  },
+  {
+   "chapter": 6,
+   "n": 14,
+   "gist": "When Eclipses happen or Comets appear in Earthly Signs they portend barrenness and scarcity by reason...",
+   "line": 1552
+  },
+  {
+   "chapter": 7,
+   "n": 1,
+   "gist": "When Saturn passes out of one sign into another, you may expect for several days together strange...",
+   "line": 1566
+  },
+  {
+   "chapter": 7,
+   "n": 2,
+   "gist": "When signs very different from the common course of nature appear about the Sun, or in or about the...",
+   "line": 1571
+  },
+  {
+   "chapter": 7,
+   "n": 3,
+   "gist": "A lunar chart of an exact Moon phase defines weather in the following week",
+   "line": 1576
+  },
+  {
+   "chapter": 7,
+   "n": 4,
+   "gist": "When Saturn is Combust in the houses of Mars, and Mars beholds him, he often begets conical figures...",
+   "line": 1581
+  },
+  {
+   "chapter": 7,
+   "n": 5,
+   "gist": "Saturn and Mars, Mars and the Sun, Mars and Mercury, cause hail",
+   "line": 1586
+  },
+  {
+   "chapter": 7,
+   "n": 6,
+   "gist": "Saturn with the Luminaries, Jupiter with Mercury and Mars with Venus, conjunctions and aspects, make...",
+   "line": 1591
+  },
+  {
+   "chapter": 7,
+   "n": 7,
+   "gist": "The chart for the beginning of winter is the Sun ingress into Capricorn which is cast for local...",
+   "line": 1596
+  },
+  {
+   "chapter": 7,
+   "n": 8,
+   "gist": "Whenever Saturn is joined to the Sun the heat is remitted and the cold increase",
+   "line": 1601
+  },
+  {
+   "chapter": 7,
+   "n": 9,
+   "gist": "When Mars and Mercury are joined and behold the Moon or Lord of the Ascendant in the 6th or 7th...",
+   "line": 1606
+  },
+  {
+   "chapter": 7,
+   "n": 10,
+   "gist": "That Star has a great efficacy on the air, to which the Moon shall be first joined after her...",
+   "line": 1611
+  },
+  {
+   "chapter": 7,
+   "n": 11,
+   "gist": "The mixture of the beams of Jupiter and Mars in moist signs gives Thunder and storms with sudden showers.",
+   "line": 1616
+  },
+  {
+   "chapter": 7,
+   "n": 12,
+   "gist": "Jupiter naturally raises North Winds, Saturn Easterly, Mars Western, Venus Southern, and Mercury...",
+   "line": 1621
+  },
+  {
+   "chapter": 8,
+   "n": 1,
+   "gist": "If you prune your vines when the Moon is at full in Taurus, Leo, Scorpio, Sagittarius, neither worms...",
+   "line": 1635
+  },
+  {
+   "chapter": 8,
+   "n": 2,
+   "gist": "Graft not Trees, when the Moon is waning, or not to be seen",
+   "line": 1640
+  },
+  {
+   "chapter": 8,
+   "n": 3,
+   "gist": "Fruits and Wood for use should be cut in the decrease of the Moon, but if you would have Timber to...",
+   "line": 1645
+  },
+  {
+   "chapter": 8,
+   "n": 4,
+   "gist": "For fire wood and what you would have grow quickly again, cut when the Waxing Moon is above the Earth...",
+   "line": 1650
+  },
+  {
+   "chapter": 8,
+   "n": 5,
+   "gist": "Sow or Plant when the Moon is in Taurus, Virgo or Scorpio in good Aspect of Saturn, but when she is...",
+   "line": 1655
+  },
+  {
+   "chapter": 8,
+   "n": 6,
+   "gist": "Saturn in fixed signs causes scarcity of corn, dear years, and the death of many men",
+   "line": 1660
+  },
+  {
+   "chapter": 8,
+   "n": 7,
+   "gist": "When Trees blossom they are most apt to be affected with injuries from the Heavens, for then they are...",
+   "line": 1665
+  },
+  {
+   "chapter": 8,
+   "n": 8,
+   "gist": "A Malevolent Planet being Lord of the year, though fortunate, generally hurts all fruits of the...",
+   "line": 1671
+  },
+  {
+   "chapter": 9,
+   "n": 1,
+   "gist": "Saturn obtains Kingdoms or Supremacy of power by labour, fraud, and infamy",
+   "line": 1685
+  },
+  {
+   "chapter": 9,
+   "n": 2,
+   "gist": "When Saturn is in Libra and Jupiter in Cancer, great changes and alterations shall happen in the world",
+   "line": 1690
+  },
+  {
+   "chapter": 9,
+   "n": 3,
+   "gist": "For discovering such grand mutations we should well consider the great, mean, and lesser conjunctions...",
+   "line": 1695
+  },
+  {
+   "chapter": 9,
+   "n": 4,
+   "gist": "The changes of the Absides of the Planets cause changes in governments and laws, which is a point...",
+   "line": 1700
+  },
+  {
+   "chapter": 9,
+   "n": 5,
+   "gist": "Mercury with an unfortunate Planet in the 11th house, denotes the establishment of some severe or...",
+   "line": 1706
+  },
+  {
+   "chapter": 9,
+   "n": 6,
+   "gist": "A Conjunction of Mars and Saturn in the sixth or eighth house, especially in a humane sign, signifies...",
+   "line": 1711
+  },
+  {
+   "chapter": 9,
+   "n": 7,
+   "gist": "When in the Chart of any City, Mars is in the Mid-heaven, the Inhabitants will be inclined to Sedition",
+   "line": 1716
+  },
+  {
+   "chapter": 9,
+   "n": 8,
+   "gist": "If Wars be signified note the Angle of the figure (chart) wherein Mars is posited, for from that Part...",
+   "line": 1721
+  }
+ ],
+ "computable_note": "No numeric tables or formulas in source. Aphorisms presuppose dignities/directions/revolutions defined in western-medieval-zoller + western-hellenistic-valens; no new engine math added (nothing invented)."
+}
