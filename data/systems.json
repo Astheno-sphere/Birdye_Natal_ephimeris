@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 1: western-medieval-zoller)",
-  "version": "0.2.0"
+  "updated": "2026-12-04 (round 2: western-hellenistic-valens; full texts pushed)",
+  "version": "0.3.0"
  },
  "systems": [
   {
@@ -51,6 +51,16 @@
    "data": "systems/western-medieval-zoller/data.json",
    "conflicts_open": 5,
    "note": "Round 1 2026-12-04: 3512 rules indexed; computable definitions extracted (dignities/terms/firdaria/lots); faces PARTIAL (Figure 5D missing); full MD preserved locally in inbox/, not pushed."
+  },
+  {
+   "slug": "western-hellenistic-valens",
+   "name": "Western Hellenistic (Valens, Anthologies, Riley)",
+   "divisions": 12,
+   "frame": "tropical; whole-sign places",
+   "status": "MIGRATED",
+   "data": "systems/western-hellenistic-valens/data.json",
+   "conflicts_open": 3,
+   "note": "Round 2 2026-12-04: full text in inbox/; terms/minor periods/zodiacal releasing computable; X6 Libra terms + X7 Venus years conflicts vs Zoller."
   },
   {
    "conflicts_open": 0,

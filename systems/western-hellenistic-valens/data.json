@@ -1,0 +1,395 @@
+{
+ "meta": {
+  "system_slug": "western-hellenistic-valens",
+  "title": "Western Hellenistic (Vettius Valens, Anthologies, Riley translation) — computable definitions v0.1",
+  "source_file": "inbox/western--valens-anthologies-riley.md (FULL TEXT pushed to git per Arshad 2026-12-04)",
+  "source_sha256": "d362ffd8f53ac7bfab5120a75e90cb524bd47d5e7df72db0dbe674d4279f827c",
+  "source_version": "30-10-2026 06:39:26 +02:00; Riley translation, Griscti annotations inline; 127 figures as FIG text records, 20 TABLE_RECORDS",
+  "census": {
+   "lines": 12660,
+   "books": 10,
+   "fig_records": 127,
+   "table_records": 20
+  },
+  "conflicts": [
+   "X6 Libra terms: Valens §1.3 (Saturn 6, Mercury 5, Jupiter 8, Venus 7, Mars 4) vs Zoller Egyptian ZOD-0111 (Saturn 6, Mercury 8, Jupiter 7, Venus 7, Mars 2). Other 11 signs identical. Both kept.",
+   "X7 Venus major years: Valens §4.6 computes 84 (54+30), annotation notes usually 82; Zoller LIFE-0189 gives 82. Both kept.",
+   "VH-C1 Lot formula convention: editor §0.2.1 states A->B from Ascendant reversed at night 'rather than a universal historical rule' — recorded as editor convention, matches Zoller LOT-0019/20 in practice."
+  ]
+ },
+ "terms_valens": {
+  "note": "§1.3 ranges [start-end] inclusive, 0-29 per sign; parsed from full text 2026-12-04",
+  "ranges": {
+   "Aries": [
+    [
+     "jupiter",
+     0,
+     5
+    ],
+    [
+     "venus",
+     6,
+     11
+    ],
+    [
+     "mercury",
+     12,
+     19
+    ],
+    [
+     "mars",
+     20,
+     24
+    ],
+    [
+     "saturn",
+     25,
+     29
+    ]
+   ],
+   "Taurus": [
+    [
+     "venus",
+     0,
+     7
+    ],
+    [
+     "mercury",
+     8,
+     13
+    ],
+    [
+     "jupiter",
+     14,
+     21
+    ],
+    [
+     "saturn",
+     22,
+     26
+    ],
+    [
+     "mars",
+     27,
+     29
+    ]
+   ],
+   "Gemini": [
+    [
+     "mercury",
+     0,
+     5
+    ],
+    [
+     "jupiter",
+     6,
+     11
+    ],
+    [
+     "venus",
+     12,
+     16
+    ],
+    [
+     "mars",
+     17,
+     23
+    ],
+    [
+     "saturn",
+     24,
+     29
+    ]
+   ],
+   "Cancer": [
+    [
+     "mars",
+     0,
+     6
+    ],
+    [
+     "venus",
+     7,
+     12
+    ],
+    [
+     "mercury",
+     13,
+     18
+    ],
+    [
+     "jupiter",
+     19,
+     25
+    ],
+    [
+     "saturn",
+     26,
+     29
+    ]
+   ],
+   "Leo": [
+    [
+     "jupiter",
+     0,
+     5
+    ],
+    [
+     "venus",
+     6,
+     10
+    ],
+    [
+     "saturn",
+     11,
+     17
+    ],
+    [
+     "mercury",
+     18,
+     23
+    ],
+    [
+     "mars",
+     24,
+     29
+    ]
+   ],
+   "Virgo": [
+    [
+     "mercury",
+     0,
+     6
+    ],
+    [
+     "venus",
+     7,
+     16
+    ],
+    [
+     "jupiter",
+     17,
+     20
+    ],
+    [
+     "mars",
+     21,
+     27
+    ],
+    [
+     "saturn",
+     28,
+     29
+    ]
+   ],
+   "Libra": [
+    [
+     "saturn",
+     0,
+     5
+    ],
+    [
+     "mercury",
+     6,
+     10
+    ],
+    [
+     "jupiter",
+     11,
+     18
+    ],
+    [
+     "venus",
+     19,
+     25
+    ],
+    [
+     "mars",
+     26,
+     29
+    ]
+   ],
+   "Scorpio": [
+    [
+     "mars",
+     0,
+     6
+    ],
+    [
+     "venus",
+     7,
+     10
+    ],
+    [
+     "mercury",
+     11,
+     18
+    ],
+    [
+     "jupiter",
+     19,
+     23
+    ],
+    [
+     "saturn",
+     24,
+     29
+    ]
+   ],
+   "Sagittarius": [
+    [
+     "jupiter",
+     0,
+     11
+    ],
+    [
+     "venus",
+     12,
+     16
+    ],
+    [
+     "mercury",
+     17,
+     20
+    ],
+    [
+     "saturn",
+     21,
+     25
+    ],
+    [
+     "mars",
+     26,
+     29
+    ]
+   ],
+   "Capricorn": [
+    [
+     "mercury",
+     0,
+     6
+    ],
+    [
+     "jupiter",
+     7,
+     13
+    ],
+    [
+     "venus",
+     14,
+     21
+    ],
+    [
+     "saturn",
+     22,
+     25
+    ],
+    [
+     "mars",
+     26,
+     29
+    ]
+   ],
+   "Aquarius": [
+    [
+     "mercury",
+     0,
+     6
+    ],
+    [
+     "venus",
+     7,
+     12
+    ],
+    [
+     "jupiter",
+     13,
+     19
+    ],
+    [
+     "mars",
+     20,
+     24
+    ],
+    [
+     "saturn",
+     25,
+     29
+    ]
+   ],
+   "Pisces": [
+    [
+     "venus",
+     0,
+     11
+    ],
+    [
+     "jupiter",
+     12,
+     15
+    ],
+    [
+     "mercury",
+     16,
+     18
+    ],
+    [
+     "mars",
+     19,
+     27
+    ],
+    [
+     "saturn",
+     28,
+     29
+    ]
+   ]
+  }
+ },
+ "minor_periods": {
+  "saturn": 30,
+  "jupiter": 12,
+  "mars": 15,
+  "venus": 8,
+  "mercury": 20,
+  "sun": 19,
+  "moon": 25,
+  "source": "Table 4.1; identical to Zoller minor years LIFE-0189 (cross-system VERIFIED)"
+ },
+ "distribution_days": {
+  "formula": "days = 2P + P/2 + P/3 = 17P/6 (§4.3.1)",
+  "source": "§4.1 Table 4.1 + §4.3 worked Saturn 85 days"
+ },
+ "sign_allotments_zodiacal_releasing": {
+  "Aries": 15,
+  "Taurus": 8,
+  "Gemini": 20,
+  "Cancer": 25,
+  "Leo": 19,
+  "Virgo": 20,
+  "Libra": 8,
+  "Scorpio": 15,
+  "Sagittarius": 12,
+  "Capricorn": 27,
+  "Aquarius": 30,
+  "Pisces": 12,
+  "source": "§4.4 + §4.6 (Capricorn 27 = Moon max 108/4; Aquarius 30 = Sun max 120/4; others = domicile ruler minor years)",
+  "cycle_months": 211,
+  "cycle_note": "12 signs total 211 months = 17y7m (§4.4); excess looses bond to opposite sign"
+ },
+ "major_years_valens": {
+  "sun": 120,
+  "moon": 108,
+  "saturn": 57,
+  "jupiter": 79,
+  "mars": 66,
+  "venus": 84,
+  "mercury": 76,
+  "source": "§4.6 derivations; Venus 84 vs usual 82 (annotation) — conflict X7"
+ },
+ "lots": {
+  "fortune": "Asc+(Moon-Sun) day, reversed night (editor convention §0.2.1; same as Zoller LOT-0019/20)",
+  "daimon_spirit": "reciprocal of Fortune; = Zoller Part of Sun/Spirit LOT-0027/28",
+  "aphesis": "Asc+(Moon - prenatal syzygy) (§3 vital sector examples; = Zoller Part Hyleg LOT-0029)"
+ }
+}
