@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 10: hebrew-ibn-ezra)",
-  "version": "0.11.0"
+  "updated": "2026-12-04 (round 11: latin-firmicus)",
+  "version": "0.12.0"
  },
  "systems": [
   {
@@ -121,6 +121,16 @@
    "data": "systems/hebrew-ibn-ezra/data.json",
    "conflicts_open": 3,
    "note": "Round 10 weave 2026-12-04: full text uploaded by Arshad; bounds both variants (X12 Ptolemaic-witness split); 28 lunar mansions bridge to islamic-manazil."
+  },
+  {
+   "slug": "latin-firmicus",
+   "name": "Latin (Firmicus Maternus, Matheseos)",
+   "divisions": 174,
+   "frame": "tropical; late-antique",
+   "status": "MIGRATED",
+   "data": "systems/latin-firmicus/data.json",
+   "conflicts_open": 3,
+   "note": "Round 11 weave 2026-12-04: full text uploaded by Arshad; terms X13 + decans X14 variants recomputed."
   },
   {
    "slug": "western-renaissance-ramesey",

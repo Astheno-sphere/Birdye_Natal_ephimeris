@@ -1,0 +1,524 @@
+{
+ "meta": {
+  "system_slug": "latin-firmicus",
+  "title": "Latin (Firmicus Maternus, Matheseos) — computable definitions v0.1",
+  "source_file": "inbox/Matheseos_Firmicus_Maternus_02-11-2026_02-49-22_+02-00-1.md (FULL TEXT on git, uploaded by Arshad)",
+  "source_sha256": "8da40bb067bc36dca413a1dc474cdf023505eb02a3240e39cf204dd7ec9b4c18",
+  "provenance": "Firmicus Maternus (4th c. Latin) -> Jean Rhys Bram translation -> Project Markdown. Liber Primus intentionally omitted in this edition (editorial note).",
+  "census": {
+   "books_present": "2-8 (Book 1 omitted)",
+   "chapters_indexed": 174,
+   "lines": 5400
+  },
+  "conflicts": [
+   "X13 Firmicus terms = Egyptian except Gemini (Venus 6/Mars 6 vs 5/7), Cancer (Mercury 7/Saturn 3 vs 6/4), Sagittarius (Mercury 6/Saturn 4/Mars 3 vs 4/5/4).",
+   "X14 Firmicus decans = Chaldean sequence except Leo 3rd decan Venus (Chaldean Mars).",
+   "FM-C1 Liber Primus omitted from edition; references to it dangle."
+  ]
+ },
+ "chapters": [
+  "2.1. The Twelve Signs",
+  "2.2. The Signs of the Planets",
+  "2.3. Exaltations and Falls of the Planets",
+  "2.4. The Decanate",
+  "2.5. The Degrees of the Signs",
+  "2.6. The Terms",
+  "2.7. The Conditions of the Planets",
+  "2.8. Matutine and Vespertine Planets",
+  "2.9. By How Many Degrees Planets Become Matutine or Vespertine",
+  "2.10. The Nature and Characteristics of the Signs",
+  "2.11. The Risings of the Signs",
+  "2.12. Which Signs Are Subject to Which Winds?",
+  "2.13. The Duodecatemoria",
+  "2.14. The Eight Houses",
+  "2.15. The Cardinal Points of the Nativities",
+  "2.16. The Four Following (Favorable) Houses",
+  "2.17. Unaspected Houses",
+  "2.18. The Sequence of Each House",
+  "2.19. The Meaning of the Twelve Houses",
+  "2.20. The Names of the Twelve Houses, What Planets Are Allotted to Them, and What Are Their Predictions",
+  "2.21. Types of Nativities",
+  "2.22. The Aspects: Trine, Square, Sextile, Opposition, and the Unaspected",
+  "2.23. How the Aspects Are Connected to the Ascendant",
+  "2.24. Which Parts of the Body Are Allotted to Which Signs?",
+  "2.25. Forecasting the Length of Life",
+  "2.26. The Ruler of Time",
+  "2.27. The Allotment of Time",
+  "2.28. The Division of the Year",
+  "2.29. The Antiscia",
+  "2.30. Life and Training of an Astrologer",
+  "3.1. Thema Mundi",
+  "3.2. Saturn",
+  "3.3. Jupiter",
+  "3.4. Mars",
+  "3.5. The Sun",
+  "3.6. Venus",
+  "3.7. Mercury",
+  "3.8. Mercury and the Sun",
+  "3.9. Saturn and Mercury",
+  "3.10. Mercury and Jupiter",
+  "3.11. Mercury and Mars",
+  "3.12. Mercury and Venus",
+  "3.13. The Moon",
+  "3.14. The Moon in the Part of Fortune",
+  "4.1. Power of the Moon",
+  "4.2. The Moon and Saturn",
+  "4.3. The Moon and Jupiter",
+  "4.4. The Moon and Mars",
+  "4.5. The Moon and the Sun",
+  "4.6. The Moon and Venus",
+  "4.7. The Moon and Mercury",
+  "4.8. If the Moon Is Moving toward Nothing (Void of Course)",
+  "4.9. Phases of the Moon",
+  "4.10. The Moon Moving from Jupiter",
+  "4.11. The Moon Moving from Mars",
+  "4.12. The Moon Moving from the Sun",
+  "4.13. The Moon Moving from Venus",
+  "4.14. The Moon Moving from Mercury",
+  "4.15. Phases of the Moon",
+  "4.16. Other Indications of the Moon",
+  "4.17. The Part of Fortune and Its Effects",
+  "4.18. The Part of the Daemon",
+  "4.19. The Ruler of the Chart",
+  "4.20. The Climacteric Years",
+  "4.21. Occupations",
+  "4.22. Empty and Full Houses",
+  "4.23. Masculine and Feminine Degrees",
+  "4.24. The Moon with Others on the Angles",
+  "4.25. Conjunctions and Defluctions of the Moon",
+  "5.1. The Signs",
+  "5.2. The Ascendant",
+  "5.3. Saturn in Different Signs",
+  "5.4. Jupiter in Different Signs",
+  "5.5. Mercury in Different Signs",
+  "5.6. The Moon in Different Signs",
+  "5.7. Conclusion",
+  "6.1. The Houses",
+  "6.2. Bright Stars",
+  "6.3. Saturn in Trine",
+  "6.4. Jupiter in Trine",
+  "6.5. Mars in Trine",
+  "6.6. The Moon and Sun in Trine",
+  "6.7. The Moon and Venus in Trine",
+  "6.8. The Moon and Mercury in Trine",
+  "6.9. Saturn in Square Aspect",
+  "6.10. Jupiter in Square",
+  "6.11. Mars in Square Aspect",
+  "6.12. The Sun and Moon in Square Aspect",
+  "6.13. Venus and Mercury in Square Aspect",
+  "6.14. The Moon and Mercury in Square Aspect",
+  "6.15. Saturn in Opposition",
+  "6.16. Jupiter in Opposition",
+  "6.17. Mars in Opposition",
+  "6.18. Sun and Moon in Opposition",
+  "6.19. Venus and the Moon in Opposition",
+  "6.20. Mercury and the Moon in Opposition",
+  "6.21. Sextile Aspect",
+  "6.22. Saturn in Conjunction",
+  "6.23. Jupiter in Conjunction",
+  "6.24. Mars in Conjunction",
+  "6.25. The Sun in Conjunction",
+  "6.26. Venus in Conjunction",
+  "6.27. The Moon and Mercury in Conjunction",
+  "6.28. The Moon in Conjunction",
+  "6.29. Charts of Ill Omen",
+  "6.30. Charts Showing the Influence of Venus",
+  "6.31. Complex Aspects",
+  "6.32. Meanings of Houses",
+  "6.33. Saturn as Ruler of Time",
+  "6.34. Jupiter as Ruler of Time",
+  "6.35. Mars as Ruler of Time",
+  "6.36. The Sun as Ruler of Time",
+  "6.37. Venus as Ruler of Time",
+  "6.38. Mercury as Ruler of Time",
+  "6.39. The Moon as Ruler of Time",
+  "6.40. Conclusion",
+  "7.1. The Astrologer's Oath",
+  "7.2. Charts of Exposed Infants",
+  "7.3. Charts of Twins",
+  "7.4. Charts of Slaves",
+  "7.5. Number of Masters",
+  "7.6. Parents as Slaves",
+  "7.7. Charts of Animals",
+  "7.8. Physical Infirmities",
+  "7.9. Death of Parents",
+  "7.10. Hostility to Parents",
+  "7.11. Orphans",
+  "7.12. Number of Marriages",
+  "7.13. Incest",
+  "7.14. Kinds of Marriages",
+  "7.15. Lovers of Boys",
+  "7.16. Number of Wives",
+  "7.17. Murder of Spouses",
+  "7.18. Kinds of Mates",
+  "7.19. Children",
+  "7.20. Mental Deficiencies and Other Afflictions",
+  "7.21. Physical Infirmities",
+  "7.22. Royal Charts",
+  "7.23. Violent Death",
+  "7.24. Court Sentences",
+  "7.25. House of Sexual Desire",
+  "7.26. House of Occupations",
+  "8.1. The Astrologer's Creed",
+  "8.2. The Ninetieth Degree",
+  "8.3. Signs Which See and Hear Each Other",
+  "8.4. Individual Degrees",
+  "8.5. Signs Near the Zodiac",
+  "8.6. Aries",
+  "8.7. Taurus",
+  "8.8. Gemini",
+  "8.9. Cancer",
+  "8.10. Leo",
+  "8.11. Virgo",
+  "8.12. Libra",
+  "8.13. Scorpio",
+  "8.14. Sagittarius",
+  "8.15. Capricorn",
+  "8.16. Aquarius",
+  "8.17. Pisces",
+  "8.18. The Myriogenesis",
+  "8.19. Aries",
+  "8.20. Taurus",
+  "8.21. Gemini",
+  "8.22. Cancer",
+  "8.23. Leo",
+  "8.24. Virgo",
+  "8.25. Libra",
+  "8.26. Scorpio",
+  "8.27. Sagittarius",
+  "8.28. Capricorn",
+  "8.29. Aquarius",
+  "8.30. Pisces",
+  "8.31. Bright Stars",
+  "8.32. Necessity of All Data"
+ ],
+ "terms": {
+  "Aries": [
+   [
+    "jupiter",
+    6
+   ],
+   [
+    "venus",
+    6
+   ],
+   [
+    "mercury",
+    8
+   ],
+   [
+    "mars",
+    5
+   ],
+   [
+    "saturn",
+    5
+   ]
+  ],
+  "Taurus": [
+   [
+    "venus",
+    8
+   ],
+   [
+    "mercury",
+    6
+   ],
+   [
+    "jupiter",
+    8
+   ],
+   [
+    "saturn",
+    5
+   ],
+   [
+    "mars",
+    3
+   ]
+  ],
+  "Gemini": [
+   [
+    "mercury",
+    6
+   ],
+   [
+    "jupiter",
+    6
+   ],
+   [
+    "venus",
+    6
+   ],
+   [
+    "mars",
+    6
+   ],
+   [
+    "saturn",
+    6
+   ]
+  ],
+  "Cancer": [
+   [
+    "mars",
+    7
+   ],
+   [
+    "venus",
+    6
+   ],
+   [
+    "mercury",
+    7
+   ],
+   [
+    "jupiter",
+    7
+   ],
+   [
+    "saturn",
+    3
+   ]
+  ],
+  "Leo": [
+   [
+    "jupiter",
+    6
+   ],
+   [
+    "venus",
+    5
+   ],
+   [
+    "saturn",
+    7
+   ],
+   [
+    "mercury",
+    6
+   ],
+   [
+    "mars",
+    6
+   ]
+  ],
+  "Virgo": [
+   [
+    "mercury",
+    7
+   ],
+   [
+    "venus",
+    10
+   ],
+   [
+    "jupiter",
+    4
+   ],
+   [
+    "mars",
+    7
+   ],
+   [
+    "saturn",
+    2
+   ]
+  ],
+  "Libra": [
+   [
+    "saturn",
+    6
+   ],
+   [
+    "mercury",
+    8
+   ],
+   [
+    "jupiter",
+    7
+   ],
+   [
+    "venus",
+    7
+   ],
+   [
+    "mars",
+    2
+   ]
+  ],
+  "Scorpio": [
+   [
+    "mars",
+    7
+   ],
+   [
+    "venus",
+    4
+   ],
+   [
+    "mercury",
+    8
+   ],
+   [
+    "jupiter",
+    5
+   ],
+   [
+    "saturn",
+    6
+   ]
+  ],
+  "Sagittarius": [
+   [
+    "jupiter",
+    12
+   ],
+   [
+    "venus",
+    5
+   ],
+   [
+    "mercury",
+    6
+   ],
+   [
+    "saturn",
+    4
+   ],
+   [
+    "mars",
+    3
+   ]
+  ],
+  "Capricorn": [
+   [
+    "mercury",
+    7
+   ],
+   [
+    "jupiter",
+    7
+   ],
+   [
+    "venus",
+    8
+   ],
+   [
+    "saturn",
+    4
+   ],
+   [
+    "mars",
+    4
+   ]
+  ],
+  "Aquarius": [
+   [
+    "mercury",
+    7
+   ],
+   [
+    "venus",
+    6
+   ],
+   [
+    "jupiter",
+    7
+   ],
+   [
+    "mars",
+    5
+   ],
+   [
+    "saturn",
+    5
+   ]
+  ],
+  "Pisces": [
+   [
+    "venus",
+    12
+   ],
+   [
+    "jupiter",
+    4
+   ],
+   [
+    "mercury",
+    3
+   ],
+   [
+    "mars",
+    9
+   ],
+   [
+    "saturn",
+    2
+   ]
+  ]
+ },
+ "decans": {
+  "Aries": [
+   "mars",
+   "sun",
+   "venus"
+  ],
+  "Taurus": [
+   "mercury",
+   "moon",
+   "saturn"
+  ],
+  "Gemini": [
+   "jupiter",
+   "mars",
+   "sun"
+  ],
+  "Cancer": [
+   "venus",
+   "mercury",
+   "moon"
+  ],
+  "Leo": [
+   "saturn",
+   "jupiter",
+   "venus"
+  ],
+  "Virgo": [
+   "sun",
+   "venus",
+   "mercury"
+  ],
+  "Libra": [
+   "moon",
+   "saturn",
+   "jupiter"
+  ],
+  "Scorpio": [
+   "mars",
+   "sun",
+   "venus"
+  ],
+  "Sagittarius": [
+   "mercury",
+   "moon",
+   "saturn"
+  ],
+  "Capricorn": [
+   "jupiter",
+   "mars",
+   "sun"
+  ],
+  "Aquarius": [
+   "venus",
+   "mercury",
+   "moon"
+  ],
+  "Pisces": [
+   "saturn",
+   "jupiter",
+   "mars"
+  ]
+ },
+ "decan_signs_diagram3": "Decans also mapped to signs by triplicity sequence (Diagram 3) — indexed in full text"
+}
