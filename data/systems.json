@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 13: modern-obert)",
-  "version": "0.14.0"
+  "updated": "2026-12-04 (round 14: modern-brady)",
+  "version": "0.15.0"
  },
  "systems": [
   {
@@ -261,6 +261,16 @@
    "data": "systems/modern-obert/data.json",
    "conflicts_open": 1,
    "note": "Round 13 weave 2026-12-04: full text uploaded by Arshad; secondary synthesis, triplicity/almuten cross-checks gated."
+  },
+  {
+   "slug": "modern-brady",
+   "name": "Modern predictive (Brady, Predictive Astrology)",
+   "divisions": 22,
+   "frame": "tropical; transits/progressions/arcs",
+   "status": "MIGRATED",
+   "data": "systems/modern-brady/data.json",
+   "conflicts_open": 1,
+   "note": "Round 14 weave 2026-12-04: full text uploaded by Arshad; progressions + solar arc implemented ephemeris-gated."
   }
  ]
 }

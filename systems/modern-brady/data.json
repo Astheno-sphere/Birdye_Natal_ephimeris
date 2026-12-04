@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "system_slug": "modern-brady",
+  "title": "Modern predictive (Bernadette Brady, Predictive Astrology) — computable procedures v0.1",
+  "source_file": "inbox/Brady_Predictive_Astrology_27-10-2026_19-48-27_+02-00-1.md (FULL TEXT on git, uploaded by Arshad)",
+  "source_sha256": "12df28315099a6d6b870b79a5c1d0ceac10f9d8fee60a0c927d0ff780e57ac95",
+  "provenance": "Bernadette Brady predictive astrology -> Project procedural distillation MD (S3 procedures + S4 doctrine). Modern stream, outer planets included.",
+  "census": {
+   "procedure_sections": 22,
+   "lines": 5372
+  },
+  "conflicts": [
+   "BB-C1 Modern predictive layer: MD itself instructs not to silently activate in default traditional prediction — kept as separate engine module."
+  ]
+ },
+ "sections": [
+  "3.1. Predictive Philosophy",
+  "3.2. Master Forecasting Procedure",
+  "3.3. Dynamic Planet and Point Lexicon",
+  "3.4. Dynamic Aspect Principles",
+  "3.5. Predictive Houses and Transit Grids",
+  "3.6. Transit Delineation Procedure",
+  "3.7. Transit Grading Rules",
+  "3.8. Transit Passes, Retrogradation, and Orbs",
+  "3.9. Secondary Progression Procedure",
+  "3.10. Time Map Procedure",
+  "3.11. Eclipse and Saros Procedure",
+  "3.12. Return-Chart Procedure",
+  "3.13. Planetary and Solar Arc Procedure",
+  "3.14. Predictive Failure, Rectification, and Recalibration",
+  "4.1. Predictive Philosophy and Forecast Construction",
+  "4.2. Planets, Points, Angles, and Developmental Cycles",
+  "4.3. Dynamic Aspects and Predictive Houses",
+  "4.4. Transit Technique",
+  "4.5. Secondary Progressions",
+  "4.6. Time Maps and Forecast Story Construction",
+  "4.7. Eclipses and Saros Cycles",
+  "4.8. Older Predictive Systems, Returns, and Arcs"
+ ],
+ "procedures": {
+  "secondary_progressions": "1 day = 1 year; orb ~1 deg; climax zone 12' either side (S3.9) — implemented engine/brady.py, ephemeris-gated",
+  "solar_arc": "progressed Sun - natal Sun (S3.13) — implemented",
+  "transits": "grading rules + passes/retrogradation (S3.6-3.8) — indexed, engine owed",
+  "eclipses_saros": "S3.11 — indexed (Swiss Ephemeris eclipse search available for implementation)",
+  "returns": "S3.12 — indexed"
+ }
+}
