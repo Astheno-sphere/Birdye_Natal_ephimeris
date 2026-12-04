@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 9: western-medieval-bonatti)",
-  "version": "0.10.0"
+  "updated": "2026-12-04 (round 10: hebrew-ibn-ezra)",
+  "version": "0.11.0"
  },
  "systems": [
   {
@@ -111,6 +111,16 @@
    "data": "systems/western-renaissance-lilly/data.json",
    "conflicts_open": 2,
    "note": "Round 7 weave 2026-12-04: full text uploaded by Arshad; dignity points = Zoller cross-verified; faces confirm Chaldean sequence; closes correspondence-graph Lilly null."
+  },
+  {
+   "slug": "hebrew-ibn-ezra",
+   "name": "Hebrew (Ibn Ezra, Collected Astrological Texts)",
+   "divisions": 28,
+   "frame": "tropical signs; mansions 8th-orb",
+   "status": "MIGRATED",
+   "data": "systems/hebrew-ibn-ezra/data.json",
+   "conflicts_open": 3,
+   "note": "Round 10 weave 2026-12-04: full text uploaded by Arshad; bounds both variants (X12 Ptolemaic-witness split); 28 lunar mansions bridge to islamic-manazil."
   },
   {
    "slug": "western-renaissance-ramesey",

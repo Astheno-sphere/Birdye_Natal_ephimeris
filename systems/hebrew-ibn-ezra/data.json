@@ -1,0 +1,769 @@
+{
+ "meta": {
+  "system_slug": "hebrew-ibn-ezra",
+  "title": "Hebrew (Ibn Ezra, Collected Astrological Texts) — computable definitions v0.1",
+  "source_file": "inbox/Ibn_Ezra_Collected_Astrological_Texts_English_Edition_08_11_2026.md (FULL TEXT on git, uploaded by Arshad)",
+  "source_sha256": "0334b3bc62a0a294c29dc910c34d2115c3dfe55568f62bd34f1a8c8742b29a82",
+  "provenance": "Abraham Ibn Ezra (12th c. Hebrew) -> Sela (Beginning of Wisdom) + Epstein/Hand (Nativities) -> Project working edition (08-11-2026, adapted wording, NOT verbatim translation per MD S0). Includes al-Kindi revolution treatises (S7).",
+  "census": {
+   "works": [
+    "Beginning of Wisdom",
+    "Judgments of the Zodiacal Signs",
+    "Book of Nativities and Revolutions",
+    "Revolutions of the Years of the World",
+    "al-Kindi treatises (attributed)"
+   ],
+   "lines": 6188
+  },
+  "conflicts": [
+   "IE-C1 Leo Egyptian bounds as printed sum to 31 (Venus 6 vs standard 5) — kept verbatim, flagged.",
+   "X12 Ibn Ezra's 'Ptolemy' bounds differ from Robbins Tetrabiblos Ptolemaic table in 6 signs (Taurus/Cancer/Leo/Virgo/Libra/Scorpio) — two Ptolemaic witnesses, both kept.",
+   "X8-ext Ibn Ezra BoW ch.9: Fortune sect-reversed, records Ptolemy disagreement + Masha'allah night Lot-of-Absent note."
+  ]
+ },
+ "dignity_portions": {
+  "house": 5,
+  "exaltation": 4,
+  "triplicity": 3,
+  "bound": 2,
+  "face": 1,
+  "source": "BoW ch.1 para 11 — 4th attestation of 5/4/3/2/1"
+ },
+ "bounds": {
+  "egyptian": {
+   "Aries": [
+    [
+     "jupiter",
+     6
+    ],
+    [
+     "venus",
+     6
+    ],
+    [
+     "mercury",
+     8
+    ],
+    [
+     "mars",
+     5
+    ],
+    [
+     "saturn",
+     5
+    ]
+   ],
+   "Taurus": [
+    [
+     "venus",
+     8
+    ],
+    [
+     "mercury",
+     6
+    ],
+    [
+     "jupiter",
+     8
+    ],
+    [
+     "saturn",
+     5
+    ],
+    [
+     "mars",
+     3
+    ]
+   ],
+   "Gemini": [
+    [
+     "mercury",
+     6
+    ],
+    [
+     "jupiter",
+     6
+    ],
+    [
+     "venus",
+     5
+    ],
+    [
+     "mars",
+     7
+    ],
+    [
+     "saturn",
+     6
+    ]
+   ],
+   "Cancer": [
+    [
+     "mars",
+     7
+    ],
+    [
+     "venus",
+     6
+    ],
+    [
+     "mercury",
+     6
+    ],
+    [
+     "jupiter",
+     7
+    ],
+    [
+     "saturn",
+     4
+    ]
+   ],
+   "Leo": [
+    [
+     "jupiter",
+     6
+    ],
+    [
+     "venus",
+     6
+    ],
+    [
+     "mercury",
+     6
+    ],
+    [
+     "saturn",
+     7
+    ],
+    [
+     "mars",
+     6
+    ]
+   ],
+   "Virgo": [
+    [
+     "mercury",
+     7
+    ],
+    [
+     "venus",
+     10
+    ],
+    [
+     "jupiter",
+     4
+    ],
+    [
+     "mars",
+     7
+    ],
+    [
+     "saturn",
+     2
+    ]
+   ],
+   "Libra": [
+    [
+     "saturn",
+     6
+    ],
+    [
+     "mercury",
+     8
+    ],
+    [
+     "jupiter",
+     7
+    ],
+    [
+     "venus",
+     7
+    ],
+    [
+     "mars",
+     2
+    ]
+   ],
+   "Scorpio": [
+    [
+     "mars",
+     7
+    ],
+    [
+     "venus",
+     4
+    ],
+    [
+     "mercury",
+     8
+    ],
+    [
+     "jupiter",
+     5
+    ],
+    [
+     "saturn",
+     6
+    ]
+   ],
+   "Sagittarius": [
+    [
+     "jupiter",
+     12
+    ],
+    [
+     "venus",
+     5
+    ],
+    [
+     "mercury",
+     4
+    ],
+    [
+     "saturn",
+     5
+    ],
+    [
+     "mars",
+     4
+    ]
+   ],
+   "Capricorn": [
+    [
+     "mercury",
+     7
+    ],
+    [
+     "jupiter",
+     7
+    ],
+    [
+     "venus",
+     8
+    ],
+    [
+     "saturn",
+     4
+    ],
+    [
+     "mars",
+     4
+    ]
+   ],
+   "Aquarius": [
+    [
+     "mercury",
+     7
+    ],
+    [
+     "venus",
+     6
+    ],
+    [
+     "jupiter",
+     7
+    ],
+    [
+     "mars",
+     5
+    ],
+    [
+     "saturn",
+     5
+    ]
+   ],
+   "Pisces": [
+    [
+     "venus",
+     12
+    ],
+    [
+     "jupiter",
+     4
+    ],
+    [
+     "mercury",
+     3
+    ],
+    [
+     "mars",
+     9
+    ],
+    [
+     "saturn",
+     2
+    ]
+   ]
+  },
+  "ptolemaic": {
+   "Aries": [
+    [
+     "jupiter",
+     6
+    ],
+    [
+     "venus",
+     8
+    ],
+    [
+     "mercury",
+     7
+    ],
+    [
+     "mars",
+     5
+    ],
+    [
+     "saturn",
+     4
+    ]
+   ],
+   "Taurus": [
+    [
+     "venus",
+     8
+    ],
+    [
+     "mercury",
+     7
+    ],
+    [
+     "jupiter",
+     7
+    ],
+    [
+     "mars",
+     2
+    ],
+    [
+     "saturn",
+     6
+    ]
+   ],
+   "Gemini": [
+    [
+     "mercury",
+     7
+    ],
+    [
+     "jupiter",
+     6
+    ],
+    [
+     "venus",
+     7
+    ],
+    [
+     "mars",
+     6
+    ],
+    [
+     "saturn",
+     4
+    ]
+   ],
+   "Cancer": [
+    [
+     "mars",
+     6
+    ],
+    [
+     "jupiter",
+     6
+    ],
+    [
+     "mercury",
+     7
+    ],
+    [
+     "venus",
+     7
+    ],
+    [
+     "saturn",
+     4
+    ]
+   ],
+   "Leo": [
+    [
+     "saturn",
+     6
+    ],
+    [
+     "mercury",
+     7
+    ],
+    [
+     "venus",
+     6
+    ],
+    [
+     "mars",
+     6
+    ],
+    [
+     "jupiter",
+     5
+    ]
+   ],
+   "Virgo": [
+    [
+     "mercury",
+     7
+    ],
+    [
+     "venus",
+     6
+    ],
+    [
+     "jupiter",
+     10
+    ],
+    [
+     "mars",
+     5
+    ],
+    [
+     "saturn",
+     2
+    ]
+   ],
+   "Libra": [
+    [
+     "saturn",
+     6
+    ],
+    [
+     "venus",
+     5
+    ],
+    [
+     "jupiter",
+     8
+    ],
+    [
+     "mercury",
+     5
+    ],
+    [
+     "mars",
+     6
+    ]
+   ],
+   "Scorpio": [
+    [
+     "mars",
+     6
+    ],
+    [
+     "mercury",
+     6
+    ],
+    [
+     "jupiter",
+     7
+    ],
+    [
+     "venus",
+     6
+    ],
+    [
+     "saturn",
+     5
+    ]
+   ],
+   "Sagittarius": [
+    [
+     "jupiter",
+     8
+    ],
+    [
+     "venus",
+     6
+    ],
+    [
+     "mercury",
+     5
+    ],
+    [
+     "saturn",
+     6
+    ],
+    [
+     "mars",
+     5
+    ]
+   ],
+   "Capricorn": [
+    [
+     "venus",
+     6
+    ],
+    [
+     "mercury",
+     6
+    ],
+    [
+     "jupiter",
+     7
+    ],
+    [
+     "saturn",
+     6
+    ],
+    [
+     "mars",
+     5
+    ]
+   ],
+   "Aquarius": [
+    [
+     "saturn",
+     6
+    ],
+    [
+     "mercury",
+     6
+    ],
+    [
+     "venus",
+     8
+    ],
+    [
+     "jupiter",
+     5
+    ],
+    [
+     "mars",
+     5
+    ]
+   ],
+   "Pisces": [
+    [
+     "venus",
+     8
+    ],
+    [
+     "jupiter",
+     6
+    ],
+    [
+     "mercury",
+     6
+    ],
+    [
+     "mars",
+     5
+    ],
+    [
+     "saturn",
+     5
+    ]
+   ]
+  }
+ },
+ "fortune": {
+  "formula": "sect-reversed (day Asc+Moon-Sun; night Asc+Sun-Moon)",
+  "source": "BoW ch.9 para 1; Ptolemy disagreement + Masha'allah note recorded"
+ },
+ "lunar_mansions": [
+  {
+   "n": 1,
+   "sign": "Aries",
+   "name": "al-Nath",
+   "end_mark_deg_in_sign": 12.8572,
+   "quality": "temperate"
+  },
+  {
+   "n": 2,
+   "sign": "Aries",
+   "name": "al-Butayn",
+   "end_mark_deg_in_sign": 25.7142,
+   "quality": "dry"
+  },
+  {
+   "n": 3,
+   "sign": "Taurus",
+   "name": "al-Thurayya",
+   "end_mark_deg_in_sign": 8.5714,
+   "quality": "temperate"
+  },
+  {
+   "n": 4,
+   "sign": "Taurus",
+   "name": "al-Dabaran",
+   "end_mark_deg_in_sign": 21.4286,
+   "quality": "humid"
+  },
+  {
+   "n": 5,
+   "sign": "Gemini",
+   "name": "al-Haq'a",
+   "end_mark_deg_in_sign": 4.2857,
+   "quality": "temperate"
+  },
+  {
+   "n": 6,
+   "sign": "Gemini",
+   "name": "al-Han'a",
+   "end_mark_deg_in_sign": 17.1429,
+   "quality": "dry"
+  },
+  {
+   "n": 7,
+   "sign": "Gemini",
+   "name": "al-Dhira'",
+   "end_mark_deg_in_sign": 30.0,
+   "quality": "temperate (dagger humid)"
+  },
+  {
+   "n": 8,
+   "sign": "Cancer",
+   "name": "al-Nathra",
+   "end_mark_deg_in_sign": 12.8572,
+   "quality": "temperate"
+  },
+  {
+   "n": 9,
+   "sign": "Cancer",
+   "name": "al-Tarf",
+   "end_mark_deg_in_sign": 25.7142,
+   "quality": "dry"
+  },
+  {
+   "n": 10,
+   "sign": "Leo",
+   "name": "al-Jabha",
+   "end_mark_deg_in_sign": 8.5714,
+   "quality": "temperate (dagger humid)"
+  },
+  {
+   "n": 11,
+   "sign": "Leo",
+   "name": "al-Zubra",
+   "end_mark_deg_in_sign": 21.4286,
+   "quality": "temperate"
+  },
+  {
+   "n": 12,
+   "sign": "Virgo",
+   "name": "al-Sarfa",
+   "end_mark_deg_in_sign": 4.2857,
+   "quality": "humid"
+  },
+  {
+   "n": 13,
+   "sign": "Virgo",
+   "name": "al-'Awwa'",
+   "end_mark_deg_in_sign": 17.1429,
+   "quality": "dry"
+  },
+  {
+   "n": 14,
+   "sign": "Virgo",
+   "name": "al-Simak",
+   "end_mark_deg_in_sign": 30.0,
+   "quality": "temperate"
+  },
+  {
+   "n": 15,
+   "sign": "Libra",
+   "name": "al-Ghafr",
+   "end_mark_deg_in_sign": 12.8572,
+   "quality": "temperate (dagger humid)"
+  },
+  {
+   "n": 16,
+   "sign": "Libra",
+   "name": "al-Zubana",
+   "end_mark_deg_in_sign": 25.7142,
+   "quality": "humid"
+  },
+  {
+   "n": 17,
+   "sign": "Scorpio",
+   "name": "al-Iklil",
+   "end_mark_deg_in_sign": 8.5714,
+   "quality": "humid"
+  },
+  {
+   "n": 18,
+   "sign": "Scorpio",
+   "name": "al-Qalb",
+   "end_mark_deg_in_sign": 21.4286,
+   "quality": "dry"
+  },
+  {
+   "n": 19,
+   "sign": "Sagittarius",
+   "name": "al-Sawla",
+   "end_mark_deg_in_sign": 4.2857,
+   "quality": "temperate (dagger humid)"
+  },
+  {
+   "n": 20,
+   "sign": "Sagittarius",
+   "name": "al-Na'a'im",
+   "end_mark_deg_in_sign": 17.1429,
+   "quality": "temperate (dagger humid)"
+  },
+  {
+   "n": 21,
+   "sign": "Sagittarius",
+   "name": "al-Balda",
+   "end_mark_deg_in_sign": 30.0,
+   "quality": "temperate"
+  },
+  {
+   "n": 22,
+   "sign": "Capricorn",
+   "name": "Sa'd al-Dhabih",
+   "end_mark_deg_in_sign": 12.8572,
+   "quality": "humid"
+  },
+  {
+   "n": 23,
+   "sign": "Capricorn",
+   "name": "Sa'd al-Bula'",
+   "end_mark_deg_in_sign": 25.7142,
+   "quality": "temperate"
+  },
+  {
+   "n": 24,
+   "sign": "Aquarius",
+   "name": "Sa'd al-Su'ud",
+   "end_mark_deg_in_sign": 8.5714,
+   "quality": "temperate"
+  },
+  {
+   "n": 25,
+   "sign": "Aquarius",
+   "name": "Sa'd al-Akhbiya",
+   "end_mark_deg_in_sign": 21.4286,
+   "quality": "dry"
+  },
+  {
+   "n": 26,
+   "sign": "Pisces",
+   "name": "al-Fargh al-Awwal",
+   "end_mark_deg_in_sign": 4.2857,
+   "quality": "dry"
+  },
+  {
+   "n": 27,
+   "sign": "Pisces",
+   "name": "al-Fargh al-Thani",
+   "end_mark_deg_in_sign": 17.1429,
+   "quality": "humid"
+  },
+  {
+   "n": 28,
+   "sign": "Pisces",
+   "name": "Batn al-Hut",
+   "end_mark_deg_in_sign": 30.0,
+   "quality": "temperate"
+  }
+ ],
+ "mansions_note": "S6.5 corrected table 'according to the 8th orb' (sidereal placement by sign); names Arabic; 6 dagger-humid per al-Kindi; third column unlabeled in translation (end-marks interpretation labelled here). Compare islamic-manazil tropical equal division."
+}
