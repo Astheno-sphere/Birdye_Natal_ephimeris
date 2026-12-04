@@ -1,0 +1,3064 @@
+{
+ "meta": {
+  "title": "Manazil al-qamar — 28 lunar mansions (canonical dataset v0.1)",
+  "span_deg": 12.857142857142858,
+  "span_dms": "12°51'26\"",
+  "sources": [
+   "Ghayat al-Hakim (Picatrix), esp. Book II",
+   "Ibn 'Arabi via yeatsvision.com/Mansions.html",
+   "al-Biruni, Kitab at-Tafhim (1029)",
+   "sizes.com/time/moon_stations.htm",
+   "H.C. Agrippa, De occulta philosophia II (images/significances, via yeatsvision.com transcription)",
+   "al-Jawahir al-Lamma'a (attributed to Ali Abu Hayy Allah al-Marzuqi, 15th c.), John Friend Publishing article 2026-03-16 + Kitab al-Ajnas 'Kings of the Seven Days'",
+   "al-Jawahir al-Lamma'a system article, John Friend Publishing 2026-04-27 ('How Medieval Arabs Read the Stars to Compel Spirits') + Ghayat al-Hakim / Picatrix transmission"
+  ],
+  "notes": [
+   "tropical convention: mansion 1 = 0° Aries; sidereal toggle is a phase-2 instrument",
+   "talismanic + temperament fields pending Picatrix Book II extraction — NOT invented",
+   "abjad checksum: 28 letter values sum to 5995, the full abjad total — sequence verified complete",
+   "conflicts[] and rules[] are global; per-mansion notes live in degree_range_explained and talismanic.provenance",
+   "buni layer: m1-m4 verified from Shams ch.3 (secondary); m5-m28 pending primary extraction — the Inloes English selected translation ('The Sun of Knowledge') covers the mansions chapter",
+   "Ghazali is the boundary, not a source: no mansion content attributed; his role is the orthodox critique (Ihya' madhmum; Tahafut XIV/XVI)",
+   "Masha'allah: no dedicated mansion treatise found; his place is the electional transmission chain (Dorotheus->Persian->Masha'allah->Abenragel)",
+   "ABJAD HYPOTHESIS RETIRED 2026-11-11: all 28 Buni letters now VERIFIED from the Shams ch.2 chart (user-supplied); m4 dal no longer an inference",
+   "Shams ch.2 judgments transcribed verbatim for all 28; phase schema m1-7 beginnings / m8-14 communication / m15-21 full moon and decline / m22-28 endings (simplified schema, per the article itself)",
+   "Counterpart pairing: mansion n's counterpart is n+14 — 'when one mansion sets, the fifteenth, its counterpart, rises' (Shams)",
+   "Anwa' link confirmed: 'the Arabs call these mansions the anwa', because when the setting one falls, the rising one rises'",
+   "Tumtum al-Hindi: operational handbook (not a mansion treatise) — times by planetary day/hour + waxing moon; 'Chapter on Healing and the Stations of the Moon' p.293; 7x7 Venus square; Indian sage author, Islamic framework",
+   "Transmission refined: Sindhind (Brahmagupta's Brahmasphutasiddhanta) via the 8th-10th c. translation movement; India -> Baghdad -> Cordoba -> Florence; Latin Picatrix flattened the invocatory material, Agrippa reduced it to a correspondence table",
+   "USUL 'ILM AL-HURUF ABSORBED 2026-11-11 (user-supplied PDF, John Friend transl. 2026): four letter sections x7 with element + angel; luminous/dark 14+14; auspicious 13 undotted; five letters; extracted 10; ch.9 per-letter openings with written/spoken/computed numbers + operations; Abu Abd Allah's mansion specializations; 14x14 wafq method; muqatta'at formula (Kaf Ha Ya Ayn Sad; Ha Mim; Ayn Sin Qaf); planetary incenses/metals; al-Anf = m1 explicit",
+   "Letter-mansion mapping doubly attested: Shams ch.2 (m1 alif) + Usul ch.9 worked example ('the mansion assigned to the letter alif is al-Sharatayn')"
+  ],
+  "rules": [
+   "R1 good works: Moon in good condition — safe from Saturn/Mars aspects and from combustion (Picatrix I.4, m1).",
+   "R2 evil works: invert — Moon combust, Saturn and/or Mars aspecting the Moon.",
+   "R3 mansion 5 (al-Haq'a): Moon must travel through a humane sign (Gemini, Virgo, Libra, Sagittarius, Aquarius) AND be rising; saved from Saturn, Mars, combustion.",
+   "R4 day work: Moon in the Ascendant with a diurnal sign rising; night work: a nocturnal sign rising.",
+   "R5 signs of direct ascension for light/certain works; signs of tortuous (oblique) ascension for serious works.",
+   "R6 benefics in fortunate aspect to the working; if a direct-ascension sign rises with an infortune in it, the work is destroyed."
+  ],
+  "conflicts": [
+   "C1 step size: exact 360/28 = 12d51'25.714\"; textual variants 12d51'26\" (Picatrix), 12d51'22\" (Ibn 'Arabi table), 12d11'26\" (Abenragel, likely scribal).",
+   "C2 first mansion: al-Sharatain (medieval), al-Thurayya (ancient), Batn al-Hut (G. Yeats list); precession shifts the 'first' over centuries.",
+   "C3 tropical (medieval convention, this dataset) vs sidereal (star-anchored practice).",
+   "C4 m17: al-Iklil vs 'Iklil al-Jabhah' (Ibn 'Arabi table).",
+   "C5 m14: Simak al-A'zal (Spica) vs Simak al-Ramih (Arcturus) — different star, name confusion.",
+   "C6 m15 al-Ghafr anchors: iota/kappa/lambda Vir (canonical) vs Arcturus claims (secondary-source error).",
+   "C7 m21 al-Balda: starless (classical) vs pi Sgr / zeta,sigma Sgr assignments (modern).",
+   "C8 m6 al-Han'a: gamma Gem/Alhena (canonical) vs Betelgeuse (secondary-source error).",
+   "C9 m9 al-Tarf anchors vary: lambda Leo + xi Cnc vs delta,epsilon Hya.",
+   "C10 Picatrix authorship: Maslama al-Majriti (MSS) vs Maslama ibn Qasim al-Qurtubi d.964 (Fierro). Corroborated 2026-11-11: JFP 2026-04-27 notes modern scholarship has largely rejected the Majriti attribution.",
+   "C11 Picatrix I.4 internal slips: m8 'begins 0d51'26\" Cancer' (should be 0d00'00\"), m11 '8d36'18\" Leo', m19 ends '4d27'10\" Sagittarius' — manuscript variance.",
+   "C12 letter order: Ibn 'Arabi's emanation sequence vs standard abjad order — a deliberate mystical reordering, not a mistake.",
+   "C13 28 mansions (Arab/Chinese/older Indian) vs 27 nakshatras (Abhijit dropped).",
+   "C14 m23 Sa'd Bula' anchors: mu,nu,epsilon Aqr vs epsilon Aqr variants.",
+   "C15 origin debate: pre-Islamic anwa' + Indian nakshatra synthesis vs independent development.",
+   "C16 m14 purpose inversion: Picatrix gives love/healing for al-Simak; Agrippa's talisman-for is divorce/separation — the two traditions disagree on this mansion's polarity.",
+   "C17 letter systems: Buni uses standard abjad order (m1=alif, m2=ba, m3=jim) while Ibn 'Arabi uses his emanation order (m1=hamza/alif, m2=ha', m3='ayn) — two canonical mappings, mutually exclusive.",
+   "C18 mansion-finding: tropical-degree (M1) vs Buni's crescent-counting (M2, synodic) vs sidereal star-anchor (M3) can place the Moon in different mansions on the same night.",
+   "C19 the critic in the room: Ghazali classes astrology blameworthy and attacks the celestial-soul cosmology — the wheel carries its own refutation.",
+   "C20 benefic/malefic: Buni's luminous/dark 14-14 split (m1-14 benefic) vs Picatrix's per-mansion sa'd/nahs (temperament field still pending) — two polarities to reconcile.",
+   "C21 Usul's mansion list omits al-Ghafr and shifts m15-28 by one (Zubanan 15, Iklil 16, Qalb 17, Shawlah 18, Na'aim 19, Baldah 20, Dhabih 21, Bala' 22, Sa'd al-Su'ud 23, Sa'd al-Akhbiyah 24, Fargh al-Muqaddam 25, Fargh al-Mu'akhkhar 26, Batn al-Hut 27, al-Risha 28); m11 Khartan. Recorded as a list variant; the Benefit in the same chapter uses the standard names (al-Ghafr, al-Qalb), so both systems sit in the same book.",
+   "C22 Two luminous-letter systems: Shams framework luminous = 14 undotted letters = mansions m1-14; Usul ch.7 luminous = ta, ra, qaf, sin, mim, ayn, kaf, alif, lam, nun, sad, ya, ha, ha — a different 14, dotted and undotted mixed. Both recorded; the dataset keeps the Shams luminous flag on the mansion and adds usul_luminous on the letter. Do not merge them.",
+   "C23 Four angels: wafq vs Usul. User's handwritten 8x8 wafq (2026-11-08): Mikail=Water/North, Israfil=Air/West, Azrail=Fire/East, Jibrail=Earth/South. Usul ch.3: Malik=Fire, Azrail=Earth, Israfil=Air, Mikail=Water. Agree on Mikail and Israfil; disagree on Azrail's element (Fire vs Earth) and on the fourth angel (Jibrail vs Malik). Both recorded as-is; no resolution attempted.",
+   "C24 Two incense systems: al-Jawahir al-Lamma'a (p.17) vs Usul ch.3 give different incenses for the same planets. Sun: saffron/mastic/aloeswood vs musk/saffron/ambergris/sandarac. Mercury: mastic/aloeswood/camphor vs aloeswood/ambergris/white sandalwood/camphor/spikenard. Moon: white camphor/musk/sandalwood/camphor vs aloeswood/ambergris/saffron/spikenard/perfume/camphor. Saturn: myrrh/costus/mastic/olive oil vs ladanum/storax/musk/myrrh/costus. Jupiter: sandalwood/aloeswood/frankincense vs white sandalwood/ambergris/aloeswood/mastic. Mars: pepper/ginger/euphoria/red sulfur vs red sandalwood/ladanum/blue bdellium/lac/mace. Venus: sandalwood/ambergris/frankincense/musk vs camphor/myrtle berries/spikenard. Partial overlap only. Both recorded in parallel; do not merge.",
+   "C25 Day angels vs section angels: Kitab al-Ajnas (via Jawahir) gives one angel per day — Ruqiya'il (Sun), Jibra'il (Moon), Samsima'il (Mars), Mika'il (Mercury), Sarfiya'il (Jupiter), 'Aniya'il (Venus), Kasfiya'il (Saturn). Usul ch.3 gives four section angels — Malik (Fire), Azrail (Earth), Israfil (Air), Mikail (Water). Cross-links: Mika'il is both Mercury's day-angel and the Water section angel; Jibra'il is both the Moon's day-angel and Earth in the user's handwritten wafq. Malik, Azrail and Israfil appear in NO day-angel list. Different systems (day vs section) — possibly complementary, not contradictory — but the shared names demand care before treating either angel as one entity.",
+   "C26 Sunday direction: the Jawahir 'Table of Spiritual Compositions for the Days' gives Sunday = Shamhurash with the east, repeating Thursday's king and direction. The article itself flags this as one of the variations in attribution. Recorded as an unresolved table slip; no distinct Sunday direction is attested in the article.",
+   "C27 Barqan in two roles: Usul ch.9's worked example names Barqan (value 353) as a spirit invoked in the alif operation; the Jawahir / Kitab al-Ajnas system names Barqan (Aba al-'Aja'ib Barqan) as the Mercury / Wednesday jinn king. Same name in two books, two roles (invoked spirit vs jinn king). Not a contradiction — a cross-link to track, not to collapse.",
+   "C28 Direction system incomplete: directions are attested Mon-Sat (Murra south, al-Ahmar north, Barqan west, Shamhurash east, Zawba'a south, Maymun north) with no distinct Sunday direction (see C26); two kings share south and two share north. Recorded as-is.",
+   "C29 Ascendant vs hour priority: Arabic practice requires BOTH the ascendant ruler and the planetary hour aligned (double-check); the Latin Picatrix tends to foreground one or the other. Recorded as a transmission difference, not a contradiction within the Arabic sources.",
+   "C30 Elemental jinn types vs planetary kings: the article names fire jinn marid and air jinn ifrit, each type with ruling kings and chains of command (unnamed), while the seven kings are planetary (day-based). Do not map the seven planetary kings onto the four elemental types; water and earth type names are not given in the article."
+  ],
+  "methods": [
+   "M1 tropical-degree: mansion = floor(ecliptic longitude / 12.8571429 deg), mansion 1 = 0 Aries (this dataset; medieval convention).",
+   "M2 crescent-counting (Buni, Shams ch.3): watch the last day of the lunar month, count mansions forward from the crescent — a SYNODIC method, not degree-based.",
+   "M3 sidereal star-anchor: mansions tied to their marker stars; precession shifts boundaries over centuries."
+  ],
+  "transmission": [
+   "Indian nakshatra lore -> Ghayat al-Hakim Bk I ch.4 ('as agreed by the wise men of India').",
+   "Dorotheus of Sidon -> Persian Pahlavi -> Masha'allah -> Sahl ibn Bishr -> Abenragel (electional chain).",
+   "Pre-Islamic anwa' star-lore -> Biruni's systematization (Kitab al-Tafhim).",
+   "Ghayat al-Hakim -> Alfonsine Castilian (1256-58) -> Latin Picatrix -> Agrippa -> Bruno -> Yeats (Latin West).",
+   "Buni synthesizes: Neoplatonic cosmology + Sufi metaphysics + Hellenistic astrology + 'ilm al-huruf.",
+   "Ibn 'Arabi: independent mystical arrangement (Futuhat) — emanation order, not abjad.",
+   "Ghazali (Ihya', Tahafut): the orthodox counter-voice — astrology classed blameworthy; attacks the celestial-soul cosmology the system rests on.",
+   "Later syntheses: Shams al-Anwar, al-Jawahir al-Lamma'a (Solomonic/jinn protocols on the mansion clock)."
+  ]
+ },
+ "mansions": [
+  {
+   "n": 1,
+   "transliteration": "al-Sharaṭayn",
+   "arabic": "الشرطان",
+   "meaning_en": "The Two Signs",
+   "anchor_stars": "β, γ Arietis (Sheratan, Mesarthim)",
+   "start_deg": 0.0,
+   "end_deg": 12.857143,
+   "start_dms": "0°00'00\" Aries",
+   "end_dms": "12°51'26\" Aries",
+   "zodiac_slice": "0°00'00\" Aries - 12°51'26\" Aries",
+   "sign_glyph": "♈",
+   "ibn_arabi": {
+    "attribution": "The First Intellect, the Pen",
+    "letter_ar": "ء",
+    "letter_name": "hamza (alif's seat)",
+    "divine_attribute": "Divine Essence",
+    "abjad_value": 1,
+    "adad_note": "hamza shares alif's value 1"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "begin journeys",
+     "give medicines",
+     "images for safe travel and return",
+     "discord and enmity between spouses",
+     "enmity between friends"
+    ],
+    "image": "A black man in a garment of hair, girdled, casting a small lance with his right hand",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Alnath",
+    "agrippa_significance": "journeys and discord",
+    "agrippa_talisman_for": "destruction of someone"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "0°00'00\" Aries",
+    "end": "12°51'26\" Aries",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Aries"
+   },
+   "buni": {
+    "letter": "alif",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": "fiery and harsh",
+    "works": [
+     "severance",
+     "breaking alliances",
+     "scattering enemies",
+     "creating conflict between the united",
+     "worldly matters, corruption, shedding of blood"
+    ],
+    "fumigation": null,
+    "talisman_permitted": true,
+    "servant": "the Red One (al-Ahmar) — Shams ch.2",
+    "season": "spring",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ا",
+    "judgment": "Planet Mars; its servant is the Red One; a letter of powerful actions",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "beginnings",
+    "phase_note": "openings, new ventures, unlocking sealed things",
+    "counterpart": 15,
+    "element": "fire",
+    "section_angel": "Malik",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": 111
+    },
+    "usul_degree": "1st fire",
+    "usul_operation": "master of the letters; locus of the Active Intellect; number 111, balance 113; lunar triangular form",
+    "usul_specialization": {
+     "kind": "inauspicious",
+     "work": "hatred",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 2,
+   "transliteration": "al-Buṭayn",
+   "arabic": "البطين",
+   "meaning_en": "The Little Belly",
+   "anchor_stars": "ε, δ, ρ Arietis",
+   "start_deg": 12.857143,
+   "end_deg": 25.714286,
+   "start_dms": "12°51'26\" Aries",
+   "end_dms": "25°42'51\" Aries",
+   "zodiac_slice": "12°51'26\" Aries - 25°42'51\" Aries",
+   "sign_glyph": "♈",
+   "ibn_arabi": {
+    "attribution": "The Universal Soul, the Preserved Tablet",
+    "letter_ar": "ه",
+    "letter_name": "hā'",
+    "divine_attribute": "The One Who Calls Forth",
+    "abjad_value": 5,
+    "adad_note": "standard abjad value of hā'"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "pollute rivers and waters",
+     "find hidden treasure",
+     "production of wheat",
+     "destroy houses before completion",
+     "anger between men",
+     "strengthen prisons"
+    ],
+    "image": "A king crowned",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Albothaim / Albocham",
+    "agrippa_significance": "finding treasure, retaining captives",
+    "agrippa_talisman_for": "reconciliation with a prince"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "12°51'26\" Aries",
+    "end": "25°42'51\" Aries",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Aries"
+   },
+   "buni": {
+    "letter": "bāʾ",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": [
+     "talismans made in it",
+     "alchemy succeeds",
+     "every craft for loosening knots",
+     "discovery of hidden things (buried treasure, secrets of kings)"
+    ],
+    "fumigation": [
+     "aloeswood",
+     "saffron",
+     "mastic"
+    ],
+    "talisman_permitted": true,
+    "servant": null,
+    "season": "spring",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ب",
+    "judgment": "Suited to anger; medicine is drunk; kings are stirred",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "beginnings",
+    "phase_note": "openings, new ventures, unlocking sealed things",
+    "counterpart": 16,
+    "element": "earth",
+    "section_angel": "Azrail",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": 2,
+     "spoken": 3,
+     "computed": 611
+    },
+    "usul_degree": "1st earth",
+    "usul_operation": "root of the terrestrial letters; attracting creatures great and small; Saturday 5th hour, iron or lead",
+    "usul_specialization": {
+     "kind": "auspicious",
+     "work": "love",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 3,
+   "transliteration": "al-Thurayyā",
+   "arabic": "الثريا",
+   "meaning_en": "The Many Little Ones",
+   "anchor_stars": "Pleiades (η Tauri, Alcyone)",
+   "start_deg": 25.714286,
+   "end_deg": 38.571429,
+   "start_dms": "25°42'51\" Aries",
+   "end_dms": "38°34'17\" Taurus",
+   "zodiac_slice": "25°42'51\" Aries - 8°34'17\" Taurus",
+   "sign_glyph": "♈",
+   "ibn_arabi": {
+    "attribution": "Universal Nature",
+    "letter_ar": "ع",
+    "letter_name": "ʿayn",
+    "divine_attribute": "The Interior",
+    "abjad_value": 70,
+    "adad_note": "standard abjad value of ʿayn"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "sailors' safety and return",
+     "strengthen imprisonment",
+     "alchemy",
+     "operations through fire",
+     "hunting",
+     "love between spouses"
+    ],
+    "image": "A woman well clothed, sitting in a chair, her right hand lifted upon her head",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Achaomazone / Athoraye",
+    "agrippa_significance": "profits sailors, huntsmen, alchemists",
+    "agrippa_talisman_for": "happy fortune and every good thing"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "25°42'51\" Aries",
+    "end": "38°34'17\" Taurus",
+    "crosses_sign_boundary": true,
+    "note": "straddles Aries/Taurus — a mansion that joins two zodiac signs"
+   },
+   "buni": {
+    "letter": "jīm",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": [
+     "talismans made",
+     "travelers",
+     "kings",
+     "marriage",
+     "love, attraction, reconciliation of estranged lovers"
+    ],
+    "fumigation": [
+     "flaxseed",
+     "black seed"
+    ],
+    "talisman_permitted": true,
+    "servant": null,
+    "season": "spring",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ج",
+    "judgment": "Moderate fortune; good for travel and for approaching the great",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "beginnings",
+    "phase_note": "openings, new ventures, unlocking sealed things",
+    "counterpart": 17,
+    "element": "air",
+    "section_angel": "Israfil",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": 30,
+     "spoken": 53,
+     "computed": 136
+    },
+    "usul_degree": "1st air",
+    "usul_operation": "root of the airy letters; employing spiritual spirits, human and vegetal souls; Monday 1st hour, silver",
+    "usul_specialization": {
+     "kind": "auspicious",
+     "work": "affection",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 4,
+   "transliteration": "al-Dabarān",
+   "arabic": "الدبران",
+   "meaning_en": "The Follower",
+   "anchor_stars": "α Tauri (Aldebaran)",
+   "start_deg": 38.571429,
+   "end_deg": 51.428571,
+   "start_dms": "38°34'17\" Taurus",
+   "end_dms": "51°25'43\" Taurus",
+   "zodiac_slice": "8°34'17\" Taurus - 21°25'43\" Taurus",
+   "sign_glyph": "♉",
+   "ibn_arabi": {
+    "attribution": "Universal Substance, prima materia",
+    "letter_ar": "ح",
+    "letter_name": "ḥā'",
+    "divine_attribute": "The Last",
+    "abjad_value": 8,
+    "adad_note": "standard abjad value of ḥā'"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "destroy cities, villas, buildings",
+     "lord vs advisor discord",
+     "marital discord",
+     "destroy fountains and waters",
+     "discover buried treasure",
+     "destroy/bind reptiles"
+    ],
+    "image": "A soldier on a horse, holding a serpent in his right hand",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Aldebram / Aldelamen",
+    "agrippa_significance": "destruction and hindrance of buildings, fountains, wells, gold mines; flight of reptiles; discord",
+    "agrippa_talisman_for": "revenge, separation, enmity and ill will"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "38°34'17\" Taurus",
+    "end": "51°25'43\" Taurus",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Taurus"
+   },
+   "buni": {
+    "letter": "dāl",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": "malefic",
+    "works": [
+     "DO NOT make a talisman in it",
+     "burying the dead",
+     "burying wealth",
+     "concealing secrets",
+     "digging wells",
+     "opening canals"
+    ],
+    "fumigation": [
+     "sweet pomegranate peel",
+     "male frankincense"
+    ],
+    "talisman_permitted": false,
+    "servant": null,
+    "season": "spring",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "د",
+    "judgment": "A base spirituality; harmful works",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "beginnings",
+    "phase_note": "openings, new ventures, unlocking sealed things",
+    "counterpart": 18,
+    "element": "water",
+    "section_angel": "Mikail",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": null
+    },
+    "usul_degree": null,
+    "usul_operation": "OPENING UNREAD — picture page in this edition",
+    "usul_specialization": {
+     "kind": "auspicious",
+     "work": "joining",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 5,
+   "transliteration": "al-Haqʿa",
+   "arabic": "الهقعة",
+   "meaning_en": "The White Spot",
+   "anchor_stars": "λ, φ1, φ2 Orionis",
+   "start_deg": 51.428571,
+   "end_deg": 64.285714,
+   "start_dms": "51°25'43\" Taurus",
+   "end_dms": "64°17'09\" Gemini",
+   "zodiac_slice": "21°25'43\" Taurus - 4°17'09\" Gemini",
+   "sign_glyph": "♉",
+   "ibn_arabi": {
+    "attribution": "Universal Body",
+    "letter_ar": "غ",
+    "letter_name": "ghayn",
+    "divine_attribute": "The Manifest",
+    "abjad_value": 1000,
+    "adad_note": "standard abjad value of ghayn"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "teach arts and mysteries to young men",
+     "travelers' safety abroad",
+     "sailors' safety",
+     "strengthen buildings",
+     "destroy alliances",
+     "goodwill between spouses"
+    ],
+    "image": "The head of a man",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Alchataya / Albachaya",
+    "agrippa_significance": "safe return from journey, instruction of pupils, confirms buildings, health and good will",
+    "agrippa_talisman_for": "the favour of kings and officers"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "51°25'43\" Taurus",
+    "end": "64°17'09\" Gemini",
+    "crosses_sign_boundary": true,
+    "note": "straddles Taurus/Gemini — a mansion that joins two zodiac signs"
+   },
+   "buni": {
+    "letter": "hāʾ",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "spring",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ه",
+    "judgment": "Mixed, of moderate heat; good works and their contraries",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "beginnings",
+    "phase_note": "openings, new ventures, unlocking sealed things",
+    "counterpart": 19,
+    "element": "fire",
+    "section_angel": "Malik",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": 5,
+     "spoken": 6,
+     "computed": 705
+    },
+    "usul_degree": "2nd fire",
+    "usul_operation": "attaining ranks and stations; manifestation of dawn-breakings",
+    "usul_specialization": {
+     "kind": "auspicious+inauspicious",
+     "work": "gathering / enmity — listed in both",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 6,
+   "transliteration": "al-Hanʿa",
+   "arabic": "الهنعة",
+   "meaning_en": "The Brand / Mark",
+   "anchor_stars": "γ Geminorum (Alhena)",
+   "start_deg": 64.285714,
+   "end_deg": 77.142857,
+   "start_dms": "64°17'09\" Gemini",
+   "end_dms": "77°08'34\" Gemini",
+   "zodiac_slice": "4°17'09\" Gemini - 17°08'34\" Gemini",
+   "sign_glyph": "♊",
+   "ibn_arabi": {
+    "attribution": "Form",
+    "letter_ar": "خ",
+    "letter_name": "khā'",
+    "divine_attribute": "The Wise",
+    "abjad_value": 600,
+    "adad_note": "standard abjad value of khā'"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "destroy cities and castles",
+     "besiegement",
+     "revenge on kings' enemies",
+     "destroy crops and trees",
+     "friendship between allies",
+     "hunting",
+     "destroy medicines (withheld at this time)"
+    ],
+    "image": "Two images embracing one another",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Alhanna / Alchaya",
+    "agrippa_significance": "hunting, besieging towns, revenge of princes; destroys harvests, hinders medicine",
+    "agrippa_talisman_for": "to procure love betwixt two"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "64°17'09\" Gemini",
+    "end": "77°08'34\" Gemini",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Gemini"
+   },
+   "buni": {
+    "letter": "wāw",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "spring",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "و",
+    "judgment": "Fortunate; affection, and bringing together the distant",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "beginnings",
+    "phase_note": "openings, new ventures, unlocking sealed things",
+    "counterpart": 20,
+    "element": "earth",
+    "section_angel": "Azrail",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": 6,
+     "spoken": 13,
+     "computed": 465
+    },
+    "usul_degree": "2nd earth",
+    "usul_operation": "subduing rulers and rebels; 3x3 wafq; bearer like Moses, wafq like the staff (al-Sahrawini)",
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 7,
+   "transliteration": "al-Dhirāʿ",
+   "arabic": "الذراع",
+   "meaning_en": "The Forearm",
+   "anchor_stars": "α, β Geminorum (Castor, Pollux)",
+   "start_deg": 77.142857,
+   "end_deg": 90.0,
+   "start_dms": "77°08'34\" Gemini",
+   "end_dms": "90°00'00\" Cancer",
+   "zodiac_slice": "17°08'34\" Gemini - 0°00'00\" Cancer",
+   "sign_glyph": "♊",
+   "ibn_arabi": {
+    "attribution": "The Throne",
+    "letter_ar": "ق",
+    "letter_name": "qāf",
+    "divine_attribute": "The All-Encompassing",
+    "abjad_value": 100,
+    "adad_note": "standard abjad value of qāf"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "increase trade and money",
+     "good travel",
+     "friendship between enemies and allies",
+     "drive away flies",
+     "destroy high offices",
+     "approach kings",
+     "incline rulers to benevolence"
+    ],
+    "image": "A man well clothed, his hands raised to heaven as in prayer",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Aldimiach / Alarzach",
+    "agrippa_significance": "money and friendship, profits lovers, disperses flies, destroys teaching authorities",
+    "agrippa_talisman_for": "to obtain every good thing"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "77°08'34\" Gemini",
+    "end": "90°00'00\" Cancer",
+    "crosses_sign_boundary": true,
+    "note": "straddles Gemini/Cancer — a mansion that joins two zodiac signs"
+   },
+   "buni": {
+    "letter": "zāy",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "spring",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ز",
+    "judgment": "Righteous; treatments, retreats, all works",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "beginnings",
+    "phase_note": "openings, new ventures, unlocking sealed things",
+    "counterpart": 21,
+    "element": "air",
+    "section_angel": "Israfil",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": 7,
+     "spoken": 18,
+     "computed": 137
+    },
+    "usul_degree": "1st air",
+    "usul_operation": "agitation; write zay around the wafq 20 times, wick in lamp",
+    "usul_specialization": {
+     "kind": "auspicious",
+     "work": "victory",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 8,
+   "transliteration": "al-Nathra",
+   "arabic": "النثرة",
+   "meaning_en": "The Gap",
+   "anchor_stars": "ε, γ, δ Cancri (Praesepe)",
+   "start_deg": 90.0,
+   "end_deg": 102.857143,
+   "start_dms": "90°00'00\" Cancer",
+   "end_dms": "102°51'26\" Cancer",
+   "zodiac_slice": "0°00'00\" Cancer - 12°51'26\" Cancer",
+   "sign_glyph": "♋",
+   "ibn_arabi": {
+    "attribution": "The Footstool",
+    "letter_ar": "ك",
+    "letter_name": "kāf",
+    "divine_attribute": "The Grateful",
+    "abjad_value": 20,
+    "adad_note": "standard abjad value of kāf"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "love and friendship",
+     "safe travel",
+     "friendship between allies",
+     "strengthen prisons",
+     "destroy captives",
+     "drive out mice"
+    ],
+    "image": "An eagle having the face of a man",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Alnaza / Anatrachya",
+    "agrippa_significance": "love, friendship, travellers' fellowship; drives away mice, confirms captivity",
+    "agrippa_talisman_for": "victory in war"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "90°00'00\" Cancer",
+    "end": "102°51'26\" Cancer",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Cancer"
+   },
+   "buni": {
+    "letter": "ḥāʾ",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "summer",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ح",
+    "judgment": "Not appointed for good",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "communication",
+    "phase_note": "communication, travel, commerce, attraction and love (jalb, tahbib)",
+    "counterpart": 22,
+    "element": "water",
+    "section_angel": "Mikail",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": 8,
+     "spoken": 9,
+     "computed": 606
+    },
+    "usul_degree": "1st water",
+    "usul_operation": "strengthening the body; love and intimacy; fish bones, frog skin, shell; aloeswood",
+    "usul_specialization": {
+     "kind": "inauspicious",
+     "work": "separation",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 9,
+   "transliteration": "al-Ṭarf",
+   "arabic": "الطرف",
+   "meaning_en": "The Glance",
+   "anchor_stars": "λ Leonis (Alterf), ξ Cancri",
+   "start_deg": 102.857143,
+   "end_deg": 115.714286,
+   "start_dms": "102°51'26\" Cancer",
+   "end_dms": "115°42'51\" Cancer",
+   "zodiac_slice": "12°51'26\" Cancer - 25°42'51\" Cancer",
+   "sign_glyph": "♋",
+   "ibn_arabi": {
+    "attribution": "The Self-Existing Ultimate Sphere, the Starless Sky",
+    "letter_ar": "ج",
+    "letter_name": "jīm",
+    "divine_attribute": "The Independent, the Rich",
+    "abjad_value": 3,
+    "adad_note": "standard abjad value of jīm"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "destroy harvest",
+     "make travelers unfortunate",
+     "evil to men",
+     "disputes between allies",
+     "self-defense"
+    ],
+    "image": "A man wanting his privy parts, shutting his eyes with his hands",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Achaam / Alcharph",
+    "agrippa_significance": "hinders harvests and travellers, creates discord",
+    "agrippa_talisman_for": "to cause infirmities"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "102°51'26\" Cancer",
+    "end": "115°42'51\" Cancer",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Cancer"
+   },
+   "buni": {
+    "letter": "ṭāʾ",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "summer",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ط",
+    "judgment": "Base, like the preceding one",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "communication",
+    "phase_note": "communication, travel, commerce, attraction and love (jalb, tahbib)",
+    "counterpart": 23,
+    "element": "fire",
+    "section_angel": "Malik",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": 9,
+     "spoken": 10,
+     "computed": 535
+    },
+    "usul_degree": "3rd fire",
+    "usul_operation": "summoning spiritual beings; ships and travelers — ship will not sink, house will not burn; green paper, adjuration 40x",
+    "usul_specialization": {
+     "kind": "inauspicious",
+     "work": "division",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 10,
+   "transliteration": "al-Jabha",
+   "arabic": "الجبهة",
+   "meaning_en": "The Forehead",
+   "anchor_stars": "α Leonis (Regulus), η, γ, ζ Leonis",
+   "start_deg": 115.714286,
+   "end_deg": 128.571429,
+   "start_dms": "115°42'51\" Cancer",
+   "end_dms": "128°34'17\" Leo",
+   "zodiac_slice": "25°42'51\" Cancer - 8°34'17\" Leo",
+   "sign_glyph": "♋",
+   "ibn_arabi": {
+    "attribution": "The Sky of the Fixed Stars, the Sphere of the Stations",
+    "letter_ar": "ش",
+    "letter_name": "shīn",
+    "divine_attribute": "The Powerful",
+    "abjad_value": 300,
+    "adad_note": "standard abjad value of shīn"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "love between man and woman",
+     "destroy enemies",
+     "goodwill of allies"
+    ],
+    "image": "The head of a lion",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Algeliache / Aglebh",
+    "agrippa_significance": "strengthens buildings, extends love, help against enemies",
+    "agrippa_talisman_for": "to facilitate child-bearing"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "115°42'51\" Cancer",
+    "end": "128°34'17\" Leo",
+    "crosses_sign_boundary": true,
+    "note": "straddles Cancer/Leo — a mansion that joins two zodiac signs"
+   },
+   "buni": {
+    "letter": "yāʾ",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "summer",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ي",
+    "judgment": "Mixed between good and evil",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "communication",
+    "phase_note": "communication, travel, commerce, attraction and love (jalb, tahbib)",
+    "counterpart": 24,
+    "element": "earth",
+    "section_angel": "Azrail",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": 10,
+     "spoken": 11,
+     "computed": 75
+    },
+    "usul_degree": "2nd earth",
+    "usul_operation": "casting enmity and hostility; 3x3 magic square",
+    "usul_specialization": {
+     "kind": "inauspicious",
+     "work": "abasement",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 11,
+   "transliteration": "al-Zubra",
+   "arabic": "الزبرة",
+   "meaning_en": "The Mane",
+   "anchor_stars": "δ, θ Leonis",
+   "start_deg": 128.571429,
+   "end_deg": 141.428571,
+   "start_dms": "128°34'17\" Leo",
+   "end_dms": "141°25'43\" Leo",
+   "zodiac_slice": "8°34'17\" Leo - 21°25'43\" Leo",
+   "sign_glyph": "♌",
+   "ibn_arabi": {
+    "attribution": "The First Heaven, the Sphere of Saturn, Abode of Ibrahim",
+    "letter_ar": "ي",
+    "letter_name": "yā'",
+    "divine_attribute": "The Lord",
+    "abjad_value": 10,
+    "adad_note": "standard abjad value of yā'"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "release captives",
+     "besiege cities and castles",
+     "strengthen buildings",
+     "enlarge allies' wealth"
+    ],
+    "image": "A man riding a lion, holding its ear in his left hand and a gold bracelet in his right",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Azobra / Ardaf",
+    "agrippa_significance": "journeys, money from commerce, redeeming captives",
+    "agrippa_talisman_for": "fear, reverence and worship"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "128°34'17\" Leo",
+    "end": "141°25'43\" Leo",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Leo"
+   },
+   "buni": {
+    "letter": "kāf",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "summer",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ك",
+    "judgment": "Righteous; growth of provisions, seeking needs",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "communication",
+    "phase_note": "communication, travel, commerce, attraction and love (jalb, tahbib)",
+    "counterpart": 25,
+    "element": "air",
+    "section_angel": "Israfil",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": 20,
+     "spoken": 101,
+     "computed": 360
+    },
+    "usul_degree": "2nd air",
+    "usul_operation": "attracting minds, drawing the whole world together; bury where you wish to draw people",
+    "usul_list_name": "Khartan",
+    "usul_specialization": {
+     "kind": "auspicious",
+     "work": "healing (Khartan)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 12,
+   "transliteration": "al-Ṣarfa",
+   "arabic": "الصرفة",
+   "meaning_en": "The Changer",
+   "anchor_stars": "β Leonis (Denebola)",
+   "start_deg": 141.428571,
+   "end_deg": 154.285714,
+   "start_dms": "141°25'43\" Leo",
+   "end_dms": "154°17'09\" Virgo",
+   "zodiac_slice": "21°25'43\" Leo - 4°17'09\" Virgo",
+   "sign_glyph": "♌",
+   "ibn_arabi": {
+    "attribution": "The Second Heaven, the Sphere of Jupiter, Abode of Musa",
+    "letter_ar": "ض",
+    "letter_name": "ḍād",
+    "divine_attribute": "The Knowing",
+    "abjad_value": 800,
+    "adad_note": "standard abjad value of ḍād"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "increase harvest and plants",
+     "increase destruction",
+     "destroy ships",
+     "betterment of allies and learned men",
+     "captives made fast, good service"
+    ],
+    "image": "A dragon fighting with a man",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Alzarpha",
+    "agrippa_significance": "prospers harvests and plantations; betters servants, captives, allies; hinders sailors",
+    "agrippa_talisman_for": "the separation of lovers"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "141°25'43\" Leo",
+    "end": "154°17'09\" Virgo",
+    "crosses_sign_boundary": true,
+    "note": "straddles Leo/Virgo — a mansion that joins two zodiac signs"
+   },
+   "buni": {
+    "letter": "lām",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "summer",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ل",
+    "judgment": "Mixed for good and evil",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "communication",
+    "phase_note": "communication, travel, commerce, attraction and love (jalb, tahbib)",
+    "counterpart": 26,
+    "element": "water",
+    "section_angel": "Mikail",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": 30,
+     "spoken": 71,
+     "computed": 191
+    },
+    "usul_degree": "2nd water",
+    "usul_operation": "setting desire aright; dignities and stations; silver, Sun in exaltation; 3x3 square for directing provisions",
+    "usul_specialization": {
+     "kind": "inauspicious",
+     "work": "repulsion",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 13,
+   "transliteration": "al-ʿAwwā'",
+   "arabic": "العواء",
+   "meaning_en": "The Barker",
+   "anchor_stars": "β, η, γ, δ, ε Virginis",
+   "start_deg": 154.285714,
+   "end_deg": 167.142857,
+   "start_dms": "154°17'09\" Virgo",
+   "end_dms": "167°08'34\" Virgo",
+   "zodiac_slice": "4°17'09\" Virgo - 17°08'34\" Virgo",
+   "sign_glyph": "♍",
+   "ibn_arabi": {
+    "attribution": "The Third Heaven, the Sphere of Mars, Abode of Harun",
+    "letter_ar": "ل",
+    "letter_name": "lām",
+    "divine_attribute": "The Victorious",
+    "abjad_value": 30,
+    "adad_note": "standard abjad value of lām"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "increase trade and money",
+     "increase harvests",
+     "complete buildings",
+     "liberate captives"
+    ],
+    "image": "Images of a man in red wax and a woman in white wax, embracing",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Alhayre",
+    "agrippa_significance": "benevolence, money, voyages, harvests, freedom of captives",
+    "agrippa_talisman_for": "agreement of married couples; dissolving charms against copulation"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "154°17'09\" Virgo",
+    "end": "167°08'34\" Virgo",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Virgo"
+   },
+   "buni": {
+    "letter": "mīm",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "summer",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "م",
+    "judgment": "Mixed; nothing set in motion except riding the sea",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "communication",
+    "phase_note": "communication, travel, commerce, attraction and love (jalb, tahbib)",
+    "counterpart": 27,
+    "element": "fire",
+    "section_angel": "Malik",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": 40,
+     "spoken": 90,
+     "computed": 333
+    },
+    "usul_degree": "2nd fire",
+    "usul_operation": "seeking kingship and highest stations; Sun in exaltation, free from malefics",
+    "usul_specialization": {
+     "kind": "inauspicious",
+     "work": "fear",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 14,
+   "transliteration": "al-Simāk al-Aʿzal",
+   "arabic": "السماك الأعزل",
+   "meaning_en": "The Unarmed",
+   "anchor_stars": "α Virginis (Spica)",
+   "start_deg": 167.142857,
+   "end_deg": 180.0,
+   "start_dms": "167°08'34\" Virgo",
+   "end_dms": "180°00'00\" Libra",
+   "zodiac_slice": "17°08'34\" Virgo - 0°00'00\" Libra",
+   "sign_glyph": "♍",
+   "ibn_arabi": {
+    "attribution": "The Fourth Heaven, the Sphere of the Sun, Abode of Idris",
+    "letter_ar": "ن",
+    "letter_name": "nūn",
+    "divine_attribute": "The Light",
+    "abjad_value": 50,
+    "adad_note": "standard abjad value of nūn"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "love of men and women",
+     "cure the infirm",
+     "destroy harvests and plants",
+     "destroy desire",
+     "good sailing",
+     "love of allies"
+    ],
+    "image": "A dog biting his tail",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Achureth / Arimes / Azimeth / Albumech / Alcheymech",
+    "agrippa_significance": "marital love, healing of the sick; good for sea journeys, bad for land",
+    "agrippa_talisman_for": "divorce and separation of the man from the woman"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "167°08'34\" Virgo",
+    "end": "180°00'00\" Libra",
+    "crosses_sign_boundary": true,
+    "note": "straddles Virgo/Libra — a mansion that joins two zodiac signs"
+   },
+   "buni": {
+    "letter": "nūn",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "autumn",
+    "luminous": true,
+    "luminous_note": "benefic: constructive operations, attraction, healing, increase",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ن",
+    "judgment": "Do absolutely nothing in it",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "communication",
+    "phase_note": "communication, travel, commerce, attraction and love (jalb, tahbib)",
+    "counterpart": 28,
+    "element": "earth",
+    "section_angel": "Azrail",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": 50,
+     "spoken": 106,
+     "computed": 760
+    },
+    "usul_degree": "2nd earth",
+    "usul_operation": "joy and perfect blessing; write nun 50 times, carry in turban; enters hearts through love (Asaf)",
+    "usul_specialization": {
+     "kind": "inauspicious",
+     "work": "dispute",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 15,
+   "transliteration": "al-Ghafr",
+   "arabic": "الغفر",
+   "meaning_en": "The Cover",
+   "anchor_stars": "ι, κ, λ Virginis",
+   "start_deg": 180.0,
+   "end_deg": 192.857143,
+   "start_dms": "180°00'00\" Libra",
+   "end_dms": "192°51'26\" Libra",
+   "zodiac_slice": "0°00'00\" Libra - 12°51'26\" Libra",
+   "sign_glyph": "♎",
+   "ibn_arabi": {
+    "attribution": "The Fifth Heaven, the Sphere of Venus, Abode of Yusuf",
+    "letter_ar": "ر",
+    "letter_name": "rā'",
+    "divine_attribute": "The Form-Giver",
+    "abjad_value": 200,
+    "adad_note": "standard abjad value of rā'"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "locate treasure",
+     "impede travelers",
+     "separate spouses permanently",
+     "discord between friends and allies",
+     "destroy enemies' houses"
+    ],
+    "image": "A man sitting and inditing letters",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Agrapha / Algarpha",
+    "agrippa_significance": "extracting treasures, digging pits; divorce, discord, destruction of houses and enemies; hinders travel",
+    "agrippa_talisman_for": "friendship and goodwill"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "180°00'00\" Libra",
+    "end": "192°51'26\" Libra",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Libra"
+   },
+   "buni": {
+    "letter": "sīn",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "autumn",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "س",
+    "judgment": "Righteous; work in it whatever you wish",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "full moon and decline",
+    "phase_note": "maximum lunar power; separation, binding, coercion",
+    "counterpart": 1,
+    "element": "air",
+    "section_angel": "Israfil",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": 60,
+     "spoken": 120,
+     "computed": 520
+    },
+    "usul_degree": "2nd air",
+    "usul_operation": "attracting creatures, stirring spirits, drawing spiritual guards; parchment coated with clay; buried",
+    "usul_list_name": "Zubanan",
+    "usul_specialization": {
+     "kind": "auspicious",
+     "work": "safety (al-Ghafr)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 16,
+   "transliteration": "al-Zubānā",
+   "arabic": "الزبانا",
+   "meaning_en": "The Claws",
+   "anchor_stars": "α, β Librae",
+   "start_deg": 192.857143,
+   "end_deg": 205.714286,
+   "start_dms": "192°51'26\" Libra",
+   "end_dms": "205°42'51\" Libra",
+   "zodiac_slice": "12°51'26\" Libra - 25°42'51\" Libra",
+   "sign_glyph": "♎",
+   "ibn_arabi": {
+    "attribution": "The Sixth Heaven, the Sphere of Mercury, Abode of 'Isa",
+    "letter_ar": "ط",
+    "letter_name": "ṭā'",
+    "divine_attribute": "The Numberer",
+    "abjad_value": 9,
+    "adad_note": "standard abjad value of ṭā'"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "destroy wages, crops, plants",
+     "discord between man and woman",
+     "liberate captives"
+    ],
+    "image": "A man sitting on a chair, holding a balance in his hands",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Azubene / Ahubene",
+    "agrippa_significance": "hinders journeys, marriage, harvests, commerce; helps redemption of captives",
+    "agrippa_talisman_for": "much merchandising"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "192°51'26\" Libra",
+    "end": "205°42'51\" Libra",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Libra"
+   },
+   "buni": {
+    "letter": "ʿayn",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "autumn",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ع",
+    "judgment": "Mixed; nothing set in motion except good",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "full moon and decline",
+    "phase_note": "maximum lunar power; separation, binding, coercion",
+    "counterpart": 2,
+    "element": "water",
+    "section_angel": "Mikail",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": 70,
+     "spoken": 130,
+     "computed": 192
+    },
+    "usul_degree": "2nd water",
+    "usul_operation": "disputes, delusions, enmity, opposition; sheep shoulder blade; myrrh + wormwood; bury where they gather",
+    "usul_list_name": "Iklil",
+    "usul_specialization": {
+     "kind": "inauspicious",
+     "work": "imposing illness (al-Zubanat)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 17,
+   "transliteration": "al-Iklīl",
+   "arabic": "الإكليل",
+   "meaning_en": "The Crown",
+   "anchor_stars": "β, δ, π Scorpii",
+   "start_deg": 205.714286,
+   "end_deg": 218.571429,
+   "start_dms": "205°42'51\" Libra",
+   "end_dms": "218°34'17\" Scorpio",
+   "zodiac_slice": "25°42'51\" Libra - 8°34'17\" Scorpio",
+   "sign_glyph": "♎",
+   "ibn_arabi": {
+    "attribution": "The Seventh Heaven, the Sphere of the Moon, Abode of Adam",
+    "letter_ar": "د",
+    "letter_name": "dāl",
+    "divine_attribute": "The Evident",
+    "abjad_value": 4,
+    "adad_note": "standard abjad value of dāl"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "placement of armies",
+     "strong stable buildings",
+     "sailors' safety",
+     "ordinary loves"
+    ],
+    "image": "An ape",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Alchil",
+    "agrippa_significance": "improves bad fortune, helps love last, strengthens buildings, helps sailors",
+    "agrippa_talisman_for": "against thieves and robbers"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "205°42'51\" Libra",
+    "end": "218°34'17\" Scorpio",
+    "crosses_sign_boundary": true,
+    "note": "straddles Libra/Scorpio — a mansion that joins two zodiac signs"
+   },
+   "buni": {
+    "letter": "fāʾ",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "autumn",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ف",
+    "judgment": "Not appointed to good; sound worldly matters prosper",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "full moon and decline",
+    "phase_note": "maximum lunar power; separation, binding, coercion",
+    "counterpart": 3,
+    "element": "fire",
+    "section_angel": "Malik",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": null
+    },
+    "usul_degree": "3rd fire",
+    "usul_operation": "causing aversion; stilling winds for ships; annulment of resolve; on a day of the Moon, in the mansion attributed to it",
+    "usul_list_name": "Qalb",
+    "usul_specialization": {
+     "kind": "inauspicious",
+     "work": "removing blindness (al-Iklil)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 18,
+   "transliteration": "al-Qalb",
+   "arabic": "القلب",
+   "meaning_en": "The Heart",
+   "anchor_stars": "α Scorpii (Antares)",
+   "start_deg": 218.571429,
+   "end_deg": 231.428571,
+   "start_dms": "218°34'17\" Scorpio",
+   "end_dms": "231°25'43\" Scorpio",
+   "zodiac_slice": "8°34'17\" Scorpio - 21°25'43\" Scorpio",
+   "sign_glyph": "♏",
+   "ibn_arabi": {
+    "attribution": "The Sphere of Ether, Meteors and Fire",
+    "letter_ar": "ت",
+    "letter_name": "tā'",
+    "divine_attribute": "The Seizer",
+    "abjad_value": 400,
+    "adad_note": "standard abjad value of tā'"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "victory over enemies",
+     "strengthen buildings",
+     "destroy friendship"
+    ],
+    "image": "A snake holding his tail above his head",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Alchas / Altoh",
+    "agrippa_significance": "discord, sedition, conspiracy; revenge from enemies; frees captives, helps buildings",
+    "agrippa_talisman_for": "against fevers and pains of the belly"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "218°34'17\" Scorpio",
+    "end": "231°25'43\" Scorpio",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Scorpio"
+   },
+   "buni": {
+    "letter": "ṣād",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "autumn",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ص",
+    "judgment": "Assists acts of good",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "full moon and decline",
+    "phase_note": "maximum lunar power; separation, binding, coercion",
+    "counterpart": 4,
+    "element": "earth",
+    "section_angel": "Azrail",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": null
+    },
+    "usul_degree": "3rd earth",
+    "usul_operation": "preventing delivery of a pregnant woman (from fornication); bury in threshold",
+    "usul_list_name": "Shawlah",
+    "usul_specialization": {
+     "kind": "auspicious",
+     "work": "victory (al-Qalb)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 19,
+   "transliteration": "al-Shawla",
+   "arabic": "الشولة",
+   "meaning_en": "The Sting",
+   "anchor_stars": "λ, υ Scorpii",
+   "start_deg": 231.428571,
+   "end_deg": 244.285714,
+   "start_dms": "231°25'43\" Scorpio",
+   "end_dms": "244°17'09\" Sagittarius",
+   "zodiac_slice": "21°25'43\" Scorpio - 4°17'09\" Sagittarius",
+   "sign_glyph": "♏",
+   "ibn_arabi": {
+    "attribution": "Air",
+    "letter_ar": "ز",
+    "letter_name": "zāy",
+    "divine_attribute": "The Living One",
+    "abjad_value": 7,
+    "adad_note": "standard abjad value of zāy"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "place armies outside cities, advance on them",
+     "increase crops",
+     "capture fugitives",
+     "destroy ships"
+    ],
+    "image": "A woman holding her hands upon her face",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Allatha / Achala / Hycula / Axala",
+    "agrippa_significance": "besieging and taking cities, driving people from positions; destroys sailors and captives",
+    "agrippa_talisman_for": "facilitating birth and provoking the menses"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "231°25'43\" Scorpio",
+    "end": "244°17'09\" Sagittarius",
+    "crosses_sign_boundary": true,
+    "note": "straddles Scorpio/Sagittarius — a mansion that joins two zodiac signs"
+   },
+   "buni": {
+    "letter": "qāf",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "autumn",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ق",
+    "judgment": "Gladdening, but set no worldly work in motion",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "full moon and decline",
+    "phase_note": "maximum lunar power; separation, binding, coercion",
+    "counterpart": 5,
+    "element": "air",
+    "section_angel": "Israfil",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": null
+    },
+    "usul_degree": "3rd air",
+    "usul_operation": "warding off epilepsy and poisons; 6-10 sheets; derive the angel's name from his name; hang on left side",
+    "usul_list_name": "Na'aim",
+    "usul_specialization": {
+     "kind": "inauspicious",
+     "work": "the imprisoned person (al-Shawlah)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 20,
+   "transliteration": "al-Naʿā'im",
+   "arabic": "النعائم",
+   "meaning_en": "The Ostriches",
+   "anchor_stars": "γ, δ, ε, η Sagittarii",
+   "start_deg": 244.285714,
+   "end_deg": 257.142857,
+   "start_dms": "244°17'09\" Sagittarius",
+   "end_dms": "257°08'34\" Sagittarius",
+   "zodiac_slice": "4°17'09\" Sagittarius - 17°08'34\" Sagittarius",
+   "sign_glyph": "♐",
+   "ibn_arabi": {
+    "attribution": "Water",
+    "letter_ar": "س",
+    "letter_name": "sīn",
+    "divine_attribute": "The Life-Giver",
+    "abjad_value": 60,
+    "adad_note": "standard abjad value of sīn"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "wild and domestic animals",
+     "end disagreements between friends"
+    ],
+    "image": "Sagittary, half a man and half a horse",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Abnahaya",
+    "agrippa_significance": "taming beasts, strengthens prisons; destroys allies' wealth; compels a man to come to a place",
+    "agrippa_talisman_for": "hunting"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "244°17'09\" Sagittarius",
+    "end": "257°08'34\" Sagittarius",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Sagittarius"
+   },
+   "buni": {
+    "letter": "rāʾ",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "autumn",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ر",
+    "judgment": "Pure; purifies hearts, gladdens the soul",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "full moon and decline",
+    "phase_note": "maximum lunar power; separation, binding, coercion",
+    "counterpart": 6,
+    "element": "water",
+    "section_angel": "Mikail",
+    "usul_luminous": true,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": null
+    },
+    "usul_degree": "3rd water",
+    "usul_operation": "keeping pregnancy firm, releasing the imprisoned, freeing captives; musk+saffron+rosewater",
+    "usul_list_name": "Baldah",
+    "usul_specialization": {
+     "kind": "auspicious",
+     "work": "opening (al-Na'aim)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 21,
+   "transliteration": "al-Balda",
+   "arabic": "البلدة",
+   "meaning_en": "The City / Desert",
+   "anchor_stars": "(no prominent anchor star; star-poor region)",
+   "start_deg": 257.142857,
+   "end_deg": 270.0,
+   "start_dms": "257°08'34\" Sagittarius",
+   "end_dms": "270°00'00\" Capricorn",
+   "zodiac_slice": "17°08'34\" Sagittarius - 0°00'00\" Capricorn",
+   "sign_glyph": "♐",
+   "ibn_arabi": {
+    "attribution": "Earth",
+    "letter_ar": "ص",
+    "letter_name": "ṣād",
+    "divine_attribute": "The Death-Giver",
+    "abjad_value": 90,
+    "adad_note": "standard abjad value of ṣād"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "strengthen buildings",
+     "separate women from their husbands"
+    ],
+    "image": "A man with a double countenance, before and behind",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Abeda / Albeldach",
+    "agrippa_significance": "harvests, money, buildings, travellers; causes divorce",
+    "agrippa_talisman_for": "the destruction of somebody"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "257°08'34\" Sagittarius",
+    "end": "270°00'00\" Capricorn",
+    "crosses_sign_boundary": true,
+    "note": "straddles Sagittarius/Capricorn — a mansion that joins two zodiac signs"
+   },
+   "buni": {
+    "letter": "shīn",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "autumn",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ش",
+    "judgment": "Gladdening; neither benefit nor harm in worldly movement",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "full moon and decline",
+    "phase_note": "maximum lunar power; separation, binding, coercion",
+    "counterpart": 7,
+    "element": "fire",
+    "section_angel": "Malik",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": null
+    },
+    "usul_degree": "4th fire",
+    "usul_operation": "awe and majesty; people of authority; Moon rising in auspicious mansion, Jupiter in exaltation; wafq on tin",
+    "usul_list_name": "Dhabih",
+    "usul_specialization": {
+     "kind": "inauspicious",
+     "work": "the pregnant woman's deliverance (al-Baldah)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 22,
+   "transliteration": "Saʿd al-Dhābiḥ",
+   "arabic": "سعد الذابح",
+   "meaning_en": "The Lucky One of the Slaughterer",
+   "anchor_stars": "α, β Capricorni",
+   "start_deg": 270.0,
+   "end_deg": 282.857143,
+   "start_dms": "270°00'00\" Capricorn",
+   "end_dms": "282°51'26\" Capricorn",
+   "zodiac_slice": "0°00'00\" Capricorn - 12°51'26\" Capricorn",
+   "sign_glyph": "♑",
+   "ibn_arabi": {
+    "attribution": "Minerals and Metals",
+    "letter_ar": "ظ",
+    "letter_name": "ẓā'",
+    "divine_attribute": "The Precious",
+    "abjad_value": 900,
+    "adad_note": "standard abjad value of ẓā'"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "safety of the ill",
+     "discord between two people"
+    ],
+    "image": "A man with wings on his feet, bearing a helmet on his head",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Sadabacha / Zodeboluch / Zandeldena",
+    "agrippa_significance": "flight of slaves and captives, escape; curing of diseases",
+    "agrippa_talisman_for": "the securing (catching) of runaways"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "270°00'00\" Capricorn",
+    "end": "282°51'26\" Capricorn",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Capricorn"
+   },
+   "buni": {
+    "letter": "tāʾ",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "winter",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ت",
+    "judgment": "Gladdening; not suited to worldly affairs",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "endings",
+    "phase_note": "dissolution of hostile workings, release of bindings, preparation for the new moon",
+    "counterpart": 8,
+    "element": "earth",
+    "section_angel": "Azrail",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": null
+    },
+    "usul_degree": "4th earth",
+    "usul_operation": "removing leprosy and terrestrial insects; baked clay shard; bury",
+    "usul_list_name": "Bala'",
+    "usul_specialization": {
+     "kind": "inauspicious",
+     "work": "the acceptance of works (al-Dhabih)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 23,
+   "transliteration": "Saʿd Bulaʿ",
+   "arabic": "سعد بلع",
+   "meaning_en": "The Lucky One of the Swallower",
+   "anchor_stars": "μ, ν, ε Aquarii",
+   "start_deg": 282.857143,
+   "end_deg": 295.714286,
+   "start_dms": "282°51'26\" Capricorn",
+   "end_dms": "295°42'51\" Capricorn",
+   "zodiac_slice": "12°51'26\" Capricorn - 25°42'51\" Capricorn",
+   "sign_glyph": "♑",
+   "ibn_arabi": {
+    "attribution": "Plants",
+    "letter_ar": "ث",
+    "letter_name": "thā'",
+    "divine_attribute": "The Nourisher",
+    "abjad_value": 500,
+    "adad_note": "standard abjad value of thā'"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "cure the sick",
+     "join men with wives"
+    ],
+    "image": "A cat having a dog's head",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Sabadola / Zobrach",
+    "agrippa_significance": "divorce, freedom of captives, healing of the sick",
+    "agrippa_talisman_for": "destruction and wasting"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "282°51'26\" Capricorn",
+    "end": "295°42'51\" Capricorn",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Capricorn"
+   },
+   "buni": {
+    "letter": "thāʾ",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "winter",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ث",
+    "judgment": "Balanced; all works of good",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "endings",
+    "phase_note": "dissolution of hostile workings, release of bindings, preparation for the new moon",
+    "counterpart": 9,
+    "element": "air",
+    "section_angel": "Israfil",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": null
+    },
+    "usul_degree": "4th air",
+    "usul_operation": "repelling harmful beings (jinn, devils, ifrits) from houses; white garlic; fumigate hair + cattle hoof",
+    "usul_list_name": "Sa'd al-Su'ud",
+    "usul_specialization": {
+     "kind": "auspicious",
+     "work": "healing (Bala')",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 24,
+   "transliteration": "Saʿd al-Suʿūd",
+   "arabic": "سعد السعود",
+   "meaning_en": "The Luckiest of the Lucky",
+   "anchor_stars": "β, ξ Aquarii",
+   "start_deg": 295.714286,
+   "end_deg": 308.571429,
+   "start_dms": "295°42'51\" Capricorn",
+   "end_dms": "308°34'17\" Aquarius",
+   "zodiac_slice": "25°42'51\" Capricorn - 8°34'17\" Aquarius",
+   "sign_glyph": "♑",
+   "ibn_arabi": {
+    "attribution": "Animals",
+    "letter_ar": "ذ",
+    "letter_name": "dhāl",
+    "divine_attribute": "The Humbler",
+    "abjad_value": 700,
+    "adad_note": "standard abjad value of dhāl"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "goodwill between men and women",
+     "increase trade"
+    ],
+    "image": "A woman giving suck to her son",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Sadabath / Chadezoath",
+    "agrippa_significance": "marital understanding, victory of soldiers; disobedience, hindering authority",
+    "agrippa_talisman_for": "the multiplying of herds of cattle"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "295°42'51\" Capricorn",
+    "end": "308°34'17\" Aquarius",
+    "crosses_sign_boundary": true,
+    "note": "straddles Capricorn/Aquarius — a mansion that joins two zodiac signs"
+   },
+   "buni": {
+    "letter": "khāʾ",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "winter",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "خ",
+    "judgment": "Fortunate; all acts of good",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "endings",
+    "phase_note": "dissolution of hostile workings, release of bindings, preparation for the new moon",
+    "counterpart": 10,
+    "element": "water",
+    "section_angel": "Mikail",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": null
+    },
+    "usul_degree": "4th water",
+    "usul_operation": "repelling anxieties and hard matters; write 'Kaf Ha Ya Ayn Sad; Ha Mim; Ayn Sin Qaf' + Hayy Qayyum 40x around the wafq",
+    "usul_list_name": "Sa'd al-Akhbiyah",
+    "usul_specialization": {
+     "kind": "auspicious",
+     "work": "protection (Sa'd al-Su'ud)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 25,
+   "transliteration": "Saʿd al-Akhbiya",
+   "arabic": "سعد الأخبية",
+   "meaning_en": "The Lucky One of the Tents",
+   "anchor_stars": "γ Aquarii",
+   "start_deg": 308.571429,
+   "end_deg": 321.428571,
+   "start_dms": "308°34'17\" Aquarius",
+   "end_dms": "321°25'43\" Aquarius",
+   "zodiac_slice": "8°34'17\" Aquarius - 21°25'43\" Aquarius",
+   "sign_glyph": "♒",
+   "ibn_arabi": {
+    "attribution": "The Angels",
+    "letter_ar": "ف",
+    "letter_name": "fā'",
+    "divine_attribute": "The Strong",
+    "abjad_value": 80,
+    "adad_note": "standard abjad value of fā'"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "separate women from men",
+     "repair buildings"
+    ],
+    "image": "A man planting",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Sadalabra / Sadalachia",
+    "agrippa_significance": "siege, revenge, divorce, prisons, buildings; speeds messengers; destroys enemies; impotence spells",
+    "agrippa_talisman_for": "the preservation of trees and harvests"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "308°34'17\" Aquarius",
+    "end": "321°25'43\" Aquarius",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Aquarius"
+   },
+   "buni": {
+    "letter": "dhāl",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "winter",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ذ",
+    "judgment": "Fortunate; all acts of good",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "endings",
+    "phase_note": "dissolution of hostile workings, release of bindings, preparation for the new moon",
+    "counterpart": 11,
+    "element": "fire",
+    "section_angel": "Malik",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": null
+    },
+    "usul_degree": "5th fire",
+    "usul_operation": "burning the inmost hearts; letter-name extraction garbled (position = dhal, cross-checked by abjad order)",
+    "usul_list_name": "al-Fargh al-Muqaddam",
+    "usul_specialization": {
+     "kind": "auspicious",
+     "work": "protection (Sa'd al-Akhbiyah)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 26,
+   "transliteration": "al-Fargh al-Muqaddam",
+   "arabic": "الفرغ المقدم",
+   "meaning_en": "The Fore Spout",
+   "anchor_stars": "α, β Pegasi",
+   "start_deg": 321.428571,
+   "end_deg": 334.285714,
+   "start_dms": "321°25'43\" Aquarius",
+   "end_dms": "334°17'09\" Pisces",
+   "zodiac_slice": "21°25'43\" Aquarius - 4°17'09\" Pisces",
+   "sign_glyph": "♒",
+   "ibn_arabi": {
+    "attribution": "The Jinn",
+    "letter_ar": "ب",
+    "letter_name": "bā'",
+    "divine_attribute": "The Subtle",
+    "abjad_value": 2,
+    "adad_note": "standard abjad value of bā'"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "goodwill of men"
+    ],
+    "image": "A woman washing and combing her hair",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Alpharg / Phtagal Mocaden",
+    "agrippa_significance": "union, love of men, health of captives; destroys prisons and buildings",
+    "agrippa_talisman_for": "love and favour"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "321°25'43\" Aquarius",
+    "end": "334°17'09\" Pisces",
+    "crosses_sign_boundary": true,
+    "note": "straddles Aquarius/Pisces — a mansion that joins two zodiac signs"
+   },
+   "buni": {
+    "letter": "ḍād",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "winter",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ض",
+    "judgment": "Fortunate; do in it whatever you wish",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "endings",
+    "phase_note": "dissolution of hostile workings, release of bindings, preparation for the new moon",
+    "counterpart": 12,
+    "element": "earth",
+    "section_angel": "Azrail",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": null
+    },
+    "usul_degree": "5th earth",
+    "usul_operation": "like sad but stronger in action; letter-name extraction garbled (position = dad)",
+    "usul_list_name": "al-Fargh al-Mu'akhkhar",
+    "usul_specialization": {
+     "kind": "auspicious",
+     "work": "haste (al-Muqaddam)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 27,
+   "transliteration": "al-Fargh al-Mu'akhkhar",
+   "arabic": "الفرغ المؤخر",
+   "meaning_en": "The Hind Spout",
+   "anchor_stars": "γ Pegasi, α Andromedae",
+   "start_deg": 334.285714,
+   "end_deg": 347.142857,
+   "start_dms": "334°17'09\" Pisces",
+   "end_dms": "347°08'34\" Pisces",
+   "zodiac_slice": "4°17'09\" Pisces - 17°08'34\" Pisces",
+   "sign_glyph": "♓",
+   "ibn_arabi": {
+    "attribution": "Humanity",
+    "letter_ar": "م",
+    "letter_name": "mīm",
+    "divine_attribute": "The Uniter",
+    "abjad_value": 40,
+    "adad_note": "standard abjad value of mīm"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "increase trade",
+     "obstruct buildings",
+     "endanger sailors"
+    ],
+    "image": "A winged man holding in his hand an empty, perforated vessel",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Alcharya / Ahhalgalmoad",
+    "agrippa_significance": "harvests, revenues, money; heals illnesses; weakens buildings, prolongs imprisonment, endangers sailors",
+    "agrippa_talisman_for": "to destroy fountains, pits, medicinal waters and baths"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "334°17'09\" Pisces",
+    "end": "347°08'34\" Pisces",
+    "crosses_sign_boundary": false,
+    "note": "lies entirely within Pisces"
+   },
+   "buni": {
+    "letter": "ẓāʾ",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "winter",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "ظ",
+    "judgment": "Gladdening; benefits in fears",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "endings",
+    "phase_note": "dissolution of hostile workings, release of bindings, preparation for the new moon",
+    "counterpart": 13,
+    "element": "air",
+    "section_angel": "Israfil",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": null
+    },
+    "usul_degree": "5th earth*",
+    "usul_operation": "revealing majesty before kings; wafq from al-Hinduwan; write mim 40x around; carry in crown; *text says earthy — conflicts with ch.3 airy for za; flagged",
+    "usul_list_name": "Batn al-Hut",
+    "usul_specialization": {
+     "kind": "inauspicious",
+     "work": "imposing poverty (al-Mu'akhkhar)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  },
+  {
+   "n": 28,
+   "transliteration": "al-Rishāʾ",
+   "arabic": "الرشاء",
+   "meaning_en": "The Well-Rope",
+   "anchor_stars": "β Andromedae",
+   "start_deg": 347.142857,
+   "end_deg": 360.0,
+   "start_dms": "347°08'34\" Pisces",
+   "end_dms": "0°00'00\" Aries",
+   "zodiac_slice": "17°08'34\" Pisces - 0 deg Aries",
+   "sign_glyph": "♓",
+   "ibn_arabi": {
+    "attribution": "The Hierarchy of the Degrees of Existence",
+    "letter_ar": "و",
+    "letter_name": "wāw",
+    "divine_attribute": "The One Who Elevates by Degrees",
+    "abjad_value": 6,
+    "adad_note": "standard abjad value of wāw"
+   },
+   "provenance": {
+    "names_stars": "canonical: cross-checked sizes.com moon-stations table + yeatsvision Mansions page; star anchors follow the standard Biruni-aligned list",
+    "boundaries": "computed: 360/28 = 12°51'25.714\" tropical, mansion 1 starts 0° Aries (medieval convention)",
+    "ibn_arabi": "transcribed from yeatsvision.com/Mansions.html Ibn 'Arabi table (secondary); needs primary check against Futuhat"
+   },
+   "talismanic": {
+    "picatrix_purposes": [
+     "increase trade",
+     "peace between spouses",
+     "strengthen prisons"
+    ],
+    "image": "A fish",
+    "incense": null,
+    "material": null,
+    "provenance": "purposes: Picatrix Bk I ch.4 (Robert Thomas transl.); image/significance/talisman-for: Agrippa, De occulta philosophia II (via yeatsvision transcription of 1651 J.F. transl.); incense/material still pending Picatrix Bk II",
+    "agrippa_name": "Albotham / Alchalh",
+    "agrippa_significance": "harvests and commerce; safety of travellers; marital harmony; strengthens prisons; loss of treasures",
+    "agrippa_talisman_for": "to gather fishes together"
+   },
+   "temperament": null,
+   "degree_range_explained": {
+    "start": "347°08'34\" Pisces",
+    "end": "0°00'00\" Aries",
+    "crosses_sign_boundary": true,
+    "note": "straddles Pisces/Aries — a mansion that joins two zodiac signs"
+   },
+   "buni": {
+    "letter": "ghayn",
+    "letter_provenance": "VERIFIED: Shams al-Ma'arif ch.2 (John Friend Publishing chart, user-supplied 2026-11-11)",
+    "nature": null,
+    "works": null,
+    "fumigation": null,
+    "talisman_permitted": null,
+    "servant": null,
+    "season": "winter",
+    "luminous": false,
+    "luminous_note": "malefic: destruction, separation, binding, banishment",
+    "provenance": "Shams al-Ma'arif al-Kubra ch.2 (letters + judgments) and ch.3 (circular diagram, crescent method)",
+    "letter_ar": "غ",
+    "judgment": "Wholesome; seeking the sciences; supplication answered",
+    "judgment_provenance": "Shams al-Ma'arif ch.2, 'On Breaking and Expansion and the Ordering of Works According to Times and Hours'",
+    "phase": "endings",
+    "phase_note": "dissolution of hostile workings, release of bindings, preparation for the new moon",
+    "counterpart": 14,
+    "element": "water",
+    "section_angel": "Mikail",
+    "usul_luminous": false,
+    "usul_numbers": {
+     "written": null,
+     "spoken": null,
+     "computed": null
+    },
+    "usul_degree": "5th water",
+    "usul_operation": "attracting provisions and abundant livelihood; improving fruits and crops; write hamza 40x; wax in vessel of water",
+    "usul_list_name": "al-Risha",
+    "usul_specialization": {
+     "kind": "auspicious",
+     "work": "the fulfillment of needs (al-Risha)",
+     "provenance": "Abu Abd Allah al-Maghribi's Benefit, Usul ch.1 (John Friend transl., user-supplied 2026-11-11)"
+    },
+    "usul_provenance": "Usul 'Ilm al-Huruf (Kitab Usul 'Ilm al-Huruf wa-Dawabit al-Awfaq), John Friend transl. 2026, user-supplied PDF"
+   }
+  }
+ ],
+ "letter_science": {
+  "source": "Usul 'Ilm al-Huruf, attributed to Ahmad ibn Ali al-Buni, John Friend transl. (John Friend Publishing, Vol. VIII, first unabridged English ed. 2026), user-supplied PDF 2026-11-11",
+  "four_sections": {
+   "fire": {
+    "letters": [
+     "alif",
+     "ha",
+     "ta",
+     "mim",
+     "fa",
+     "shin",
+     "dhal"
+    ],
+    "angel": "Malik",
+    "spirits": "fiery, coercive: burning, destructive, attractive, dry, hot"
+   },
+   "earth": {
+    "letters": [
+     "ba",
+     "waw",
+     "ya",
+     "nun",
+     "sad",
+     "ta",
+     "dad"
+    ],
+    "angel": "Azrail",
+    "spirits": "dry, arid, earthy, attractive: obscured, whispered, swift in deflection and withdrawal"
+   },
+   "air": {
+    "letters": [
+     "jim",
+     "zay",
+     "kaf",
+     "sin",
+     "qaf",
+     "tha",
+     "za"
+    ],
+    "angel": "Israfil",
+    "spirits": "moist, attractive: moderate in nature and action, still in movement"
+   },
+   "water": {
+    "letters": [
+     "dal",
+     "ha",
+     "lam",
+     "ayn",
+     "ra",
+     "kha",
+     "ghayn"
+    ],
+    "angel": "Mikail",
+    "spirits": "watery, cold: feeble in action, slow in operation, swift in approach, gentle in movements and stillnesses"
+   }
+  },
+  "auspicious_13_undotted": [
+   "alif",
+   "dal",
+   "ha",
+   "waw",
+   "ha",
+   "ta",
+   "kaf",
+   "lam",
+   "mim",
+   "sin",
+   "ayn",
+   "sad",
+   "ra"
+  ],
+  "auspicious_by_element": {
+   "fire": [
+    "alif",
+    "ha",
+    "ta",
+    "mim"
+   ],
+   "air": [
+    "kaf",
+    "sin"
+   ],
+   "water": [
+    "dal",
+    "ha",
+    "lam",
+    "ayn",
+    "ra"
+   ],
+   "earth": [
+    "waw",
+    "sad"
+   ]
+  },
+  "five_letters_2_3_dots": [
+   "ta",
+   "tha",
+   "shin",
+   "qaf",
+   "ya"
+  ],
+  "extracted_10_1_dot": [
+   "ba",
+   "jim",
+   "kha",
+   "dhal",
+   "zay",
+   "dad",
+   "za",
+   "ghayn",
+   "fa",
+   "nun"
+  ],
+  "luminous_14_usul": [
+   "ta",
+   "ra",
+   "qaf",
+   "sin",
+   "mim",
+   "ayn",
+   "kaf",
+   "alif",
+   "lam",
+   "nun",
+   "sad",
+   "ya",
+   "ha",
+   "ha"
+  ],
+  "luminous_use": "spiritual entities: spirits, intellects, souls, thoughts, sensations, obsessions, imaginings, ideas",
+  "dark_use": "bodies, plants, animals, every sensible thing",
+  "fourteen_wafq": "14x14 wafq on the fourteenth night of the crescent, Moon in the mansion of one of its letters; strongest with alif at the beginning of Aries; 14 names around it; 4x4 wafq on the second face; frankincense + aloeswood; adjuration 14x",
+  "worked_example_numbers": {
+   "first_hour": 635,
+   "moon": 371,
+   "aries": 109,
+   "sun": 401,
+   "al_dabaran": 288,
+   "al_sharatayn": 601,
+   "monday": 642,
+   "mikail": 111,
+   "barqan": 353,
+   "greatest_name": 11,
+   "total": 3515
+  },
+  "worked_example_note": "alif's mansion is al-Sharatayn (m1) — the letter-mansion mapping confirmed from a second Buni text. al-Sharatayn 601 vs plain abjad 600 — flagged, not 'fixed'. Mikail 111 = spelling Mikayil without doubled ya.",
+  "muqattaat_formula": "Kaf Ha Ya Ayn Sad; Ha Mim; Ayn Sin Qaf — written in the kha wafq (ch.9, 24th letter) with Hayy Qayyum 40x around it. First verified muqatta'at datum in the project.",
+  "planetary_incenses_metals": {
+   "saturn": {
+    "metals": [
+     "lead",
+     "al-samliqun"
+    ],
+    "incenses": [
+     "ladanum",
+     "storax",
+     "musk",
+     "myrrh",
+     "costus"
+    ]
+   },
+   "jupiter": {
+    "metals": [
+     "al-qal'i",
+     "al-ila"
+    ],
+    "incenses": [
+     "white sandalwood",
+     "ambergris",
+     "aloeswood",
+     "mastic"
+    ]
+   },
+   "mars": {
+    "metals": [
+     "iron"
+    ],
+    "incenses": [
+     "red sandalwood",
+     "ladanum",
+     "blue bdellium",
+     "lac",
+     "mace"
+    ]
+   },
+   "sun": {
+    "metals": [
+     "gold"
+    ],
+    "incenses": [
+     "musk",
+     "saffron",
+     "ambergris",
+     "sandarac"
+    ]
+   },
+   "venus": {
+    "metals": [
+     "copper",
+     "al-ibrasakht"
+    ],
+    "incenses": [
+     "camphor",
+     "myrtle berries",
+     "spikenard"
+    ]
+   },
+   "mercury": {
+    "metals": [
+     "mercury",
+     "cinnabar",
+     "darsini"
+    ],
+    "incenses": [
+     "aloeswood",
+     "ambergris",
+     "white sandalwood",
+     "camphor",
+     "spikenard"
+    ]
+   },
+   "moon": {
+    "metals": [
+     "silver"
+    ],
+    "incenses": [
+     "aloeswood",
+     "ambergris",
+     "saffron",
+     "spikenard",
+     "perfume",
+     "camphor"
+    ]
+   }
+  },
+  "planet_variants_usul": "Jupiter exaltation 15 Pisces (standard: 15 Cancer); Mercury exaltation 15 Pisces (standard: 15 Virgo); Moon exaltation 3 Scorpio (standard: 3 Taurus). Recorded as Usul variants, not corrections.",
+  "variant_mansion_names": {
+   "al-anf": "m1 al-Sharatayn (explicit: 'the mansion of al-Anf, namely al-Shartayn among the mansions of Aries')",
+   "al-aqiqah": "attested in Usul (retreat for witnessing the worlds of the jinn) — mansion not pinned down in the text",
+   "simakah": "variant of Simak (m14, inauspicious list)",
+   "qalb al-ghalil": "variant of Qalb (m18, inauspicious list)",
+   "shawlat al-akhbiyah": "variant of Shawlah (m19, inauspicious list)"
+  },
+  "closing_line": "Nothing is hidden from the children of Adam except the reckoning of the science of the mansions.",
+  "unread": "32 pages are images in this edition (pp. 1, 47-56, 68, 72, 75, 99-104, 115, 120, ...); the 4th opening (dal) and the wafq/seal figures are among them — unread, not invented.",
+  "incenses_jawahir": {
+   "sun": [
+    "saffron",
+    "mastic",
+    "aloeswood"
+   ],
+   "venus": [
+    "sandalwood",
+    "ambergris",
+    "frankincense",
+    "musk"
+   ],
+   "mercury": [
+    "mastic",
+    "aloeswood",
+    "camphor"
+   ],
+   "moon": [
+    "white camphor",
+    "musk",
+    "sandalwood",
+    "camphor"
+   ],
+   "saturn": [
+    "myrrh",
+    "costus",
+    "mastic",
+    "olive oil"
+   ],
+   "jupiter": [
+    "sandalwood",
+    "aloeswood",
+    "frankincense"
+   ],
+   "mars": [
+    "pepper",
+    "ginger",
+    "euphoria [as printed]",
+    "red sulfur"
+   ]
+  },
+  "incenses_jawahir_source": "John Friend Publishing, 'Seven Jinn Kings, Days of the Week, and Planetary Hours for Jinn Summoning: What the Medieval Arabic Manual Al-Jawahir al-Lamma'a Prescribes' (March 16, 2026), user-supplied 2026-11-11. Translates al-Jawahir al-Lamma'a, attributed to Ali Abu Hayy Allah al-Marzuqi (15th c.); the kings table is cited from Kitab al-Ajnas, 'The Kings of the Seven Days'."
+ },
+ "jinn_kings": {
+  "source": "John Friend Publishing, 'Seven Jinn Kings, Days of the Week, and Planetary Hours for Jinn Summoning: What the Medieval Arabic Manual Al-Jawahir al-Lamma'a Prescribes' (March 16, 2026), user-supplied 2026-11-11. Translates al-Jawahir al-Lamma'a, attributed to Ali Abu Hayy Allah al-Marzuqi (15th c.); the kings table is cited from Kitab al-Ajnas, 'The Kings of the Seven Days'.",
+  "kings": [
+   {
+    "day": "Sunday",
+    "planet": "sun",
+    "king_common": "al-Mudhhab",
+    "king_full": "Aba Sa'id al-Mudhhab",
+    "angel": "Ruqiya'il",
+    "direction": "east (repeats Shamhurash — see C26)",
+    "hours_day": [
+     1,
+     8
+    ],
+    "hours_night": [
+     3,
+     10
+    ],
+    "arabic_day": "al-Aḥad الأحد"
+   },
+   {
+    "day": "Monday",
+    "planet": "moon",
+    "king_common": "Murra al-Abyad",
+    "king_full": "Aba al-Harith Murra",
+    "angel": "Jibra'il",
+    "direction": "south",
+    "hours_day": [
+     1,
+     8
+    ],
+    "hours_night": [
+     3,
+     10
+    ],
+    "arabic_day": "al-Ithnayn الاثنين"
+   },
+   {
+    "day": "Tuesday",
+    "planet": "mars",
+    "king_common": "al-Ahmar",
+    "king_full": "Aba Muhriz al-Ahmar",
+    "angel": "Samsima'il",
+    "direction": "north",
+    "hours_day": [
+     1,
+     8
+    ],
+    "hours_night": [
+     3,
+     10
+    ],
+    "arabic_day": "al-Thulāthāʾ الثلاثاء"
+   },
+   {
+    "day": "Wednesday",
+    "planet": "mercury",
+    "king_common": "Barqan",
+    "king_full": "Aba al-'Aja'ib Barqan",
+    "angel": "Mika'il",
+    "direction": "west",
+    "hours_day": [
+     1,
+     8
+    ],
+    "hours_night": [
+     3,
+     10
+    ],
+    "arabic_day": "al-Arbiʿāʾ الأربعاء"
+   },
+   {
+    "day": "Thursday",
+    "planet": "jupiter",
+    "king_common": "Shamhurash",
+    "king_full": "Aba al-Walid Shamhurash",
+    "angel": "Sarfiya'il",
+    "direction": "east",
+    "hours_day": [
+     1,
+     8
+    ],
+    "hours_night": [
+     3,
+     10
+    ],
+    "arabic_day": "al-Khamīs الخميس"
+   },
+   {
+    "day": "Friday",
+    "planet": "venus",
+    "king_common": "Zawba'a",
+    "king_full": "Aba al-Nur Zuba'a al-Abyad",
+    "angel": "'Aniya'il",
+    "direction": "south",
+    "hours_day": [
+     1,
+     8
+    ],
+    "hours_night": [
+     3,
+     10
+    ],
+    "arabic_day": "al-Jumuʿa الجمعة"
+   },
+   {
+    "day": "Saturday",
+    "planet": "saturn",
+    "king_common": "Maymun",
+    "king_full": "Aba Nukh Maymun",
+    "angel": "Kasfiya'il",
+    "direction": "north",
+    "hours_day": [
+     1,
+     8
+    ],
+    "hours_night": [
+     3,
+     10
+    ],
+    "arabic_day": "al-Sabt السبت"
+   }
+  ],
+  "arabic_day_provenance": "Standard Arabic weekday names; the article states the p. 160 table gives each day's Arabic name."
+ },
+ "planetary_hours": {
+  "source": "John Friend Publishing, 'Seven Jinn Kings, Days of the Week, and Planetary Hours for Jinn Summoning: What the Medieval Arabic Manual Al-Jawahir al-Lamma'a Prescribes' (March 16, 2026), user-supplied 2026-11-11. Translates al-Jawahir al-Lamma'a, attributed to Ali Abu Hayy Allah al-Marzuqi (15th c.); the kings table is cited from Kitab al-Ajnas, 'The Kings of the Seven Days'.",
+  "method": "Unequal (seasonal) hours: sunrise to sunset divided into 12 equal parts (day hours), sunset to next sunrise into 12 equal parts (night hours). The first hour of each day, beginning at sunrise, is governed by that day's ruling planet; hours then follow the descending Chaldean order Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon, and repeat.",
+  "chaldean_order": [
+   "Saturn",
+   "Jupiter",
+   "Mars",
+   "Sun",
+   "Venus",
+   "Mercury",
+   "Moon"
+  ],
+  "day_rulers": {
+   "Sunday": "Sun",
+   "Monday": "Moon",
+   "Tuesday": "Mars",
+   "Wednesday": "Mercury",
+   "Thursday": "Jupiter",
+   "Friday": "Venus",
+   "Saturday": "Saturn"
+  },
+  "rule": "Every planet governs the 1st and 8th hours of its own day and the 3rd and 10th hours of the night. VERIFIED arithmetically: the Chaldean cycle has period 7, so a planet ruling hour 1 also rules hours 8, 15 and 22; hours 13-24 are the night hours, so 15 and 22 are the 3rd and 10th hours of the night. The rule is the cycle restated, not a separate claim.",
+  "worked_example": {
+   "date": "Wednesday 11 November 2026",
+   "place": "Molde, Norway (62.7372 N, 7.1591 E)",
+   "sunrise": "08:35",
+   "sunset": "15:54",
+   "next_sunrise": "08:38",
+   "day_hour_min": 36.54,
+   "night_hour_min": 83.71,
+   "day_ruler": "Mercury (Barqan)",
+   "mercury_hours": [
+    "08:35-09:12 (day hour 1)",
+    "12:51-13:28 (day hour 8)",
+    "18:41-20:05 (night hour 3)",
+    "04:27-05:51 (night hour 10)"
+   ],
+   "computed_with": "pyswisseph 2.10.03 rise_trans, Europe/Oslo"
+  },
+  "conditions": "Necessary but not sufficient: complete ritual purity (tahara, full ghusl), fasting, seclusion (khalwa) in a clean space, abstinence from meat, avoidance of contact with anyone in ritual impurity, silence outside the prescribed recitations. Fixed sequence: divine names, then angels, then jinn kings, then the purpose, then the binding oath. Authority is Solomonic: Sulayman's God-granted dominion over the jinn."
+ },
+ "operation_logic": {
+  "source": "John Friend Publishing, 'How Medieval Arabs Read the Stars to Compel Spirits: The Astral-Magic System Behind the Picatrix' (April 27, 2026), user-supplied 2026-11-11. Reads al-Jawahir al-Lamma'a (15th c., attributed to Ali Abu Hayy Allah al-Marzuqi) as the operational form of the system behind the Picatrix (Latin of Ghayat al-Hakim, via the Castilian version for Alfonso X, 1256 CE).",
+  "four_components": [
+   {
+    "component": "planetary hour",
+    "role": "Each day/night split into 12 unequal hours, each governed by a planet in Chaldean order. The hour's planet decides what work the hour admits.",
+    "held_in": "planetary_hours"
+   },
+   {
+    "component": "lunar mansion",
+    "role": "The Moon's station (28 mansions, ~23.4 h each) opens or forecloses specific kinds of work. Each mansion has a name, a governing star/asterism, operations it supports and operations it opposes.",
+    "held_in": "mansions"
+   },
+   {
+    "component": "ascendant ruler",
+    "role": "The planet governing the zodiac sign rising in the east as the operation begins. A master key: a Venusian working wants Venus on the ascendant, well-dignified, in a Venus-ruled sign, during a Venus hour.",
+    "held_in": "ascendant"
+   },
+   {
+    "component": "spiritual prerequisites",
+    "role": "Ritual conditions that make the practitioner a suitable channel: purity, fasting, isolation, specific incenses, verbal formulas.",
+    "held_in": "planetary_hours.conditions"
+   }
+  ],
+  "gate": "ALL FOUR must align simultaneously (AND-gate). Correct hour + wrong mansion, or right incense + impure state = incomplete and likely ineffective. Each condition reinforces the others; the absence of any one weakens the whole.",
+  "sequence_p17": [
+   "Recognize the day (or the night) and the ascendant planet",
+   "Identify the planet to which the hour is attributed",
+   "Seek out the spiritual servants assigned to it"
+  ],
+  "invocatory_hierarchy": [
+   "Invoke God Most High by His greatest names",
+   "Invoke the angels by their names",
+   "Command the jinn kings by their names",
+   "State the purpose of the summoning",
+   "Recite the binding oath that compels obedience"
+  ],
+  "renewal": {
+   "interval": "every 7 days or every lunar month",
+   "method": "Recite the renewal formula and fumigate the talisman that bears the seal of the covenant.",
+   "source": "al-Jawahir al-Lamma'a, p. 148",
+   "note": "The covenant lapses without renewal. Planetary hours, mansion and incense apply to every renewal, not only to the first summoning."
+  },
+  "ideal_example": "Venusian working (love, harmony, attraction): Venus on the ascendant, well-dignified, in a Venus-ruled sign (Taurus or Libra), during a Venus planetary hour."
+ },
+ "ascendant": {
+  "source": "John Friend Publishing, 'How Medieval Arabs Read the Stars to Compel Spirits: The Astral-Magic System Behind the Picatrix' (April 27, 2026), user-supplied 2026-11-11. Reads al-Jawahir al-Lamma'a (15th c., attributed to Ali Abu Hayy Allah al-Marzuqi) as the operational form of the system behind the Picatrix (Latin of Ghayat al-Hakim, via the Castilian version for Alfonso X, 1256 CE).",
+  "principle": "The ascendant ruler acts as a master key. Arabic practice requires BOTH the ascendant ruler and the planetary hour to be evaluated simultaneously (double-check); the Latin Picatrix tends to foreground one or the other.",
+  "sign_rulers": {
+   "Aries": "Mars",
+   "Taurus": "Venus",
+   "Gemini": "Mercury",
+   "Cancer": "Moon",
+   "Leo": "Sun",
+   "Virgo": "Mercury",
+   "Libra": "Venus",
+   "Scorpio": "Mars",
+   "Sagittarius": "Jupiter",
+   "Capricorn": "Saturn",
+   "Aquarius": "Saturn",
+   "Pisces": "Jupiter"
+  },
+  "sign_rulers_provenance": "Inverse of the houses already held from Usul ch.2 (Saturn Cap/Aqu, Jupiter Sag/Pis, Mars Ari/Sco, Sun Leo, Venus Tau/Lib, Mercury Gem/Vir, Moon Can). No new source needed; the mapping is the same fact read backwards.",
+  "arabic_sign_names_attested": {
+   "Aries": "al-Ḥamal",
+   "Pisces": "al-Ḥūt"
+  },
+  "arabic_sign_names_note": "Only al-Ḥamal (Aries) and al-Ḥūt (Pisces) are named in this article; the full twelve are listed in the Prophet Daniel essay, not yet read. The other ten Arabic names are NOT filled here."
+ },
+ "jinn_taxonomy": {
+  "source": "John Friend Publishing, 'How Medieval Arabs Read the Stars to Compel Spirits: The Astral-Magic System Behind the Picatrix' (April 27, 2026), user-supplied 2026-11-11. Reads al-Jawahir al-Lamma'a (15th c., attributed to Ali Abu Hayy Allah al-Marzuqi) as the operational form of the system behind the Picatrix (Latin of Ghayat al-Hakim, via the Castilian version for Alfonso X, 1256 CE).",
+  "types": {
+   "fire": "marid",
+   "air": "ifrit",
+   "water": null,
+   "earth": null
+  },
+  "note": "Fire jinn are marid, air jinn are ifrit; water and earth jinn are named only as 'water jinn' / 'earth jinn' in the article — no type names given. Each type has ruling kings and chains of command, not named in the article. See C30: do not map the seven planetary kings onto the four elemental types."
+ },
+ "picatrix_transmission": {
+  "source": "John Friend Publishing, 'How Medieval Arabs Read the Stars to Compel Spirits: The Astral-Magic System Behind the Picatrix' (April 27, 2026), user-supplied 2026-11-11. Reads al-Jawahir al-Lamma'a (15th c., attributed to Ali Abu Hayy Allah al-Marzuqi) as the operational form of the system behind the Picatrix (Latin of Ghayat al-Hakim, via the Castilian version for Alfonso X, 1256 CE).",
+  "relationship": "Al-Jawahir al-Lamma'a is NOT the Picatrix's source. The Picatrix is the Latin translation of the Ghayat al-Hakim (Arabic, mid-11th c.), made by way of a Castilian version produced for Alfonso X in 1256 CE. Al-Jawahir (15th c.) is a later manual that preserves the same system in Arabic operational form.",
+  "kept_by_latin": [
+   "seven-planet framework",
+   "planetary-hour system",
+   "correspondence tables (metals, stones, plants, animals per planet)",
+   "suffumigation instructions",
+   "talisman-construction protocols",
+   "Neoplatonist philosophical argument for why it works"
+  ],
+  "lost_or_attenuated": [
+   "Quranic/Islamic framing (reduced or Christianized)",
+   "lunar-mansion invocations (full texts; Latin compresses them)",
+   "letter-science ('ilm al-huruf) — untransportable into a language with a different script and numerical encoding",
+   "specific jinn hierarchy/taxonomy"
+  ],
+  "note": "The Arabic manuscripts work through correspondence tables, not horoscope wheels: tables tell the practitioner which planet, spirit, day and direction belong together."
+ },
+ "pending_extractions": [
+  {
+   "target": "Jawahir pp. 95-99: per-mansion invocations",
+   "detail": "'The Specific Invocations for Each Station of the Moon' — a specific invocation per mansion, addressed to the spiritual beings governing that station, for the purposes that mansion supports. The full working protocol the Latin compressed.",
+   "status": "identified, not extracted; needs the book"
+  },
+  {
+   "target": "Jawahir pp. 33-35: Table of Divine Names, Spiritual Beings, and Planetary Correspondences",
+   "detail": "Per planet: a group of divine names, an upper spirit (al-'Ulwiyya, angels) and a lower spirit (al-Sufliyya). Structure known; names NOT in the article.",
+   "status": "identified, not extracted; needs the book"
+  },
+  {
+   "target": "Jawahir p. 160: Table of Spiritual Compositions for the Days",
+   "detail": "Day, Arabic name, governing spiritual being, direction. Kings/angels/directions already held from the earlier article; Arabic day names added as standard forms.",
+   "status": "partially held"
+  },
+  {
+   "target": "Jawahir p. 156: weekday invocations and planetary correspondences; p. 158: operations for the days of the month",
+   "detail": "Chapters named, contents not in the article.",
+   "status": "identified, not extracted"
+  },
+  {
+   "target": "Jawahir p. 199: incenses by planet; p. 195: table of letter values; p. 204: retreat and dietary restriction; p. 36: magic squares; p. 23: secrets of letters",
+   "detail": "Chapters named, contents not in the article.",
+   "status": "identified, not extracted"
+  },
+  {
+   "target": "Shams al-Ma'arif ch. 4: judgments of the twelve zodiacal signs",
+   "detail": "Chapter known from this article (ch. 2 times/hours, ch. 3 mansions, ch. 4 signs). Not extracted.",
+   "status": "identified, not extracted"
+  },
+  {
+   "target": "Kitab Daniyal al-Nabi (Book of the Prophet Daniel)",
+   "detail": "Prognostication treatise credited to Abu Ma'shar al-Falaki al-Kabir. Contains a section on the lunar mansions, zodiac signs and their nativities, and prognostications by the day of entry. Also the source for the twelve Arabic sign names.",
+   "status": "identified, not read"
+  },
+  {
+   "target": "Shams al-Anwar wa Kunuz al-Asrar (Ibn al-Hajj al-Tilmsani, 1327 CE)",
+   "detail": "Planetary spirits and magic squares in the al-Buni tradition; closest Arabic-tradition parallel to the Picatrix's planetary-spirit framework.",
+   "status": "identified, not read"
+  },
+  {
+   "target": "Tumtum al-Hindi",
+   "detail": "Hermetic-Arabic lineage; preserves astral-magic material predating the Ghayat al-Hakim's synthesis.",
+   "status": "identified, not read"
+  },
+  {
+   "target": "Sihr Muluk al-Jann: Magic of the Jinn Kings",
+   "detail": "Anonymous manual on the seven kings: investitures, seals, adjurations. Complements al-Jawahir's astral framework.",
+   "status": "identified, not read"
+  }
+ ]
+}

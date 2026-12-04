@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+*.se1
+.pytest_cache/
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
