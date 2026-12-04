@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 5: greek-ptolemy)",
-  "version": "0.6.0"
+  "updated": "2026-12-04 (round 6: correspondence-graph)",
+  "version": "0.7.0"
  },
  "systems": [
   {
@@ -181,6 +181,16 @@
    "note": "Hypotheticals are RULE claims",
    "slug": "modern-uranian",
    "status": "REGISTERED"
+  },
+  {
+   "slug": "correspondence-graph",
+   "name": "Planetary & Node Correspondences (neural weave layer)",
+   "divisions": 4686,
+   "frame": "cross-system; 9 bodies x 45 categories x 8 authorities",
+   "status": "MIGRATED",
+   "data": "systems/correspondence-graph/data.json",
+   "conflicts_open": 0,
+   "note": "Round 6 2026-12-04: full text in inbox/; 4686 records parsed exact vs source census; 214 recurrence groups; authority weave weighted by shared wordings."
   }
  ]
 }

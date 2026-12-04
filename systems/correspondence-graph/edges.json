@@ -1,0 +1,288 @@
+{
+ "meta": {
+  "system": "correspondence-graph",
+  "note": "Shared-wording counts are mechanical repetition, not doctrinal proof (source S1 rule)."
+ },
+ "edges": [
+  {
+   "id": "CG-E1",
+   "from": "Lilly",
+   "to": "Ramesey",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 45,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E2",
+   "from": "Lilly",
+   "to": "al-Biruni",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 35,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E3",
+   "from": "Abu Ma'shar",
+   "to": "al-Biruni",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 32,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E4",
+   "from": "Bonatti",
+   "to": "al-Biruni",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 27,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E5",
+   "from": "Bonatti",
+   "to": "Lilly",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 26,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E6",
+   "from": "Abu Ma'shar",
+   "to": "Bonatti",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 26,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E7",
+   "from": "Picatrix",
+   "to": "al-Biruni",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 24,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E8",
+   "from": "Valens",
+   "to": "al-Biruni",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 21,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E9",
+   "from": "Ptolemy",
+   "to": "al-Biruni",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 21,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E10",
+   "from": "Abu Ma'shar",
+   "to": "Valens",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 20,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E11",
+   "from": "Abu Ma'shar",
+   "to": "Lilly",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 18,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E12",
+   "from": "Ramesey",
+   "to": "al-Biruni",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 16,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E13",
+   "from": "Abu Ma'shar",
+   "to": "Ramesey",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 16,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E14",
+   "from": "Picatrix",
+   "to": "Valens",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 14,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E15",
+   "from": "Bonatti",
+   "to": "Ptolemy",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 14,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E16",
+   "from": "Lilly",
+   "to": "Ptolemy",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 14,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E17",
+   "from": "Abu Ma'shar",
+   "to": "Picatrix",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 14,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E18",
+   "from": "Bonatti",
+   "to": "Valens",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 12,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E19",
+   "from": "Ptolemy",
+   "to": "Valens",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 12,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E20",
+   "from": "Bonatti",
+   "to": "Ramesey",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 11,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E21",
+   "from": "Bonatti",
+   "to": "Picatrix",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 10,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E22",
+   "from": "Lilly",
+   "to": "Picatrix",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 8,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E23",
+   "from": "Abu Ma'shar",
+   "to": "Ptolemy",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 7,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E24",
+   "from": "Picatrix",
+   "to": "Ptolemy",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 5,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E25",
+   "from": "Picatrix",
+   "to": "Ramesey",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 4,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E26",
+   "from": "Lilly",
+   "to": "Valens",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 3,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E27",
+   "from": "Ptolemy",
+   "to": "Ramesey",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 2,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-E28",
+   "from": "Ramesey",
+   "to": "Valens",
+   "relation": "SHARES-WORDING (mechanical recurrence)",
+   "shared_wordings": 1,
+   "tier": "VERIFIED-COUNT"
+  },
+  {
+   "id": "CG-S1",
+   "from": "Valens",
+   "to": "western-hellenistic-valens",
+   "relation": "AUTHORITY-OF-SYSTEM",
+   "tier": "VERIFIED"
+  },
+  {
+   "id": "CG-S2",
+   "from": "Ptolemy",
+   "to": "greek-ptolemy",
+   "relation": "AUTHORITY-OF-SYSTEM",
+   "tier": "VERIFIED"
+  },
+  {
+   "id": "CG-S3",
+   "from": "Bonatti",
+   "to": "western-medieval-zoller (via Zoller loci)",
+   "relation": "AUTHORITY-OF-SYSTEM",
+   "tier": "VERIFIED"
+  },
+  {
+   "id": "CG-S4",
+   "from": "al-Biruni",
+   "to": "islamic-manazil (Biruni primary still owed there)",
+   "relation": "AUTHORITY-OF-SYSTEM",
+   "tier": "VERIFIED"
+  },
+  {
+   "id": "CG-S5",
+   "from": "Picatrix",
+   "to": "islamic-manazil (Picatrix Bk II extraction target)",
+   "relation": "AUTHORITY-OF-SYSTEM",
+   "tier": "VERIFIED"
+  },
+  {
+   "id": "CG-S6",
+   "from": "Abu Ma'shar",
+   "to": null,
+   "relation": "AUTHORITY-OF-SYSTEM",
+   "tier": "UNVERIFIED"
+  },
+  {
+   "id": "CG-S7",
+   "from": "Lilly",
+   "to": null,
+   "relation": "AUTHORITY-OF-SYSTEM",
+   "tier": "UNVERIFIED"
+  },
+  {
+   "id": "CG-S8",
+   "from": "Ramesey",
+   "to": null,
+   "relation": "AUTHORITY-OF-SYSTEM",
+   "tier": "UNVERIFIED"
+  }
+ ]
+}
