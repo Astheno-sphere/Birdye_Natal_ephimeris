@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 11: latin-firmicus)",
-  "version": "0.12.0"
+  "updated": "2026-12-04 (round 12: modern-george)",
+  "version": "0.13.0"
  },
  "systems": [
   {
@@ -241,6 +241,16 @@
    "data": "systems/correspondence-graph/data.json",
    "conflicts_open": 0,
    "note": "Round 6 2026-12-04: full text in inbox/; 4686 records parsed exact vs source census; 214 recurrence groups; authority weave weighted by shared wordings."
+  },
+  {
+   "slug": "modern-george",
+   "name": "Modern synthesis (Demetra George, Ancient Astrology vols 1-2)",
+   "divisions": 96,
+   "frame": "tropical; Hellenistic techniques",
+   "status": "MIGRATED",
+   "data": "systems/modern-george/data.json",
+   "conflicts_open": 1,
+   "note": "Round 12 weave 2026-12-04: full text uploaded by Arshad; secondary synthesis — releasing cross-check gated vs Valens engine."
   }
  ]
 }
