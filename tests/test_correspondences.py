@@ -31,5 +31,5 @@ def test_weave_links_migrated_systems():
     by_auth = {n["authority"]: n for n in w["nodes"]}
     assert by_auth["Valens"]["system"] == "western-hellenistic-valens"
     assert by_auth["Ptolemy"]["system"] == "greek-ptolemy"
-    assert by_auth["Lilly"]["system"] is None  # not yet a system — honest null
+    assert by_auth["Lilly"]["system"] == "western-renaissance-lilly"  # round 7 closure
     assert w["edges"][0]["shared_wordings"] >= w["edges"][-1]["shared_wordings"]

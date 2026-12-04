@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 6: correspondence-graph)",
-  "version": "0.7.0"
+  "updated": "2026-12-04 (round 7: western-renaissance-lilly)",
+  "version": "0.8.0"
  },
  "systems": [
   {
@@ -91,6 +91,16 @@
    "data": "systems/greek-ptolemy/data.json",
    "conflicts_open": 5,
    "note": "Round 5 2026-12-04: full text in inbox/; 3 term tables recomputed (Egyptian=Zoller 12/12, totals=major years); X6 narrowed, X8 Fortune + X9 prorogator conflicts vs later systems."
+  },
+  {
+   "slug": "western-renaissance-lilly",
+   "name": "Western Renaissance (Lilly, Christian Astrology)",
+   "divisions": 188,
+   "frame": "tropical; horary + nativities",
+   "status": "MIGRATED",
+   "data": "systems/western-renaissance-lilly/data.json",
+   "conflicts_open": 2,
+   "note": "Round 7 weave 2026-12-04: full text uploaded by Arshad; dignity points = Zoller cross-verified; faces confirm Chaldean sequence; closes correspondence-graph Lilly null."
   },
   {
    "conflicts_open": 0,
