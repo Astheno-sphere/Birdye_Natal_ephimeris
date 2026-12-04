@@ -20,6 +20,19 @@ interactive maps in `viz/` (self-adjusting — see below).
 
 ## See it
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="viz/systems-tree-dark.svg" />
+    <img src="viz/systems-tree-light.svg" alt="Birdye systems tree" width="900" />
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="viz/architecture-dark.svg" />
+    <img src="viz/architecture-light.svg" alt="Birdye engine architecture L1 to L5" width="900" />
+  </picture>
+</p>
+
 | View | File | What it shows |
 |---|---|---|
 | **Systems & interconnectedness map** | [`viz/systems-map.html`](viz/systems-map.html) | Every system + every recorded edge between them. Red = conflict. Click a system for its edges. |

@@ -315,7 +315,8 @@ P.nodes.forEach(n=>{
 def render(spec: dict, json_name: str, html_name: str, kind: str = "architecture") -> Path:
     jp = ROOT / "viz" / json_name
     jp.write_text(json.dumps(spec, indent=1), encoding="utf-8")
-    bin_path = os.environ.get("ARCHIFY_BIN", "/tmp/archify/archify/bin/archify.mjs")
+    bin_path = os.environ.get(
+        "ARCHIFY_BIN", "/home/hatch/workspace/tools/archify/archify/bin/archify.mjs")
     hp = ROOT / "viz" / html_name
     if Path(bin_path).exists():
         subprocess.run(["node", bin_path, "render", kind, str(jp), str(hp)],
