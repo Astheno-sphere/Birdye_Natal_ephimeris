@@ -16,4 +16,5 @@ def test_almuten_scoring_consistency():
     out = med.dignity_of("jupiter", 100.0, "diurnal")
     assert out["points"]["exaltation"] == 4
     alm = med.almuten_of_degree(100.0, "diurnal")
-    assert alm["planet"] == "jupiter"
+    # Moon: domicile 5 + triplicity (water day Venus/Mars/Moon participating 3) = 8
+    assert alm["almuten"] == ["moon"] and alm["score"] == 8
