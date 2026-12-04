@@ -1,68 +1,187 @@
-# Birdye Natal Ephemeris — multi-stream astrology engine
+<p align="center"><img src="assets/logo.svg" alt="Birdye" width="160"/></p>
 
-Bird-eye view of every astrological system on one verified sky.
+<h1 align="center">Birdye Natal Ephemeris</h1>
+<p align="center"><b>Every astrological system on one verified sky — bird-eye view.</b></p>
 
 Most astrology software picks one tradition and hides the others.
-Birdye does the opposite: one ephemeris, many systems, every claim
-source-checked, every disagreement kept visible.
+Birdye does the opposite: **one ephemeris, many systems, every claim
+source-checked, every disagreement kept visible.** Each stream —
+Islamic lunar mansions, Hellenistic, medieval, Renaissance, Hebrew,
+Arabic, Latin, modern — is ingested from its primary texts, refined
+into computable definitions, cross-checked against every other
+stream by recomputation, and rendered on shared wheels where the
+systems can be seen disagreeing on the same night.
 
-**Status (2026-12-04):** architecture scaffold + working ephemeris core.
-Six systems + correspondence weave migrated: Islamic lunar mansions (28 manazil), Western
-medieval natal (Zoller corpus, round 1 — dignities, terms, lots,
-firdaria computable; 3,512 rules indexed), Western Hellenistic
-(Valens Anthologies, round 2 — distributions + zodiacal releasing),
-Western Renaissance (Cardan aphorisms, round 3 — 243 indexed),
-Arabic Albohali (round 4 — hyleg/alcochoden longevity engine), and
-Greek Ptolemy (round 5 — three term tables recomputed).
-Full teaching texts live in `inbox/` on git. Remaining systems are
-registered empty slots awaiting Arshad's teaching MDs.
+**Status (2026-12-04):** 15 systems migrated + the correspondence
+neural weave · 82 tests green · full teaching texts in `inbox/` ·
+interactive maps in `viz/` (self-adjusting — see below).
 
-## What runs today
+---
 
-```bash
-python -m engine.cli now          # live sky: Moon, Sun, mansion, hours
-python -m engine.cli natal --date 1990-01-01 --time 12:00 --tz Europe/Oslo --lat 62.74 --lon 7.16
-python -m pytest tests/ -q        # ephemeris + mansion + checker gates
+## See it
+
+| View | File | What it shows |
+|---|---|---|
+| **Systems & interconnectedness map** | [`viz/systems-map.html`](viz/systems-map.html) | Every system + every recorded edge between them. Red = conflict. Click a system for its edges. |
+| **Systems tree** (Archify) | [`viz/systems-tree.html`](viz/systems-tree.html) | Birdye → era groups → systems, with status + open-conflict counts. |
+| **Engine architecture** (Archify) | [`viz/architecture.html`](viz/architecture.html) | The L1→L5 pipeline: sky/time → engine → truth checker → systems → viz. |
+| **Bird-eye wheels** | [`viz/bird-eye.html`](viz/bird-eye.html) | Concentric zodiac / manazil / decans / terms rings with live Moon+Sun pointers and ingress countdowns. |
+
+The maps are **generated, not drawn**: `viz/build_systems_map.py`
+reads `data/systems.json` + every `systems/*/edges.json` and rebuilds
+all views. Add a system or an edge, re-run, and the map adjusts
+itself. Diagram specs are [Archify](https://github.com/tt-a1i/archify)
+JSON (`viz/*.archify.json`, Apache-2.0) — render them with
+`node archify.mjs render <type> <spec.json> <out.html>`.
+
+---
+
+## Architecture
+
+```
+L1  Sky + Time        Swiss Ephemeris (pyswisseph) · Skyfield/JPL DE440s
+                      cross-check (Moon 0.22″, Sun 0.03″, J2000) · IERS ΔT
+L2  Engine            tradition-free computation: ephemeris, timekeeping,
+                      mansions, planetary hours, natal, directions,
+                      progressions, dignities, lots, releasing, longevity…
+L3  Truth Checker     claim types ASTRO/TEXT/RULE/LINK/HIST · tiers
+                      VERIFIED / PARTIAL / CONFLICT / UNVERIFIED / REFUTED ·
+                      deterministic gates below agent judgement
+L4  Systems           one folder per stream: claims.md (checker report) +
+                      data.json (computable definitions) + edges.json
+                      (interconnectedness, tiered, never smoothed)
+L5  Bird-Eye Viz      concentric wheels · systems map · tree · timeline
 ```
 
-Verified live 2026-12-04 11:36 UTC: Moon 201.1128°, Sun 252.3238°,
-tropical mansion 16. Swiss Ephemeris 2.10.03 via pyswisseph.
+Full spec: [`ARCHITECTURE.md`](ARCHITECTURE.md) ·
+truth checker: [`docs/TRUTH-CHECKER.md`](docs/TRUTH-CHECKER.md) ·
+viz spec: [`docs/BIRD-EYE-VIZ.md`](docs/BIRD-EYE-VIZ.md) ·
+ephemeris labs: [`docs/EPHEMERIS-LABS.md`](docs/EPHEMERIS-LABS.md) ·
+registry: [`docs/SYSTEMS-REGISTRY.md`](docs/SYSTEMS-REGISTRY.md).
 
-## How to teach it
+**Core discipline:** no field is filled from memory or inference
+(`null` stays `null`); every correspondence carries its source
+(book/chapter/page); disagreements between sources are recorded as
+conflicts (C<n> in-system, X<n> cross-system), never averaged away;
+JSON is the single source of truth; all geometry is computed.
 
-Drop your system MDs in `inbox/` (one file per system or source).
-Nordlys refines each into `systems/<slug>/` with:
-extracted claims → truth-check → structured data → bird-eye edges.
-See `docs/TEACHING-PROTOCOL.md`. Your words are never silently edited;
-refinements are separate files with provenance.
+---
+
+## The systems (15 migrated + weave)
+
+| System | Primary text(s) | Computable today | Conflicts open |
+|---|---|---|---|
+| **Islamic lunar mansions** (manazil al-qamar) | *Shams al-Maʿārif*, *Uṣūl ʿIlm al-Ḥurūf*, *al-Jawāhir al-Lammaʿa* (Friend translations) | 28 mansions, abjad science, planetary hours | C1–C30 |
+| **Greek — Ptolemy** | *Tetrabiblos* (Robbins 1940, Loeb) | 3 term tables, triplicities, Fortune, direction interpolation | PT-C1/C2, X8, X9, X10 |
+| **Hellenistic — Valens** | *Anthologies* (Riley translation) | terms, minor periods, zodiacal releasing, distributions | X6, X7 |
+| **Latin — Firmicus** | *Matheseos* (Bram translation) | terms, 36 decans | X13, X14 |
+| **Arabic — Albohali** | *Judgments of Nativities* (Heller 1546 / Holden) | hyleg/alcochoden longevity engine | AA-C1/C2 |
+| **Hebrew — Ibn Ezra** | *Collected Astrological Texts* (Sela / Epstein) | both bounds variants, 28 mansions (8th-orb table) | IE-C1, X12 |
+| **Medieval — Bonatti** | *On Natal Astrology* + *146 Considerations* | hilaj variant, alcochoden Methods A/B | BN-C1/C2, X11 |
+| **Medieval — Zoller** | *Medieval Natal Astrology* (course corpus, 3,512 rules) | dignities, terms, faces, lots, firdaria, profections | WZ-C1..C5 |
+| **Renaissance — Cardano** | *Seven Segments* (Coley 1675 / Livina 2006) | 243 aphorisms indexed | WC-C1/C2 |
+| **Renaissance — Lilly** | *Christian Astrology* Books 1–3 (1647) | dignity points, accidental fortitudes, Naibod measure | WL-C1/C2 |
+| **Renaissance — Ramesey** | *Astrologia Restaurata* (1653) | Ptolemaic-terms variant engine | WR-C1 |
+| **Modern — Morinus** | *Rules of Interpretation* (Astrologia Gallica) | determination hierarchy | MO-C1 |
+| **Modern — George** | *Ancient Astrology in Theory and Practice* vols 1–2 | cross-check layer (releasing reproduced) | DG-C1 |
+| **Modern — Obert** | *A Complete Working Guide of Traditional Natal Astrology* | cross-check layer (triplicities/almuten) | CO-C1 |
+| **Modern — Brady** | *Predictive Astrology* | secondary progressions, solar arc | BB-C1 |
+| **Correspondence weave** | *Planetary and Node Correspondences Operational Knowledgebase* | 4,686 records, 214 recurrence groups, authority graph | — |
+
+Registered empty slots awaiting teaching texts: Vedic/Jyotisha,
+Chinese (xiu/BaZi), Egyptian decans, Babylonian, Persian/Pahlavi,
+Hebrew Levanah, Mayan calendrical, modern Uranian. Nothing in a
+registered slot is invented — it stays empty until a primary text
+arrives. Machine-readable registry: [`data/systems.json`](data/systems.json).
+
+### Interconnectedness highlights (all recomputed, none smoothed)
+
+- **Terms → years:** the Egyptian term table sums per planet to
+  exactly the "major years" (79/82/76/66/57) — arithmetic source
+  found in Ptolemy I.20–21. Valens' Venus 84 stands as conflict X7.
+- **X6 narrowed:** Valens' Libra terms deviate from Ptolemy/Zoller
+  (11/12 signs identical); all three witnesses kept.
+- **X8 Fortune:** Ptolemy uses the day formula by night and day;
+  the whole later tradition reverses at night. Both implemented.
+- **X9/X11 longevity:** three witnesses (Ptolemy, Albohali, Bonatti)
+  disagree on prorogator order and fitness — each gated separately.
+- **Decan sequence:** Chaldean order attested by four witnesses
+  (35/36 agreement; Firmicus' Leo 3rd decan is X14).
+- **Neural weave:** 4,686 correspondence records across 8 authorities;
+  strongest mechanical recurrence Sun–gold (6 authorities);
+  strongest authority pair Lilly↔Ramesey (45 shared wordings).
+
+---
+
+## How to use the engine
+
+```bash
+# setup (Python 3.12)
+python -m venv .venv && .venv/bin/pip install pyswisseph pytest skyfield
+
+# live sky: Moon, Sun, mansion, planetary hours
+python -m engine.cli now
+
+# natal chart JSON (frame, ΔT and tz recorded; houses parameterised)
+python -m engine.cli natal --date 1990-01-01 --time 12:00 \
+    --tz Europe/Oslo --lat 62.74 --lon 7.16
+
+# run the dataset gates
+python -m engine.cli check
+python -m pytest tests/ -q        # 82 gates green
+```
+
+Python API — every module is gated on worked examples from its
+source text:
+
+```python
+from engine import medieval, hellenistic, longevity, directions
+medieval.dignity_of("jupiter", 100.0, "diurnal")     # essential dignities
+medieval.almuten_of_degree(100.0, "diurnal")         # 5/4/3/2/1 scoring
+hellenistic.zodiacal_releasing("Leo", 30)            # Valens §4.4, loosing of bond
+longevity.find_hyleg(chart, sect, syzygy, fortune, "new")  # Albohali ch.2
+directions.direction_arc(0.0, 60.0, 30.8, "rising")  # Ptolemy III.10: 46
+```
+
+Engine modules: `ephemeris · timekeeping · mansions · planetary_hours ·
+natal · checker · medieval · hellenistic · longevity · ptolemy ·
+correspondences · lilly · ramesey · bonatti · ibn_ezra · firmicus ·
+brady · morinus · directions · crosscheck`.
+
+## How to teach it a new system
+
+Drop a full text in `inbox/` (or push it to the repo directly).
+Each round: original preserved verbatim → claims extracted →
+truth-checked → computable definitions in `systems/<slug>/data.json`
+→ edges to existing systems recomputed → tests gated on the source's
+own worked examples → maps regenerated → pushed. Protocol:
+[`docs/TEACHING-PROTOCOL.md`](docs/TEACHING-PROTOCOL.md). Authored
+words are never silently edited; refinements are separate files
+with provenance.
+
+---
+
+## References
+
+**Ephemeris & time:** Swiss Ephemeris (Astrodienst, pyswisseph) ·
+JPL DE440s via Skyfield · IERS ΔT · IANA tz database.
+**Diagrams:** [Archify](https://github.com/tt-a1i/archify) (Apache-2.0).
+**Primary texts:** as tabled above; full texts in [`inbox/`](inbox/).
+**Per-system checker reports:** `systems/*/claims.md`.
 
 ## Layout
 
-| Path | What |
-|---|---|
-| `ARCHITECTURE.md` | High-level system architecture (start here) |
-| `docs/TRUTH-CHECKER.md` | The checker agent: claim types, tiers, gates |
-| `docs/SYSTEMS-REGISTRY.md` | Every stream, accuracy tier, status |
-| `docs/EPHEMERIS-LABS.md` | Open-source ephemeris + timekeeping labs |
-| `docs/BIRD-EYE-VIZ.md` | Visualisation spec: wheels, graph, timeline |
-| `docs/TEACHING-PROTOCOL.md` | How MDs become verified data |
-| `data/systems.json` | Machine-readable registry (single source for viz) |
-| `systems/islamic-manazil/` | First migrated system (28 mansions, verified) |
-| `engine/` | Python core: ephemeris, timekeeping, mansions, hours, natal, checker |
-| `tests/` | Gates that fail loudly on wrong sky or invented data |
-| `inbox/` | Your MDs land here |
+```
+engine/     computation layer (tradition-free + per-tradition modules)
+systems/    one folder per stream (README · claims.md · data.json · edges.json)
+data/       systems.json registry (viz source of truth)
+docs/       architecture, truth-checker, viz, labs, teaching protocol
+inbox/      full teaching texts, verbatim
+viz/        bird-eye wheels + self-adjusting maps (build_*.py generators)
+tests/      gates — every number below is recomputed, not asserted
+assets/     logo
+```
 
-## Rules (inherited from the moon-mansions project, non-negotiable)
-
-1. No field filled from memory or inference. `null` stays `null`.
-2. Every correspondence carries its source (book, chapter, page).
-3. Disagreements are recorded conflicts (C1, C2, …), never smoothed.
-4. Astronomical facts are computed, not quoted. If the ephemeris
-   disagrees with a text, both are shown and the gap is measured.
-5. Provenance is visible: VERIFIED / PARTIAL / UNVERIFIED / MISSING
-   are different treatments, never mixed silently.
-
-## Repo note
-
-GitHub repo: `Astheno-sphere/Birdye_Natal_ephimeris` (spelling as created).
-Inside the repo, "ephemeris" is spelled correctly.
+*Birdye is a research instrument, not a horoscope service: it
+measures what the texts say against what the sky does, and keeps
+the two visibly separate.*

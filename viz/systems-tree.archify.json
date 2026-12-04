@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "diagram_type": "tree",
+ "meta": {
+  "title": "Birdye \u2014 systems tree (auto-generated)",
+  "subtitle": "Every stream on one sky. Regenerated from data/systems.json after each round.",
+  "output": "viz/systems-tree.html",
+  "quality_profile": "showcase"
+ },
+ "layout": {
+  "direction": "down"
+ },
+ "nodes": [
+  {
+   "id": "birdye",
+   "label": "Birdye",
+   "sublabel": "multi-stream astrology engine"
+  },
+  {
+   "id": "g0",
+   "label": "Ancient roots",
+   "parent": "birdye"
+  },
+  {
+   "id": "babylonian",
+   "label": "Babylonian (historical layer)",
+   "parent": "g0",
+   "sublabel": "REGISTERED"
+  },
+  {
+   "id": "egyptian-decans",
+   "label": "Egyptian decans",
+   "parent": "g0",
+   "sublabel": "REGISTERED"
+  },
+  {
+   "id": "greek-ptolemy",
+   "label": "Ptolemy \u00b7 Tetrabiblos",
+   "parent": "g0",
+   "sublabel": "MIGRATED \u00b7 5 conflicts"
+  },
+  {
+   "id": "western-hellenistic-valens",
+   "label": "Valens \u00b7 Anthologies",
+   "parent": "g0",
+   "sublabel": "MIGRATED \u00b7 3 conflicts"
+  },
+  {
+   "id": "western-hellenistic",
+   "label": "Western / Hellenistic",
+   "parent": "g0",
+   "sublabel": "REGISTERED"
+  },
+  {
+   "id": "latin-firmicus",
+   "label": "Firmicus \u00b7 Matheseos",
+   "parent": "g0",
+   "sublabel": "MIGRATED \u00b7 3 conflicts"
+  },
+  {
+   "id": "g1",
+   "label": "Arabic \u00b7 Hebrew \u00b7 Persian",
+   "parent": "birdye"
+  },
+  {
+   "id": "islamic-manazil",
+   "label": "Islamic manazil (28)",
+   "parent": "g1",
+   "sublabel": "MIGRATED \u00b7 30 conflicts"
+  },
+  {
+   "id": "arabic-albohali",
+   "label": "Albohali \u00b7 Judgments",
+   "parent": "g1",
+   "sublabel": "MIGRATED \u00b7 2 conflicts"
+  },
+  {
+   "id": "hebrew-ibn-ezra",
+   "label": "Ibn Ezra \u00b7 Collected",
+   "parent": "g1",
+   "sublabel": "MIGRATED \u00b7 3 conflicts"
+  },
+  {
+   "id": "hebrew-levanah",
+   "label": "Hebrew / Sepher ha-Levanah",
+   "parent": "g1",
+   "sublabel": "REGISTERED"
+  },
+  {
+   "id": "persian-pahlavi",
+   "label": "Persian / Pahlavi electional",
+   "parent": "g1",
+   "sublabel": "REGISTERED"
+  },
+  {
+   "id": "g2",
+   "label": "Medieval",
+   "parent": "birdye"
+  },
+  {
+   "id": "western-medieval-bonatti",
+   "label": "Bonatti \u00b7 Natal + 146",
+   "parent": "g2",
+   "sublabel": "MIGRATED \u00b7 3 conflicts"
+  },
+  {
+   "id": "western-medieval-zoller",
+   "label": "Zoller \u00b7 Medieval Natal",
+   "parent": "g2",
+   "sublabel": "MIGRATED \u00b7 5 conflicts"
+  },
+  {
+   "id": "g3",
+   "label": "Renaissance",
+   "parent": "birdye"
+  },
+  {
+   "id": "western-renaissance-cardan",
+   "label": "Cardano \u00b7 Seven Segments",
+   "parent": "g3",
+   "sublabel": "MIGRATED \u00b7 2 conflicts"
+  },
+  {
+   "id": "western-renaissance-lilly",
+   "label": "Lilly \u00b7 Christian Astrology",
+   "parent": "g3",
+   "sublabel": "MIGRATED \u00b7 2 conflicts"
+  },
+  {
+   "id": "western-renaissance-ramesey",
+   "label": "Ramesey \u00b7 Astrologia Restaurata",
+   "parent": "g3",
+   "sublabel": "MIGRATED \u00b7 1 conflicts"
+  },
+  {
+   "id": "g4",
+   "label": "Modern",
+   "parent": "birdye"
+  },
+  {
+   "id": "western-modern-morinus",
+   "label": "Morinus \u00b7 Rules",
+   "parent": "g4",
+   "sublabel": "MIGRATED \u00b7 1 conflicts"
+  },
+  {
+   "id": "modern-george",
+   "label": "George \u00b7 Ancient Astrology",
+   "parent": "g4",
+   "sublabel": "MIGRATED \u00b7 1 conflicts"
+  },
+  {
+   "id": "modern-obert",
+   "label": "Obert \u00b7 Working Guide",
+   "parent": "g4",
+   "sublabel": "MIGRATED \u00b7 1 conflicts"
+  },
+  {
+   "id": "modern-brady",
+   "label": "Brady \u00b7 Predictive",
+   "parent": "g4",
+   "sublabel": "MIGRATED \u00b7 1 conflicts"
+  },
+  {
+   "id": "modern-uranian",
+   "label": "Modern / Uranian",
+   "parent": "g4",
+   "sublabel": "REGISTERED"
+  },
+  {
+   "id": "g5",
+   "label": "Other streams",
+   "parent": "birdye"
+  },
+  {
+   "id": "vedic-jyotisha",
+   "label": "Vedic / Jyotisha",
+   "parent": "g5",
+   "sublabel": "REGISTERED"
+  },
+  {
+   "id": "chinese-xiu-bazi",
+   "label": "Chinese (xiu / BaZi / Zi Wei)",
+   "parent": "g5",
+   "sublabel": "REGISTERED"
+  },
+  {
+   "id": "mayan-calendar",
+   "label": "Mayan calendrical",
+   "parent": "g5",
+   "sublabel": "REGISTERED"
+  },
+  {
+   "id": "correspondence-graph",
+   "label": "Correspondence weave",
+   "parent": "birdye",
+   "sublabel": "MIGRATED"
+  }
+ ]
+}

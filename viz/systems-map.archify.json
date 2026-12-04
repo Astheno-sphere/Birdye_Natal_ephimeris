@@ -1,0 +1,693 @@
+{
+ "schema_version": 1,
+ "diagram_type": "architecture",
+ "layout": {
+  "mode": "auto"
+ },
+ "meta": {
+  "title": "Birdye \u2014 systems & interconnectedness (auto-generated)",
+  "output": "viz/systems-map.html",
+  "visual_preset": "signal-flow",
+  "quality_profile": "showcase"
+ },
+ "components": [
+  {
+   "id": "babylonian",
+   "type": "backend",
+   "label": "Babylonian (historical layer)",
+   "sublabel": "REGISTERED",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "egyptian-decans",
+   "type": "backend",
+   "label": "Egyptian decans",
+   "sublabel": "REGISTERED",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "greek-ptolemy",
+   "type": "backend",
+   "label": "Ptolemy \u00b7 Tetrabiblos",
+   "sublabel": "MIGRATED \u00b7 5 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "western-hellenistic-valens",
+   "type": "backend",
+   "label": "Valens \u00b7 Anthologies",
+   "sublabel": "MIGRATED \u00b7 3 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "western-hellenistic",
+   "type": "backend",
+   "label": "Western / Hellenistic",
+   "sublabel": "REGISTERED",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "latin-firmicus",
+   "type": "backend",
+   "label": "Firmicus \u00b7 Matheseos",
+   "sublabel": "MIGRATED \u00b7 3 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "islamic-manazil",
+   "type": "backend",
+   "label": "Islamic manazil (28)",
+   "sublabel": "MIGRATED \u00b7 30 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "arabic-albohali",
+   "type": "backend",
+   "label": "Albohali \u00b7 Judgments",
+   "sublabel": "MIGRATED \u00b7 2 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "hebrew-ibn-ezra",
+   "type": "backend",
+   "label": "Ibn Ezra \u00b7 Collected",
+   "sublabel": "MIGRATED \u00b7 3 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "hebrew-levanah",
+   "type": "backend",
+   "label": "Hebrew / Sepher ha-Levanah",
+   "sublabel": "REGISTERED",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "persian-pahlavi",
+   "type": "backend",
+   "label": "Persian / Pahlavi electional",
+   "sublabel": "REGISTERED",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "western-medieval-bonatti",
+   "type": "backend",
+   "label": "Bonatti \u00b7 Natal + 146",
+   "sublabel": "MIGRATED \u00b7 3 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "western-medieval-zoller",
+   "type": "backend",
+   "label": "Zoller \u00b7 Medieval Natal",
+   "sublabel": "MIGRATED \u00b7 5 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "western-renaissance-cardan",
+   "type": "backend",
+   "label": "Cardano \u00b7 Seven Segments",
+   "sublabel": "MIGRATED \u00b7 2 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "western-renaissance-lilly",
+   "type": "backend",
+   "label": "Lilly \u00b7 Christian Astrology",
+   "sublabel": "MIGRATED \u00b7 2 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "western-renaissance-ramesey",
+   "type": "backend",
+   "label": "Ramesey \u00b7 Astrologia Restaurata",
+   "sublabel": "MIGRATED \u00b7 1 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "western-modern-morinus",
+   "type": "backend",
+   "label": "Morinus \u00b7 Rules",
+   "sublabel": "MIGRATED \u00b7 1 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "modern-george",
+   "type": "backend",
+   "label": "George \u00b7 Ancient Astrology",
+   "sublabel": "MIGRATED \u00b7 1 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "modern-obert",
+   "type": "backend",
+   "label": "Obert \u00b7 Working Guide",
+   "sublabel": "MIGRATED \u00b7 1 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "modern-brady",
+   "type": "backend",
+   "label": "Brady \u00b7 Predictive",
+   "sublabel": "MIGRATED \u00b7 1 conflicts open",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "modern-uranian",
+   "type": "backend",
+   "label": "Modern / Uranian",
+   "sublabel": "REGISTERED",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "vedic-jyotisha",
+   "type": "backend",
+   "label": "Vedic / Jyotisha",
+   "sublabel": "REGISTERED",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "chinese-xiu-bazi",
+   "type": "backend",
+   "label": "Chinese (xiu / BaZi / Zi Wei)",
+   "sublabel": "REGISTERED",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "mayan-calendar",
+   "type": "backend",
+   "label": "Mayan calendrical",
+   "sublabel": "REGISTERED",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "correspondence-graph",
+   "type": "database",
+   "label": "Correspondence weave",
+   "sublabel": "4,686 records \u00b7 214 recurrence groups",
+   "size": [
+    240,
+    64
+   ],
+   "emphasis": true
+  },
+  {
+   "id": "auth-lilly",
+   "type": "external",
+   "label": "Lilly",
+   "sublabel": "authority",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "auth-ramesey",
+   "type": "external",
+   "label": "Ramesey",
+   "sublabel": "authority",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "auth-bonatti",
+   "type": "external",
+   "label": "Bonatti",
+   "sublabel": "authority",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "auth-valens",
+   "type": "external",
+   "label": "Valens",
+   "sublabel": "authority",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "auth-ptolemy",
+   "type": "external",
+   "label": "Ptolemy",
+   "sublabel": "authority",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "auth-al-biruni",
+   "type": "external",
+   "label": "al-Biruni",
+   "sublabel": "authority",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "auth-picatrix",
+   "type": "external",
+   "label": "Picatrix",
+   "sublabel": "authority",
+   "size": [
+    240,
+    64
+   ]
+  },
+  {
+   "id": "auth-abu-mashar",
+   "type": "external",
+   "label": "Abu Ma'shar",
+   "sublabel": "authority \u00b7 no system yet",
+   "size": [
+    240,
+    64
+   ]
+  }
+ ],
+ "boundaries": [
+  {
+   "kind": "region",
+   "label": "Ancient roots",
+   "wraps": [
+    "babylonian",
+    "egyptian-decans",
+    "greek-ptolemy",
+    "western-hellenistic-valens",
+    "western-hellenistic",
+    "latin-firmicus"
+   ]
+  },
+  {
+   "kind": "region",
+   "label": "Arabic \u00b7 Hebrew \u00b7 Persian",
+   "wraps": [
+    "islamic-manazil",
+    "arabic-albohali",
+    "hebrew-ibn-ezra",
+    "hebrew-levanah",
+    "persian-pahlavi"
+   ]
+  },
+  {
+   "kind": "region",
+   "label": "Medieval",
+   "wraps": [
+    "western-medieval-bonatti",
+    "western-medieval-zoller"
+   ]
+  },
+  {
+   "kind": "region",
+   "label": "Renaissance",
+   "wraps": [
+    "western-renaissance-cardan",
+    "western-renaissance-lilly",
+    "western-renaissance-ramesey"
+   ]
+  },
+  {
+   "kind": "region",
+   "label": "Modern",
+   "wraps": [
+    "western-modern-morinus",
+    "modern-george",
+    "modern-obert",
+    "modern-brady",
+    "modern-uranian"
+   ]
+  },
+  {
+   "kind": "region",
+   "label": "Other streams",
+   "wraps": [
+    "vedic-jyotisha",
+    "chinese-xiu-bazi",
+    "mayan-calendar"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "id": "arabic-albohali-greek-ptolemy",
+   "from": "arabic-albohali",
+   "to": "greek-ptolemy",
+   "label": "ANCESTOR-WITH-VARIANT [PARTIAL]"
+  },
+  {
+   "id": "arabic-albohali-western-hellenistic-valens",
+   "from": "arabic-albohali",
+   "to": "western-hellenistic-valens",
+   "label": "DERIVED-FROM (aphetes) [PARTIAL]"
+  },
+  {
+   "id": "arabic-albohali-western-medieval-bonatti",
+   "from": "arabic-albohali",
+   "to": "western-medieval-bonatti",
+   "label": "VARIANT-OF [VERIFIED]"
+  },
+  {
+   "id": "arabic-albohali-western-medieval-zoller",
+   "from": "arabic-albohali",
+   "to": "western-medieval-zoller",
+   "label": "SOURCE-OF (via Bonatti) [PARTIAL] +1 more"
+  },
+  {
+   "id": "auth-al-biruni-islamic-manazil",
+   "from": "auth-al-biruni",
+   "to": "islamic-manazil",
+   "label": "AUTHORITY-OF-SYSTEM [VERIFIED]"
+  },
+  {
+   "id": "auth-bonatti-western-medieval-zoller",
+   "from": "auth-bonatti",
+   "to": "western-medieval-zoller",
+   "label": "AUTHORITY-OF-SYSTEM [VERIFIED]"
+  },
+  {
+   "id": "auth-picatrix-islamic-manazil",
+   "from": "auth-picatrix",
+   "to": "islamic-manazil",
+   "label": "AUTHORITY-OF-SYSTEM [VERIFIED]"
+  },
+  {
+   "id": "auth-ptolemy-greek-ptolemy",
+   "from": "auth-ptolemy",
+   "to": "greek-ptolemy",
+   "label": "AUTHORITY-OF-SYSTEM [VERIFIED]"
+  },
+  {
+   "id": "auth-valens-western-hellenistic-valens",
+   "from": "auth-valens",
+   "to": "western-hellenistic-valens",
+   "label": "AUTHORITY-OF-SYSTEM [VERIFIED]"
+  },
+  {
+   "id": "correspondence-graph-western-medieval-bonatti",
+   "from": "correspondence-graph",
+   "to": "western-medieval-bonatti",
+   "label": "AUTHORITY-OF-SYSTEM [VERIFIED]"
+  },
+  {
+   "id": "correspondence-graph-western-renaissance-lilly",
+   "from": "correspondence-graph",
+   "to": "western-renaissance-lilly",
+   "label": "AUTHORITY-OF-SYSTEM [VERIFIED]"
+  },
+  {
+   "id": "correspondence-graph-western-renaissance-ramesey",
+   "from": "correspondence-graph",
+   "to": "western-renaissance-ramesey",
+   "label": "AUTHORITY-OF-SYSTEM [VERIFIED]"
+  },
+  {
+   "id": "greek-ptolemy-hebrew-ibn-ezra",
+   "from": "greek-ptolemy",
+   "to": "hebrew-ibn-ezra",
+   "label": "CONFLICTS-WITH (recorded) [VERIFIED] +1 more",
+   "variant": "emphasis"
+  },
+  {
+   "id": "greek-ptolemy-latin-firmicus",
+   "from": "greek-ptolemy",
+   "to": "latin-firmicus",
+   "label": "VARIANT-WITNESS-OF [VERIFIED]"
+  },
+  {
+   "id": "greek-ptolemy-modern-george",
+   "from": "greek-ptolemy",
+   "to": "modern-george",
+   "label": "CONSISTENT-WITH [PARTIAL]"
+  },
+  {
+   "id": "greek-ptolemy-western-medieval-bonatti",
+   "from": "greek-ptolemy",
+   "to": "western-medieval-bonatti",
+   "label": "DISCUSSES-CONFLICT [PARTIAL]",
+   "variant": "emphasis"
+  },
+  {
+   "id": "greek-ptolemy-western-medieval-zoller",
+   "from": "greek-ptolemy",
+   "to": "western-medieval-zoller",
+   "label": "CONFLICTS-WITH [CONFLICT] +3 more",
+   "variant": "emphasis"
+  },
+  {
+   "id": "greek-ptolemy-western-renaissance-lilly",
+   "from": "greek-ptolemy",
+   "to": "western-renaissance-lilly",
+   "label": "FOLLOWS [VERIFIED]"
+  },
+  {
+   "id": "greek-ptolemy-western-renaissance-ramesey",
+   "from": "greek-ptolemy",
+   "to": "western-renaissance-ramesey",
+   "label": "FOLLOWS [VERIFIED]"
+  },
+  {
+   "id": "hebrew-ibn-ezra-islamic-manazil",
+   "from": "hebrew-ibn-ezra",
+   "to": "islamic-manazil",
+   "label": "SAME-SET-DIFFERENT-FRAME [PARTIAL]"
+  },
+  {
+   "id": "hebrew-ibn-ezra-western-medieval-zoller",
+   "from": "hebrew-ibn-ezra",
+   "to": "western-medieval-zoller",
+   "label": "IDENTICAL-VALUES [VERIFIED]"
+  },
+  {
+   "id": "islamic-manazil-western-medieval-zoller",
+   "from": "islamic-manazil",
+   "to": "western-medieval-zoller",
+   "label": "CONFLICTS-WITH [CONFLICT] +2 more",
+   "variant": "emphasis"
+  },
+  {
+   "id": "islamic-manazil-western-renaissance-cardan",
+   "from": "islamic-manazil",
+   "to": "western-renaissance-cardan",
+   "label": "PRESUPPOSES (unverified chain) [UNVERIFIED]"
+  },
+  {
+   "id": "latin-firmicus-western-medieval-zoller",
+   "from": "latin-firmicus",
+   "to": "western-medieval-zoller",
+   "label": "CONFIRMS-SEQUENCE-WITH-VARIANT [VERIFIED]"
+  },
+  {
+   "id": "modern-brady-western-medieval-zoller",
+   "from": "modern-brady",
+   "to": "western-medieval-zoller",
+   "label": "SEPARATE-FROM [VERIFIED]"
+  },
+  {
+   "id": "modern-george-western-hellenistic-valens",
+   "from": "modern-george",
+   "to": "western-hellenistic-valens",
+   "label": "CROSS-CHECKED-AGAINST [VERIFIED]"
+  },
+  {
+   "id": "modern-obert-western-medieval-zoller",
+   "from": "modern-obert",
+   "to": "western-medieval-zoller",
+   "label": "CROSS-CHECKED-AGAINST [VERIFIED] +1 more"
+  },
+  {
+   "id": "vedic-jyotisha-western-medieval-zoller",
+   "from": "vedic-jyotisha",
+   "to": "western-medieval-zoller",
+   "label": "SIMILAR-TO (unverified) [UNVERIFIED]"
+  },
+  {
+   "id": "western-hellenistic-western-medieval-zoller",
+   "from": "western-hellenistic",
+   "to": "western-medieval-zoller",
+   "label": "VARIANT-OF [PARTIAL]"
+  },
+  {
+   "id": "western-hellenistic-valens-western-medieval-zoller",
+   "from": "western-hellenistic-valens",
+   "to": "western-medieval-zoller",
+   "label": "EQUIVALENT (values) [VERIFIED] +3 more"
+  },
+  {
+   "id": "western-medieval-bonatti-western-medieval-zoller",
+   "from": "western-medieval-bonatti",
+   "to": "western-medieval-zoller",
+   "label": "SOURCE-OF [PARTIAL]"
+  },
+  {
+   "id": "western-medieval-zoller-western-modern-morinus",
+   "from": "western-medieval-zoller",
+   "to": "western-modern-morinus",
+   "label": "ALTERNATIVE-METHOD-TO [PARTIAL]"
+  },
+  {
+   "id": "western-medieval-zoller-western-renaissance-cardan",
+   "from": "western-medieval-zoller",
+   "to": "western-renaissance-cardan",
+   "label": "PRESUPPOSES [PARTIAL] +1 more"
+  },
+  {
+   "id": "western-medieval-zoller-western-renaissance-lilly",
+   "from": "western-medieval-zoller",
+   "to": "western-renaissance-lilly",
+   "label": "IDENTICAL-VALUES [VERIFIED] +1 more"
+  },
+  {
+   "id": "western-medieval-zoller-western-renaissance-ramesey",
+   "from": "western-medieval-zoller",
+   "to": "western-renaissance-ramesey",
+   "label": "IDENTICAL-VALUES [VERIFIED]"
+  },
+  {
+   "id": "western-renaissance-lilly-western-renaissance-ramesey",
+   "from": "western-renaissance-lilly",
+   "to": "western-renaissance-ramesey",
+   "label": "VARIANT-OF [VERIFIED]"
+  },
+  {
+   "id": "weave-auth-lilly",
+   "from": "correspondence-graph",
+   "to": "auth-lilly",
+   "label": "authority testimony"
+  },
+  {
+   "id": "weave-auth-ramesey",
+   "from": "correspondence-graph",
+   "to": "auth-ramesey",
+   "label": "authority testimony"
+  },
+  {
+   "id": "weave-auth-bonatti",
+   "from": "correspondence-graph",
+   "to": "auth-bonatti",
+   "label": "authority testimony"
+  },
+  {
+   "id": "weave-auth-valens",
+   "from": "correspondence-graph",
+   "to": "auth-valens",
+   "label": "authority testimony"
+  },
+  {
+   "id": "weave-auth-ptolemy",
+   "from": "correspondence-graph",
+   "to": "auth-ptolemy",
+   "label": "authority testimony"
+  },
+  {
+   "id": "weave-auth-al-biruni",
+   "from": "correspondence-graph",
+   "to": "auth-al-biruni",
+   "label": "authority testimony"
+  },
+  {
+   "id": "weave-auth-picatrix",
+   "from": "correspondence-graph",
+   "to": "auth-picatrix",
+   "label": "authority testimony"
+  },
+  {
+   "id": "weave-auth-abu-mashar",
+   "from": "correspondence-graph",
+   "to": "auth-abu-mashar",
+   "label": "authority testimony"
+  }
+ ]
+}
