@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 14: modern-brady)",
-  "version": "0.15.0"
+  "updated": "2026-12-04 (round 15: western-modern-morinus; weave queue complete)",
+  "version": "0.16.0"
  },
  "systems": [
   {
@@ -271,6 +271,16 @@
    "data": "systems/modern-brady/data.json",
    "conflicts_open": 1,
    "note": "Round 14 weave 2026-12-04: full text uploaded by Arshad; progressions + solar arc implemented ephemeris-gated."
+  },
+  {
+   "slug": "western-modern-morinus",
+   "name": "Morinus (Rules of Interpretation)",
+   "divisions": 137,
+   "frame": "tropical; house judgment",
+   "status": "MIGRATED",
+   "data": "systems/western-modern-morinus/data.json",
+   "conflicts_open": 1,
+   "note": "Round 15 weave 2026-12-04: full text uploaded by Arshad; determination hierarchy implemented. All 9 manual uploads now woven."
   }
  ]
 }
