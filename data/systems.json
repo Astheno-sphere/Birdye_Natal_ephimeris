@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 8: western-renaissance-ramesey)",
-  "version": "0.9.0"
+  "updated": "2026-12-04 (round 9: western-medieval-bonatti)",
+  "version": "0.10.0"
  },
  "systems": [
   {
@@ -61,6 +61,16 @@
    "data": "systems/western-hellenistic-valens/data.json",
    "conflicts_open": 3,
    "note": "Round 2 2026-12-04: full text in inbox/; terms/minor periods/zodiacal releasing computable; X6 Libra terms + X7 Venus years conflicts vs Zoller."
+  },
+  {
+   "slug": "western-medieval-bonatti",
+   "name": "Western Medieval (Bonatti, On Natal Astrology + 146 Considerations)",
+   "divisions": 1513,
+   "frame": "tropical; natal judgments",
+   "status": "MIGRATED",
+   "data": "systems/western-medieval-bonatti/data.json",
+   "conflicts_open": 3,
+   "note": "Round 9 weave 2026-12-04: full text uploaded by Arshad; hilaj variant vs Albohali (X11) + two alcochoden methods (BN-C1); AA-E1 longevity diff closed at procedure level."
   },
   {
    "slug": "western-renaissance-cardan",

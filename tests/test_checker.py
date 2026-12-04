@@ -23,7 +23,7 @@ def test_both_abjad_orders_sum_5995():
 def test_systems_registry_valid():
     out = validate_systems_registry(ROOT / "data" / "systems.json")
     assert out["pass"], out["failures"]
-    assert out["systems"] == 18
+    assert out["systems"] == 19
 
 
 def test_no_invented_angels():
