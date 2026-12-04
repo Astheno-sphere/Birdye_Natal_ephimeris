@@ -28,8 +28,8 @@
  "meta": {
   "rule": "Only MIGRATED systems have data.json. REGISTERED systems are empty slots awaiting teaching MDs. Nothing here is invented.",
   "title": "Birdye systems registry — machine-readable (viz source of truth)",
-  "updated": "2026-12-04 (round 7: western-renaissance-lilly)",
-  "version": "0.8.0"
+  "updated": "2026-12-04 (round 8: western-renaissance-ramesey)",
+  "version": "0.9.0"
  },
  "systems": [
   {
@@ -101,6 +101,16 @@
    "data": "systems/western-renaissance-lilly/data.json",
    "conflicts_open": 2,
    "note": "Round 7 weave 2026-12-04: full text uploaded by Arshad; dignity points = Zoller cross-verified; faces confirm Chaldean sequence; closes correspondence-graph Lilly null."
+  },
+  {
+   "slug": "western-renaissance-ramesey",
+   "name": "Western Renaissance (Ramesey, Astrologia Restaurata)",
+   "divisions": 143,
+   "frame": "tropical; Ptolemaic-variant",
+   "status": "MIGRATED",
+   "data": "systems/western-renaissance-ramesey/data.json",
+   "conflicts_open": 1,
+   "note": "Round 8 weave 2026-12-04: full text uploaded by Arshad; Ptolemaic terms variant vs Lilly Egyptian; closes correspondence-graph Ramesey null."
   },
   {
    "conflicts_open": 0,
