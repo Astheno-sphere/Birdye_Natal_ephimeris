@@ -6,3 +6,4 @@ __pycache__/
 *.muse-github-snapshot-sync.json
 *.muse-github-snapshot-sync.json.tmp-*
 # Full teaching texts are pushed to git per Arshad 2026-12-04
+de440s.bsp
