@@ -3,6 +3,13 @@
 <h1 align="center">Birdye Natal Ephemeris</h1>
 <p align="center"><b>Every astrological system on one verified sky — bird-eye view.</b></p>
 
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+![Swiss Ephemeris](https://img.shields.io/badge/ephemeris-Swiss_Ephemeris_(pyswisseph_2.10.3.2)-1a1a2e)
+![Systems](https://img.shields.io/badge/systems-15_migrated_%2B_weave-6a4c93)
+![Tests](https://img.shields.io/badge/tests-82_green_(2026--12--04)-2a9d8f)
+![Status](https://img.shields.io/badge/status-research_instrument-e76f51)
+
+
 Most astrology software picks one tradition and hides the others.
 Birdye does the opposite: **one ephemeris, many systems, every claim
 source-checked, every disagreement kept visible.** Each stream —
@@ -198,3 +205,24 @@ assets/     logo
 *Birdye is a research instrument, not a horoscope service: it
 measures what the texts say against what the sky does, and keeps
 the two visibly separate.*
+
+## Tools & framework
+
+Five layers, each with one job; no layer may borrow another's authority.
+Full rationale in [`ARCHITECTURE.md`](ARCHITECTURE.md).
+
+| Layer / tool | Role |
+|---|---|
+| L1 Sky + time — Swiss Ephemeris (`pyswisseph==2.10.3.2`), Skyfield/JPL cross-check, IERS ΔT | Physical ground truth: positions, time scales (UTC/TT/TDB), ΔT, precession, nutation. Two independent ephemerides cross-check; disagreement beyond tolerance fails the build |
+| L2 Engine (`engine/`) | Tradition-free computation: ecliptic longitude/latitude, speed, ingress times, sunrise/sunset, planetary hours, ascendant/MC, house cusps, ayanamsa conversion. No interpretation lives here |
+| L3 Truth checker | Classifies every claim and verifies it: astronomical claims against L1/L2 computation, textual claims against cited primary sources. Tiers: VERIFIED / PARTIAL / CONFLICT / UNVERIFIED / REFUTED; conflicts kept in C/X registries, never smoothed over |
+| L4 Systems (`systems/`, `inbox/`) | One folder per stream: teaching text in, `claims.md` → `data.json` → `edges.json` out, every field carrying provenance and tier. Nothing invented for empty slots |
+| L5 Bird-eye viz (`viz/`) | Concentric wheels, inter-system graph and transmission timeline over the same data; reads only checked data, conflicts drawn, not hidden |
+| Python ≥3.11, setuptools, pytest | Runtime and packaging (`pyproject.toml`); test gates recompute every number the README states |
+| Skyfield + Astropy (optional `crosscheck` extra) | Independent ephemeris cross-check against Swiss Ephemeris |
+
+## Keywords
+
+ephemeris, Swiss Ephemeris, pyswisseph, astrology, natal chart, lunar mansions,
+manazil al-qamar, Hellenistic astrology, medieval astrology, history of astronomy,
+planetary hours, ayanamsa, truth checker, source criticism, Python
